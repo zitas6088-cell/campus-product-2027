@@ -1,6 +1,6 @@
 {
-  "slot": "2026-11-28T15:00+08:00",
-  "generated_at": "2026-11-29 00:10",
+  "slot": "2026-11-29T09:00+08:00",
+  "generated_at": "2026-11-29 16:39",
   "companies": [
     {
       "company": "360集团",
@@ -83,7 +83,7 @@
       "company": "海康威视",
       "source_id": "watch-sheet-079",
       "status": "异常",
-      "detail": "TimeoutError:",
+      "detail": "职位列表分页未完成；标题详情未读: TimeoutError; TimeoutError: Locator.click: Timeout 3500ms exceeded. Call log: - waiting for locator(\"button[aria-label=\\\"Next page\\\"],button[a",
       "jobs": []
     },
     {
@@ -208,8 +208,8 @@
     {
       "company": "小米",
       "source_id": "watch-sheet-021",
-      "status": "没有新增",
-      "detail": "",
+      "status": "异常",
+      "detail": "职位列表分页未完成；RuntimeError: 下一页未发生变化，无法确认完整列表",
       "jobs": []
     },
     {

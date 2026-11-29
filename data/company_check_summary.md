@@ -1,8 +1,8 @@
-2027届产品岗逐公司检查结果｜2026-11-28 15:00（北京时间）
-完成时间：2026-11-29 00:10
-共43家公司：新增0家；没有新增32家；异常11家。
+2027届产品岗逐公司检查结果｜2026-11-29 09:00（北京时间）
+完成时间：2026-11-29 16:39
+共43家公司：新增0家；没有新增31家；异常12家。
 新增仅指官网确认适用2027届的产品相关正式校招。
-运行记录：https://github.com/zitas6088-cell/campus-product-2027/actions/runs/46163124808
+运行记录：https://github.com/zitas6088-cell/campus-product-2027/actions/runs/46243088845
 第1/1条
 
 360集团：异常（未验证到可读职位列表；）
@@ -27,7 +27,7 @@
 
 哈啰：异常（未验证到可读职位列表；）
 
-海康威视：异常（TimeoutError:）
+海康威视：异常（职位列表分页未完成；标题详情未读: TimeoutError; TimeoutError: Locator.click: Timeout 3500ms exceeded. Call log: - waiting for locator("button[aria-label=\"Next page\"],button[a）
 
 京东：没有新增
 
@@ -63,7 +63,7 @@
 
 小红书：没有新增
 
-小米：没有新增
+小米：异常（职位列表分页未完成；RuntimeError: 下一页未发生变化，无法确认完整列表）
 
 携程集团：异常（产品标题尚未取得可验证岗位详情：2023届｜机票事业群｜产品经理）
 

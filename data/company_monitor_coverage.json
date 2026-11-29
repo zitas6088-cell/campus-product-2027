@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-11-29 00:10",
+  "generated_at": "2026-11-29 16:39",
   "configured_companies": 43,
   "attempted_sources": 43,
-  "healthy_sources": 32,
+  "healthy_sources": 31,
   "unhealthy_sources": [
     {
       "source_id": "watch-sheet-014",
       "adapter": "watch_official",
-      "consecutive_failures": 46,
+      "consecutive_failures": 47,
       "status": "blocked",
       "last_success_at": "2026-11-04T15:24:23.507808+00:00",
       "last_error": "RuntimeError: RuntimeError: 产品标题尚未取得可验证岗位详情：2023届｜机票事业群｜产品经理",
@@ -20,16 +20,27 @@
       "adapter": "watch_official",
       "consecutive_failures": 0,
       "status": "active",
-      "last_success_at": "2026-11-28T16:10:49.785815+00:00",
+      "last_success_at": "2026-11-29T08:39:11.277457+00:00",
       "last_error": "",
       "last_count": 0,
       "peak_count": 11,
       "alert": "抓取量跌为 0（历史峰值 11，疑似改版/失效）"
     },
     {
-      "source_id": "watch-sheet-022",
+      "source_id": "watch-sheet-021",
       "adapter": "watch_official",
       "consecutive_failures": 1,
+      "status": "active",
+      "last_success_at": "2026-11-28T16:10:49.790259+00:00",
+      "last_error": "RuntimeError: RuntimeError: 职位列表分页未完成；RuntimeError: 下一页未发生变化，无法确认完整列表",
+      "last_count": 73,
+      "peak_count": 84,
+      "alert": ""
+    },
+    {
+      "source_id": "watch-sheet-022",
+      "adapter": "watch_official",
+      "consecutive_failures": 2,
       "status": "active",
       "last_error": "RuntimeError: RuntimeError: 未验证到可读职位列表；TimeoutError: Locator.wait_for: Timeout 18000ms exceeded.\nCall log:\n  - waiting for locator(\"[class*=\\\"JobTitle\\\"]\").first to be visible\n",
       "last_success_at": "2026-11-28T08:55:19.087299+00:00",
@@ -53,7 +64,7 @@
     {
       "source_id": "watch-sheet-029",
       "adapter": "watch_official",
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "status": "active",
       "last_error": "RuntimeError: RuntimeError: 未验证到可读职位列表；",
       "last_success_at": "2026-11-28T08:55:19.087821+00:00",
@@ -64,7 +75,7 @@
     {
       "source_id": "watch-sheet-046",
       "adapter": "watch_official",
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "status": "active",
       "last_error": "RuntimeError: RuntimeError: 未验证到可读职位列表；",
       "last_success_at": "2026-11-28T08:55:19.088044+00:00",
@@ -75,9 +86,9 @@
     {
       "source_id": "watch-sheet-079",
       "adapter": "watch_official",
-      "consecutive_failures": 15,
+      "consecutive_failures": 16,
       "status": "blocked",
-      "last_error": "RuntimeError: TimeoutError: ",
+      "last_error": "RuntimeError: RuntimeError: 职位列表分页未完成；标题详情未读: TimeoutError; TimeoutError: Locator.click: Timeout 3500ms exceeded.\nCall log:\n  - waiting for locator(\"button[aria-label=\\\"Next page\\\"],button[aria-label=\\\"下一页\\\"],li.ant-pagination-next:no; TimeoutError: Page.goto: Timeout 25000ms exceeded.\nCall log:\n  - navigating to \"https://campushr.hikvision.com/home\", waiting until \"domcontentloaded\"\n",
       "last_success_at": "2026-11-21T08:16:58.687492+00:00",
       "last_count": 6,
       "peak_count": 6,
@@ -86,14 +97,14 @@
     {
       "source_id": "watch-sheet-099",
       "adapter": "watch_official",
-      "consecutive_failures": 61,
+      "consecutive_failures": 62,
       "status": "blocked",
       "last_error": "RuntimeError: RuntimeError: 浏览器站点安全策略拒绝访问该招聘域名；暂停自动读取，保留原数据，等待用户处理"
     },
     {
       "source_id": "watch-sheet-111",
       "adapter": "watch_official",
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "status": "active",
       "last_error": "RuntimeError: RuntimeError: 未验证到可读职位列表；",
       "last_success_at": "2026-11-28T08:55:19.088573+00:00",
@@ -104,7 +115,7 @@
     {
       "source_id": "watch-sheet-131",
       "adapter": "watch_official",
-      "consecutive_failures": 12,
+      "consecutive_failures": 13,
       "status": "blocked",
       "last_error": "RuntimeError: RuntimeError: 未验证到可读职位列表；HTTP 403",
       "last_success_at": "2026-11-22T15:17:25.911855+00:00",
@@ -115,7 +126,7 @@
     {
       "source_id": "watch-sheet-138",
       "adapter": "watch_official",
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "status": "active",
       "last_error": "RuntimeError: RuntimeError: 未验证到可读职位列表；",
       "last_success_at": "2026-11-28T08:55:19.089388+00:00",
@@ -126,7 +137,7 @@
     {
       "source_id": "watch-sheet-139",
       "adapter": "watch_official",
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "status": "active",
       "last_error": "RuntimeError: RuntimeError: 未验证到可读职位列表；",
       "last_success_at": "2026-11-28T08:55:19.089433+00:00",
