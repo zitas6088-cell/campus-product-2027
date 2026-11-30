@@ -1,5 +1,101 @@
 [
   {
+    "dedup_key": "3ba9a6800a3841c8",
+    "source_id": "watch-sheet-128",
+    "company_name": "Soul",
+    "title": "会员产品经理",
+    "location": "",
+    "official_url": "https://soulapp.jobs.feishu.cn/index/position/7697224495613872410/detail",
+    "first_seen": "2026-11-26T09:21:39.625829+00:00",
+    "last_seen": "2026-11-30T09:42:49.096430+00:00",
+    "archived_at": "2026-11-30T20:05:46.560197+00:00",
+    "match_score": 195
+  },
+  {
+    "dedup_key": "6989ebc6e1c2e4f9",
+    "source_id": "watch-byte",
+    "company_name": "字节跳动",
+    "title": "内容理解平台产品（AI方向） - 红果短剧",
+    "location": "北京",
+    "official_url": "https://jobs.bytedance.com/campus/position/7704594036728301877/detail",
+    "first_seen": "2026-11-06T14:55:04.840574+00:00",
+    "last_seen": "2026-11-30T09:42:49.096430+00:00",
+    "archived_at": "2026-11-30T20:05:46.560197+00:00",
+    "match_score": 201
+  },
+  {
+    "dedup_key": "e6916141b81a402e",
+    "source_id": "watch-meituan",
+    "company_name": "美团",
+    "title": "外卖-商业分析师-目标绩效方向",
+    "location": "北京市",
+    "official_url": "https://zhaopin.meituan.com/jobdetail?jobUnionId=4863459925",
+    "first_seen": "2026-10-31T03:48:09.969659+00:00",
+    "last_seen": "2026-11-30T09:42:49.096430+00:00",
+    "archived_at": "2026-11-30T20:05:46.560197+00:00",
+    "match_score": 187
+  },
+  {
+    "dedup_key": "54af14bce070df6a",
+    "source_id": "watch-meituan",
+    "company_name": "美团",
+    "title": "下沉市场 - 运力线管理",
+    "location": "北京市",
+    "official_url": "https://zhaopin.meituan.com/jobdetail?jobUnionId=4664437335",
+    "first_seen": "2026-10-31T03:48:09.969659+00:00",
+    "last_seen": "2026-11-30T09:42:49.096430+00:00",
+    "archived_at": "2026-11-30T20:05:46.560197+00:00",
+    "match_score": 157
+  },
+  {
+    "dedup_key": "2db53fddd0a2e714",
+    "source_id": "watch-meituan",
+    "company_name": "美团",
+    "title": "景点业务-直连对接运营",
+    "location": "北京市",
+    "official_url": "https://zhaopin.meituan.com/jobdetail?jobUnionId=4607645137",
+    "first_seen": "2026-10-31T03:48:09.969659+00:00",
+    "last_seen": "2026-11-30T09:42:49.096430+00:00",
+    "archived_at": "2026-11-30T20:05:46.560197+00:00",
+    "match_score": 150
+  },
+  {
+    "dedup_key": "8c1b187080b09370",
+    "source_id": "watch-meituan",
+    "company_name": "美团",
+    "title": "战略采购专家—电子芯片感知器件方向",
+    "location": "深圳市",
+    "official_url": "https://zhaopin.meituan.com/jobdetail?jobUnionId=4358533347",
+    "first_seen": "2026-10-31T03:48:09.969659+00:00",
+    "last_seen": "2026-11-30T09:42:49.096430+00:00",
+    "archived_at": "2026-11-30T20:05:46.560197+00:00",
+    "match_score": 147
+  },
+  {
+    "dedup_key": "1fde0c800757cf61",
+    "source_id": "watch-meituan",
+    "company_name": "美团",
+    "title": "小象超市-西安水产品控主管",
+    "location": "西安市",
+    "official_url": "https://zhaopin.meituan.com/jobdetail?jobUnionId=4735188446",
+    "first_seen": "2026-10-31T03:48:09.969659+00:00",
+    "last_seen": "2026-11-30T09:42:49.096430+00:00",
+    "archived_at": "2026-11-30T20:05:46.560197+00:00",
+    "match_score": 122
+  },
+  {
+    "dedup_key": "7fdc11ecfdd56ca8",
+    "source_id": "watch-meituan",
+    "company_name": "美团",
+    "title": "小象超市-南宁水产品控主管",
+    "location": "南宁市",
+    "official_url": "https://zhaopin.meituan.com/jobdetail?jobUnionId=4625385489",
+    "first_seen": "2026-10-31T03:48:09.969659+00:00",
+    "last_seen": "2026-11-30T09:42:49.096430+00:00",
+    "archived_at": "2026-11-30T20:05:46.560197+00:00",
+    "match_score": 122
+  },
+  {
     "dedup_key": "46c733b493c645ba",
     "source_id": "watch-sheet-019",
     "company_name": "得物App",
@@ -3010,18 +3106,6 @@
     "last_seen": "2026-11-25T17:54:18.838040+00:00",
     "archived_at": "2026-11-26T09:21:39.625829+00:00",
     "match_score": 68
-  },
-  {
-    "dedup_key": "3ba9a6800a3841c8",
-    "source_id": "watch-sheet-128",
-    "company_name": "Soul",
-    "title": "会员产品经理",
-    "location": "",
-    "official_url": "https://soulapp.jobs.feishu.cn/index/position/7697224495613872410/detail",
-    "first_seen": "2026-11-23T19:07:52.753867+00:00",
-    "last_seen": "2026-11-25T09:43:23.140143+00:00",
-    "archived_at": "2026-11-25T17:54:18.838040+00:00",
-    "match_score": 195
   },
   {
     "dedup_key": "cc768f68a4220c0c",

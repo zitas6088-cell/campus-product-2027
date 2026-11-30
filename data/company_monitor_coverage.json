@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-11-30 17:48",
+  "generated_at": "2026-12-01 04:11",
   "configured_companies": 43,
   "attempted_sources": 43,
-  "healthy_sources": 35,
+  "healthy_sources": 33,
   "unhealthy_sources": [
     {
       "source_id": "watch-sheet-014",
       "adapter": "watch_official",
-      "consecutive_failures": 49,
+      "consecutive_failures": 50,
       "status": "blocked",
       "last_success_at": "2026-11-04T15:24:23.507808+00:00",
       "last_error": "RuntimeError: RuntimeError: 产品标题尚未取得可验证岗位详情：2023届｜机票事业群｜产品经理",
@@ -20,29 +20,40 @@
       "adapter": "watch_official",
       "consecutive_failures": 0,
       "status": "active",
-      "last_success_at": "2026-11-30T09:48:18.496164+00:00",
+      "last_success_at": "2026-11-30T20:11:21.068096+00:00",
       "last_error": "",
       "last_count": 0,
       "peak_count": 11,
       "alert": "抓取量跌为 0（历史峰值 11，疑似改版/失效）"
     },
     {
-      "source_id": "watch-sheet-062",
+      "source_id": "watch-sheet-016",
       "adapter": "watch_official",
       "consecutive_failures": 1,
       "status": "active",
-      "last_error": "RuntimeError: RuntimeError: 未验证到可读职位列表；Error: Page.content: Unable to retrieve content because the page is navigating and changing the content.",
-      "last_success_at": "2026-11-29T16:14:10.552571+00:00",
-      "last_count": 3,
-      "peak_count": 3,
+      "last_error": "RuntimeError: RuntimeError: 未验证到可读职位列表；TimeoutError: Page.goto: Timeout 25000ms exceeded.\nCall log:\n  - navigating to \"https://jobs.bilibili.com/campus/\", waiting until \"domcontentloaded\"\n; TimeoutError: Page.goto: Timeout 25000ms exceeded.\nCall log:\n  - navigating to \"https://jobs.bilibili.com/campus/positions\", waiting until \"domcontentloaded\"\n",
+      "last_success_at": "2026-11-30T09:48:18.496226+00:00",
+      "last_count": 2,
+      "peak_count": 2,
+      "alert": ""
+    },
+    {
+      "source_id": "watch-sheet-021",
+      "adapter": "watch_official",
+      "consecutive_failures": 1,
+      "status": "active",
+      "last_success_at": "2026-11-30T09:48:18.498602+00:00",
+      "last_error": "RuntimeError: RuntimeError: 未验证到可读职位列表；TimeoutError: Page.goto: Timeout 25000ms exceeded.\nCall log:\n  - navigating to \"https://xiaomi.jobs.f.mioffice.cn/campus/\", waiting until \"domcontentloaded\"\n",
+      "last_count": 73,
+      "peak_count": 84,
       "alert": ""
     },
     {
       "source_id": "watch-sheet-079",
       "adapter": "watch_official",
-      "consecutive_failures": 18,
+      "consecutive_failures": 19,
       "status": "blocked",
-      "last_error": "RuntimeError: RuntimeError: 产品标题尚未取得可验证岗位详情：【2027校园招聘】产品市场专员、【2027校园招聘】产品管理工程师、【2027校园招聘】海外产品售前工程师",
+      "last_error": "RuntimeError: RuntimeError: 未验证到可读职位列表；TimeoutError: Locator.click: Timeout 3500ms exceeded.\nCall log:\n  - waiting for get_by_role(\"button\", name=re.compile(r\"^(搜\\s*索|查\\s*询|搜索职位|搜索岗位|搜索职位|百度一下|Search|Search jobs)$",
       "last_success_at": "2026-11-21T08:16:58.687492+00:00",
       "last_count": 6,
       "peak_count": 6,
@@ -51,41 +62,52 @@
     {
       "source_id": "watch-sheet-099",
       "adapter": "watch_official",
-      "consecutive_failures": 64,
+      "consecutive_failures": 65,
       "status": "blocked",
       "last_error": "RuntimeError: RuntimeError: 浏览器站点安全策略拒绝访问该招聘域名；暂停自动读取，保留原数据，等待用户处理"
     },
     {
-      "source_id": "watch-sheet-126",
+      "source_id": "watch-sheet-111",
       "adapter": "watch_official",
       "consecutive_failures": 1,
       "status": "active",
       "last_error": "RuntimeError: RuntimeError: 未验证到可读职位列表；",
-      "last_success_at": "2026-11-29T16:14:10.553748+00:00",
-      "last_count": 4,
-      "peak_count": 4,
-      "alert": ""
-    },
-    {
-      "source_id": "watch-sheet-127",
-      "adapter": "watch_official",
-      "consecutive_failures": 0,
-      "status": "active",
-      "last_error": "",
-      "last_success_at": "2026-11-30T09:48:18.499916+00:00",
+      "last_success_at": "2026-11-30T09:48:18.499691+00:00",
       "last_count": 2,
-      "peak_count": 12,
-      "alert": "抓取量骤降 12→2（疑似部分失效）"
+      "peak_count": 6,
+      "alert": ""
     },
     {
       "source_id": "watch-sheet-131",
       "adapter": "watch_official",
-      "consecutive_failures": 15,
+      "consecutive_failures": 16,
       "status": "blocked",
       "last_error": "RuntimeError: RuntimeError: 未验证到可读职位列表；HTTP 403",
       "last_success_at": "2026-11-22T15:17:25.911855+00:00",
       "last_count": 0,
       "peak_count": 0,
+      "alert": ""
+    },
+    {
+      "source_id": "watch-sheet-138",
+      "adapter": "watch_official",
+      "consecutive_failures": 1,
+      "status": "active",
+      "last_error": "RuntimeError: RuntimeError: 未验证到可读职位列表；",
+      "last_success_at": "2026-11-30T09:48:18.500307+00:00",
+      "last_count": 3,
+      "peak_count": 3,
+      "alert": ""
+    },
+    {
+      "source_id": "watch-sheet-139",
+      "adapter": "watch_official",
+      "consecutive_failures": 1,
+      "status": "active",
+      "last_error": "RuntimeError: RuntimeError: 未验证到可读职位列表；",
+      "last_success_at": "2026-11-30T09:48:18.500348+00:00",
+      "last_count": 1,
+      "peak_count": 5,
       "alert": ""
     }
   ]
