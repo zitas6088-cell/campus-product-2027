@@ -25334,6 +25334,10 @@
     "迅雷:01776ec8258e09e3b9b2e089": {
       "sent_at": "2026-11-27T17:28:17.590305+00:00",
       "title": "【2027校招】游戏工具产品增长运营"
+    },
+    "字节跳动:7713882911276288309": {
+      "sent_at": "2026-11-30T09:48:20.438131+00:00",
+      "title": "AI产品设计师（美学评测方向） - TikTok设计"
     }
   },
   "scope_baselines": {
@@ -25366,10 +25370,6 @@
     "watch-sheet-009": "2026-11-01-priority24-v1"
   },
   "company_status_contexts": {
-    "2026-11-26T09:00+08:00": {
-      "jobs": {},
-      "first_sources": []
-    },
     "2026-11-26T15:00+08:00": {
       "jobs": {},
       "first_sources": []
@@ -25433,6 +25433,18 @@
     },
     "2026-11-29T15:00+08:00": {
       "jobs": {},
+      "first_sources": []
+    },
+    "2026-11-30T09:00+08:00": {
+      "jobs": {
+        "字节跳动:7713882911276288309": {
+          "company_name": "字节跳动",
+          "source_id": "watch-byte",
+          "title": "AI产品设计师（美学评测方向） - TikTok设计",
+          "official_url": "https://jobs.bytedance.com/campus/position/7713882911276288309/detail",
+          "location": "上海、北京"
+        }
+      },
       "first_sources": []
     }
   }

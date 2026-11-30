@@ -1,7 +1,7 @@
 {
-  "completed_slot": "2026-11-29T15:00+08:00",
-  "completed_at": "2026-11-29T16:14:15.513217+00:00",
-  "healthy_sources": 37,
-  "pushed": 0,
-  "run_id": "46282209240"
+  "completed_slot": "2026-11-30T09:00+08:00",
+  "completed_at": "2026-11-30T09:48:22.348814+00:00",
+  "healthy_sources": 35,
+  "pushed": 1,
+  "run_id": "46393014020"
 }

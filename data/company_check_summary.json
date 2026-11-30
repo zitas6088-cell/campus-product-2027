@@ -1,6 +1,6 @@
 {
-  "slot": "2026-11-29T15:00+08:00",
-  "generated_at": "2026-11-30 00:14",
+  "slot": "2026-11-30T09:00+08:00",
+  "generated_at": "2026-11-30 17:48",
   "companies": [
     {
       "company": "360集团",
@@ -26,8 +26,8 @@
     {
       "company": "哔哩哔哩",
       "source_id": "watch-sheet-016",
-      "status": "异常",
-      "detail": "未验证到可读职位列表；TimeoutError: Page.goto: Timeout 25000ms exceeded. Call log: - navigating to \"https://jobs.bilibili.com/campus/\", waiting until \"domcontentloaded\" ; ",
+      "status": "没有新增",
+      "detail": "",
       "jobs": []
     },
     {
@@ -61,8 +61,8 @@
     {
       "company": "懂车帝",
       "source_id": "watch-sheet-127",
-      "status": "没有新增",
-      "detail": "",
+      "status": "异常",
+      "detail": "抓取量骤降 12→2（疑似部分失效）",
       "jobs": []
     },
     {
@@ -83,7 +83,7 @@
       "company": "海康威视",
       "source_id": "watch-sheet-079",
       "status": "异常",
-      "detail": "产品标题尚未取得可验证岗位详情：【2027校园招聘】产品市场专员、【2027校园招聘】产品管理工程师、【2027校园招聘】新产品导入工程师、【2027校园招聘】海外产品售前工程师、【2027校园招聘】海外产品市场专员",
+      "detail": "产品标题尚未取得可验证岗位详情：【2027校园招聘】产品市场专员、【2027校园招聘】产品管理工程师、【2027校园招聘】海外产品售前工程师",
       "jobs": []
     },
     {
@@ -222,8 +222,8 @@
     {
       "company": "迅雷",
       "source_id": "watch-sheet-062",
-      "status": "没有新增",
-      "detail": "",
+      "status": "异常",
+      "detail": "未验证到可读职位列表；Error: Page.content: Unable to retrieve content because the page is navigating and changing the content.",
       "jobs": []
     },
     {
@@ -243,9 +243,17 @@
     {
       "company": "字节跳动",
       "source_id": "watch-byte",
-      "status": "没有新增",
+      "status": "新增",
       "detail": "",
-      "jobs": []
+      "jobs": [
+        {
+          "company_name": "字节跳动",
+          "source_id": "watch-byte",
+          "title": "AI产品设计师（美学评测方向） - TikTok设计",
+          "official_url": "https://jobs.bytedance.com/campus/position/7713882911276288309/detail",
+          "location": "上海、北京"
+        }
+      ]
     },
     {
       "company": "作业帮",
@@ -257,8 +265,8 @@
     {
       "company": "BOSS直聘",
       "source_id": "watch-sheet-126",
-      "status": "没有新增",
-      "detail": "",
+      "status": "异常",
+      "detail": "未验证到可读职位列表；",
       "jobs": []
     },
     {
