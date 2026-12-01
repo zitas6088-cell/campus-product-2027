@@ -25338,6 +25338,18 @@
     "字节跳动:7713882911276288309": {
       "sent_at": "2026-11-30T09:48:20.438131+00:00",
       "title": "AI产品设计师（美学评测方向） - TikTok设计"
+    },
+    "字节跳动:7714263201006323973": {
+      "sent_at": "2026-12-01T17:21:17.518978+00:00",
+      "title": "用户增长运营产品经理 - 财经业务"
+    },
+    "字节跳动:7714266491877214517": {
+      "sent_at": "2026-12-01T17:21:17.518978+00:00",
+      "title": "支付应用产品经理 - 财经业务"
+    },
+    "字节跳动:7667843386288245045": {
+      "sent_at": "2026-12-01T17:21:17.518978+00:00",
+      "title": "用户增长投放经理（抖音AI产品人才校招） - 抖音"
     }
   },
   "scope_baselines": {
@@ -25370,32 +25382,6 @@
     "watch-sheet-009": "2026-11-01-priority24-v1"
   },
   "company_status_contexts": {
-    "2026-11-27T09:00+08:00": {
-      "jobs": {
-        "字节跳动:7712701429318158597": {
-          "company_name": "字节跳动",
-          "source_id": "watch-byte",
-          "title": "模型数据策略与评测产品经理（Seedream） - AI数据与安全",
-          "official_url": "https://jobs.bytedance.com/campus/position/7712701429318158597/detail",
-          "location": "北京"
-        },
-        "字节跳动:7712701296005581061": {
-          "company_name": "字节跳动",
-          "source_id": "watch-byte",
-          "title": "模型数据策略与评测产品经理（Seedance） - AI数据与安全",
-          "official_url": "https://jobs.bytedance.com/campus/position/7712701296005581061/detail",
-          "location": "北京"
-        },
-        "小米:3a3ef742049c0dcaa2b6c240": {
-          "company_name": "小米",
-          "source_id": "watch-sheet-021",
-          "title": "供应商直连产品运营助理",
-          "official_url": "https://xiaomi.jobs.f.mioffice.cn/campus/position/7709074945129318666/detail",
-          "location": ""
-        }
-      },
-      "first_sources": []
-    },
     "2026-11-27T15:00+08:00": {
       "jobs": {
         "迅雷:47bb9110e2ffd9ff5627e5de": {
@@ -25445,6 +25431,32 @@
     },
     "2026-11-30T15:00+08:00": {
       "jobs": {},
+      "first_sources": []
+    },
+    "2026-12-01T09:00+08:00": {
+      "jobs": {
+        "字节跳动:7714263201006323973": {
+          "company_name": "字节跳动",
+          "source_id": "watch-byte",
+          "title": "用户增长运营产品经理 - 财经业务",
+          "official_url": "https://jobs.bytedance.com/campus/position/7714263201006323973/detail",
+          "location": "北京"
+        },
+        "字节跳动:7714266491877214517": {
+          "company_name": "字节跳动",
+          "source_id": "watch-byte",
+          "title": "支付应用产品经理 - 财经业务",
+          "official_url": "https://jobs.bytedance.com/campus/position/7714266491877214517/detail",
+          "location": "北京"
+        },
+        "字节跳动:7667843386288245045": {
+          "company_name": "字节跳动",
+          "source_id": "watch-byte",
+          "title": "用户增长投放经理（抖音AI产品人才校招） - 抖音",
+          "official_url": "https://jobs.bytedance.com/campus/position/7667843386288245045/detail",
+          "location": "北京、上海、深圳"
+        }
+      },
       "first_sources": []
     }
   }

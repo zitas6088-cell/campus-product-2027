@@ -1,12 +1,12 @@
 {
-  "slot": "2026-11-30T15:00+08:00",
-  "generated_at": "2026-12-01 04:11",
+  "slot": "2026-12-01T09:00+08:00",
+  "generated_at": "2026-12-02 01:21",
   "companies": [
     {
       "company": "360集团",
       "source_id": "watch-sheet-139",
-      "status": "异常",
-      "detail": "未验证到可读职位列表；",
+      "status": "没有新增",
+      "detail": "",
       "jobs": []
     },
     {
@@ -26,15 +26,15 @@
     {
       "company": "哔哩哔哩",
       "source_id": "watch-sheet-016",
-      "status": "异常",
-      "detail": "未验证到可读职位列表；TimeoutError: Page.goto: Timeout 25000ms exceeded. Call log: - navigating to \"https://jobs.bilibili.com/campus/\", waiting until \"domcontentloaded\" ; ",
+      "status": "没有新增",
+      "detail": "",
       "jobs": []
     },
     {
       "company": "传音控股",
       "source_id": "watch-sheet-046",
-      "status": "没有新增",
-      "detail": "",
+      "status": "异常",
+      "detail": "未验证到可读职位列表；",
       "jobs": []
     },
     {
@@ -75,15 +75,15 @@
     {
       "company": "哈啰",
       "source_id": "watch-sheet-111",
-      "status": "异常",
-      "detail": "未验证到可读职位列表；",
+      "status": "没有新增",
+      "detail": "",
       "jobs": []
     },
     {
       "company": "海康威视",
       "source_id": "watch-sheet-079",
       "status": "异常",
-      "detail": "未验证到可读职位列表；TimeoutError: Locator.click: Timeout 3500ms exceeded. Call log: - waiting for get_by_role(\"button\", name=re.compile(r\"^(搜\\s*索|查\\s*询|搜索职位|搜索岗位|搜索职位|百度",
+      "detail": "产品标题尚未取得可验证岗位详情：【2027校园招聘】产品市场专员、【2027校园招聘】产品管理工程师、【2027校园招聘】产品质量工程师、【2027校园招聘】新产品导入工程师、【2027校园招聘】海外产品售前工程师",
       "jobs": []
     },
     {
@@ -96,8 +96,8 @@
     {
       "company": "科大讯飞",
       "source_id": "watch-sheet-029",
-      "status": "没有新增",
-      "detail": "",
+      "status": "异常",
+      "detail": "未验证到可读职位列表；",
       "jobs": []
     },
     {
@@ -159,8 +159,8 @@
     {
       "company": "收钱吧",
       "source_id": "watch-sheet-138",
-      "status": "异常",
-      "detail": "未验证到可读职位列表；",
+      "status": "没有新增",
+      "detail": "",
       "jobs": []
     },
     {
@@ -208,8 +208,8 @@
     {
       "company": "小米",
       "source_id": "watch-sheet-021",
-      "status": "异常",
-      "detail": "未验证到可读职位列表；TimeoutError: Page.goto: Timeout 25000ms exceeded. Call log: - navigating to \"https://xiaomi.jobs.f.mioffice.cn/campus/\", waiting until \"domcontentlo",
+      "status": "没有新增",
+      "detail": "",
       "jobs": []
     },
     {
@@ -222,8 +222,8 @@
     {
       "company": "迅雷",
       "source_id": "watch-sheet-062",
-      "status": "没有新增",
-      "detail": "",
+      "status": "异常",
+      "detail": "未验证到可读职位列表；TimeoutError: Page.goto: Timeout 25000ms exceeded. Call log: - navigating to \"https://hr.xunlei.com/\", waiting until \"domcontentloaded\"",
       "jobs": []
     },
     {
@@ -243,9 +243,31 @@
     {
       "company": "字节跳动",
       "source_id": "watch-byte",
-      "status": "没有新增",
+      "status": "新增",
       "detail": "",
-      "jobs": []
+      "jobs": [
+        {
+          "company_name": "字节跳动",
+          "source_id": "watch-byte",
+          "title": "用户增长运营产品经理 - 财经业务",
+          "official_url": "https://jobs.bytedance.com/campus/position/7714263201006323973/detail",
+          "location": "北京"
+        },
+        {
+          "company_name": "字节跳动",
+          "source_id": "watch-byte",
+          "title": "支付应用产品经理 - 财经业务",
+          "official_url": "https://jobs.bytedance.com/campus/position/7714266491877214517/detail",
+          "location": "北京"
+        },
+        {
+          "company_name": "字节跳动",
+          "source_id": "watch-byte",
+          "title": "用户增长投放经理（抖音AI产品人才校招） - 抖音",
+          "official_url": "https://jobs.bytedance.com/campus/position/7667843386288245045/detail",
+          "location": "北京、上海、深圳"
+        }
+      ]
     },
     {
       "company": "作业帮",
@@ -292,8 +314,8 @@
     {
       "company": "vivo",
       "source_id": "watch-sheet-022",
-      "status": "没有新增",
-      "detail": "",
+      "status": "异常",
+      "detail": "未验证到可读职位列表；TimeoutError: Locator.wait_for: Timeout 18000ms exceeded. Call log: - waiting for locator(\"[class*=\\\"JobTitle\\\"]\").first to be visible",
       "jobs": []
     },
     {
