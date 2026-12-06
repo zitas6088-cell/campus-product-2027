@@ -1,5 +1,77 @@
 [
   {
+    "dedup_key": "49c2bbea30e2382d",
+    "source_id": "watch-meituan",
+    "company_name": "美团",
+    "title": "美团拼好饭-连锁品牌拓展经理",
+    "location": "南宁市、重庆市、昆明市",
+    "official_url": "https://zhaopin.meituan.com/jobdetail?jobUnionId=4615139890",
+    "first_seen": "2026-10-31T03:48:09.969659+00:00",
+    "last_seen": "2026-12-06T08:41:20.523398+00:00",
+    "archived_at": "2026-12-06T16:15:18.502909+00:00",
+    "match_score": 135
+  },
+  {
+    "dedup_key": "0298a7d2e74be122",
+    "source_id": "watch-meituan",
+    "company_name": "美团",
+    "title": "Keeta技术-Java高级开发工程师（用户交易方向）",
+    "location": "北京市",
+    "official_url": "https://zhaopin.meituan.com/jobdetail?jobUnionId=3554502969",
+    "first_seen": "2026-10-31T03:48:09.969659+00:00",
+    "last_seen": "2026-12-06T08:41:20.523398+00:00",
+    "archived_at": "2026-12-06T16:15:18.502909+00:00",
+    "match_score": 127
+  },
+  {
+    "dedup_key": "c364b5e05c09e1d1",
+    "source_id": "watch-meituan",
+    "company_name": "美团",
+    "title": "小象超市-华东分区经理",
+    "location": "上海市、无锡市、苏州市、南通市、常州市",
+    "official_url": "https://zhaopin.meituan.com/jobdetail?jobUnionId=4754091914",
+    "first_seen": "2026-10-31T03:48:09.969659+00:00",
+    "last_seen": "2026-12-06T08:41:20.523398+00:00",
+    "archived_at": "2026-12-06T16:15:18.502909+00:00",
+    "match_score": 118
+  },
+  {
+    "dedup_key": "9019a1c6ca4d47e0",
+    "source_id": "watch-meituan",
+    "company_name": "美团",
+    "title": "商户运营专员-商户运营一区",
+    "location": "成都市",
+    "official_url": "https://zhaopin.meituan.com/jobdetail?jobUnionId=2705850239",
+    "first_seen": "2026-10-31T03:48:09.969659+00:00",
+    "last_seen": "2026-12-06T08:41:20.523398+00:00",
+    "archived_at": "2026-12-06T16:15:18.502909+00:00",
+    "match_score": 92
+  },
+  {
+    "dedup_key": "c5031c61076672d5",
+    "source_id": "watch-meituan",
+    "company_name": "美团",
+    "title": "安全事务经理",
+    "location": "北京市、石家庄市、合肥市、济南市、郑州市、武汉市、成都市、西安市",
+    "official_url": "https://zhaopin.meituan.com/jobdetail?jobUnionId=4517231858",
+    "first_seen": "2026-10-31T03:48:09.969659+00:00",
+    "last_seen": "2026-12-06T08:41:20.523398+00:00",
+    "archived_at": "2026-12-06T16:15:18.502909+00:00",
+    "match_score": 73
+  },
+  {
+    "dedup_key": "129543afed818c83",
+    "source_id": "watch-meituan",
+    "company_name": "美团",
+    "title": "小象售后退款体验策略运营",
+    "location": "北京市",
+    "official_url": "https://zhaopin.meituan.com/jobdetail?jobUnionId=4528791808",
+    "first_seen": "2026-10-31T03:48:09.969659+00:00",
+    "last_seen": "2026-12-06T08:41:20.523398+00:00",
+    "archived_at": "2026-12-06T16:15:18.502909+00:00",
+    "match_score": 67
+  },
+  {
     "dedup_key": "4d5cb19f248d1c67",
     "source_id": "watch-sheet-021",
     "company_name": "小米",
