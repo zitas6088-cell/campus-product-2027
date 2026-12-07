@@ -25358,6 +25358,10 @@
     "字节跳动:7716475874686716213": {
       "sent_at": "2026-12-07T09:47:20.339919+00:00",
       "title": "品牌广告产品运营 - 番茄小说"
+    },
+    "字节跳动:7716494349216041269": {
+      "sent_at": "2026-12-07T20:45:44.943188+00:00",
+      "title": "增长平台产品经理（抖音AI产品人才校招） - 抖音"
     }
   },
   "scope_baselines": {
@@ -25390,10 +25394,6 @@
     "watch-sheet-009": "2026-11-01-priority24-v1"
   },
   "company_status_contexts": {
-    "2026-12-03T15:00+08:00": {
-      "jobs": {},
-      "first_sources": []
-    },
     "2026-12-04T09:00+08:00": {
       "jobs": {},
       "first_sources": []
@@ -25433,6 +25433,18 @@
           "title": "品牌广告产品运营 - 番茄小说",
           "official_url": "https://jobs.bytedance.com/campus/position/7716475874686716213/detail",
           "location": "北京"
+        }
+      },
+      "first_sources": []
+    },
+    "2026-12-07T15:00+08:00": {
+      "jobs": {
+        "字节跳动:7716494349216041269": {
+          "company_name": "字节跳动",
+          "source_id": "watch-byte",
+          "title": "增长平台产品经理（抖音AI产品人才校招） - 抖音",
+          "official_url": "https://jobs.bytedance.com/campus/position/7716494349216041269/detail",
+          "location": "北京、上海"
         }
       },
       "first_sources": []

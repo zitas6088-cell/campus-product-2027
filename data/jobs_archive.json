@@ -1,5 +1,125 @@
 [
   {
+    "dedup_key": "c5643adb90fefc3e",
+    "source_id": "watch-sheet-021",
+    "company_name": "小米",
+    "title": "产品操盘专员-AIoT-葡语-外派",
+    "location": "",
+    "official_url": "https://xiaomi.jobs.f.mioffice.cn/campus/position/7670935581257713958/detail",
+    "first_seen": "2026-11-28T08:48:19.214338+00:00",
+    "last_seen": "2026-12-07T09:40:42.106580+00:00",
+    "archived_at": "2026-12-07T20:39:27.793700+00:00",
+    "match_score": 131
+  },
+  {
+    "dedup_key": "31cc39c3a0e4e092",
+    "source_id": "watch-sheet-021",
+    "company_name": "小米",
+    "title": "产品经理（开发者服务）",
+    "location": "",
+    "official_url": "https://xiaomi.jobs.f.mioffice.cn/campus/position/7670923940260301075/detail",
+    "first_seen": "2026-11-22T07:54:48.526040+00:00",
+    "last_seen": "2026-12-07T09:40:42.106580+00:00",
+    "archived_at": "2026-12-07T20:39:27.793700+00:00",
+    "match_score": 161
+  },
+  {
+    "dedup_key": "0b276df53c90fdb3",
+    "source_id": "watch-meituan",
+    "company_name": "美团",
+    "title": "无人车业务部-商超零售行业KA",
+    "location": "北京市、上海市、深圳市",
+    "official_url": "https://zhaopin.meituan.com/jobdetail?jobUnionId=4611956079",
+    "first_seen": "2026-11-25T09:43:23.140143+00:00",
+    "last_seen": "2026-12-07T09:40:42.106580+00:00",
+    "archived_at": "2026-12-07T20:39:27.793700+00:00",
+    "match_score": 75
+  },
+  {
+    "dedup_key": "fbfe9b79b66b7a3e",
+    "source_id": "watch-meituan",
+    "company_name": "美团",
+    "title": "两性健康运营组-产品运营岗",
+    "location": "北京市",
+    "official_url": "https://zhaopin.meituan.com/jobdetail?jobUnionId=4776976941",
+    "first_seen": "2026-10-31T03:48:09.969659+00:00",
+    "last_seen": "2026-12-07T09:40:42.106580+00:00",
+    "archived_at": "2026-12-07T20:39:27.793700+00:00",
+    "match_score": 126
+  },
+  {
+    "dedup_key": "126fbda965bbc12b",
+    "source_id": "watch-meituan",
+    "company_name": "美团",
+    "title": "小象超市-上海PC运营主管",
+    "location": "上海市",
+    "official_url": "https://zhaopin.meituan.com/jobdetail?jobUnionId=4813429751",
+    "first_seen": "2026-10-31T03:48:09.969659+00:00",
+    "last_seen": "2026-12-07T09:40:42.106580+00:00",
+    "archived_at": "2026-12-07T20:39:27.793700+00:00",
+    "match_score": 106
+  },
+  {
+    "dedup_key": "536509bee4842be0",
+    "source_id": "watch-meituan",
+    "company_name": "美团",
+    "title": "下沉市场-广告渠道销售运营",
+    "location": "北京市",
+    "official_url": "https://zhaopin.meituan.com/jobdetail?jobUnionId=3667346136",
+    "first_seen": "2026-10-31T03:48:09.969659+00:00",
+    "last_seen": "2026-12-07T09:40:42.106580+00:00",
+    "archived_at": "2026-12-07T20:39:27.793700+00:00",
+    "match_score": 97
+  },
+  {
+    "dedup_key": "5b468f970494c274",
+    "source_id": "watch-meituan",
+    "company_name": "美团",
+    "title": "快乐猴城市品控",
+    "location": "杭州市",
+    "official_url": "https://zhaopin.meituan.com/jobdetail?jobUnionId=4830587877",
+    "first_seen": "2026-11-06T07:50:52.200860+00:00",
+    "last_seen": "2026-12-07T09:40:42.106580+00:00",
+    "archived_at": "2026-12-07T20:39:27.793700+00:00",
+    "match_score": 88
+  },
+  {
+    "dedup_key": "89e25c688485bbf5",
+    "source_id": "watch-meituan",
+    "company_name": "美团",
+    "title": "电话销售",
+    "location": "成都市",
+    "official_url": "https://zhaopin.meituan.com/jobdetail?jobUnionId=3690550680",
+    "first_seen": "2026-10-31T03:48:09.969659+00:00",
+    "last_seen": "2026-12-07T09:40:42.106580+00:00",
+    "archived_at": "2026-12-07T20:39:27.793700+00:00",
+    "match_score": 60
+  },
+  {
+    "dedup_key": "77ebbf408788d043",
+    "source_id": "watch-meituan",
+    "company_name": "美团",
+    "title": "广州蔬菜招商采购专家",
+    "location": "广州市、佛山市",
+    "official_url": "https://zhaopin.meituan.com/jobdetail?jobUnionId=4873617367",
+    "first_seen": "2026-10-31T03:48:09.969659+00:00",
+    "last_seen": "2026-12-07T09:40:42.106580+00:00",
+    "archived_at": "2026-12-07T20:39:27.793700+00:00",
+    "match_score": 32
+  },
+  {
+    "dedup_key": "0dc398b3044e8e52",
+    "source_id": "watch-meituan",
+    "company_name": "美团",
+    "title": "丽人大客户经理",
+    "location": "上海市",
+    "official_url": "https://zhaopin.meituan.com/jobdetail?jobUnionId=4754894433",
+    "first_seen": "2026-10-31T03:48:09.969659+00:00",
+    "last_seen": "2026-12-07T09:40:42.106580+00:00",
+    "archived_at": "2026-12-07T20:39:27.793700+00:00",
+    "match_score": 0
+  },
+  {
     "dedup_key": "f3441cff70ca8e94",
     "source_id": "watch-xhs",
     "company_name": "小红书",
@@ -5304,18 +5424,6 @@
     "match_score": 137
   },
   {
-    "dedup_key": "c5643adb90fefc3e",
-    "source_id": "watch-sheet-021",
-    "company_name": "小米",
-    "title": "产品操盘专员-AIoT-葡语-外派",
-    "location": "",
-    "official_url": "https://xiaomi.jobs.f.mioffice.cn/campus/position/7670935581257713958/detail",
-    "first_seen": "2026-11-26T17:39:04.606306+00:00",
-    "last_seen": "2026-11-27T09:35:21.010580+00:00",
-    "archived_at": "2026-11-27T17:21:46.055041+00:00",
-    "match_score": 131
-  },
-  {
     "dedup_key": "33676bcbcbcfc080",
     "source_id": "watch-sheet-021",
     "company_name": "小米",
@@ -7906,18 +8014,6 @@
     "last_seen": "2026-11-21T15:13:19.264582+00:00",
     "archived_at": "2026-11-22T07:54:48.526040+00:00",
     "match_score": 90
-  },
-  {
-    "dedup_key": "31cc39c3a0e4e092",
-    "source_id": "watch-sheet-021",
-    "company_name": "小米",
-    "title": "产品经理（开发者服务）",
-    "location": "",
-    "official_url": "https://xiaomi.jobs.f.mioffice.cn/campus/position/7670923940260301075/detail",
-    "first_seen": "2026-11-20T08:18:56.339787+00:00",
-    "last_seen": "2026-11-21T08:10:37.918878+00:00",
-    "archived_at": "2026-11-21T15:13:19.264582+00:00",
-    "match_score": 161
   },
   {
     "dedup_key": "55d25ed7f864cf52",
@@ -12394,18 +12490,6 @@
     "last_seen": "2026-11-11T07:40:03.994087+00:00",
     "archived_at": "2026-11-12T08:09:12.052222+00:00",
     "match_score": 79
-  },
-  {
-    "dedup_key": "0b276df53c90fdb3",
-    "source_id": "watch-meituan",
-    "company_name": "美团",
-    "title": "无人车业务部-商超零售行业KA",
-    "location": "北京市、上海市、深圳市",
-    "official_url": "https://zhaopin.meituan.com/jobdetail?jobUnionId=4611956079",
-    "first_seen": "2026-10-31T03:48:09.969659+00:00",
-    "last_seen": "2026-11-11T07:40:03.994087+00:00",
-    "archived_at": "2026-11-12T08:09:12.052222+00:00",
-    "match_score": 75
   },
   {
     "dedup_key": "4d36bdc3a48de9e8",
