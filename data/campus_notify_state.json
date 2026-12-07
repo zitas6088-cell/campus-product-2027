@@ -25350,6 +25350,14 @@
     "字节跳动:7667843386288245045": {
       "sent_at": "2026-12-01T17:21:17.518978+00:00",
       "title": "用户增长投放经理（抖音AI产品人才校招） - 抖音"
+    },
+    "字节跳动:7716487919002962229": {
+      "sent_at": "2026-12-07T09:47:20.339919+00:00",
+      "title": "金融风控产品经理 - 国际支付"
+    },
+    "字节跳动:7716475874686716213": {
+      "sent_at": "2026-12-07T09:47:20.339919+00:00",
+      "title": "品牌广告产品运营 - 番茄小说"
     }
   },
   "scope_baselines": {
@@ -25382,10 +25390,6 @@
     "watch-sheet-009": "2026-11-01-priority24-v1"
   },
   "company_status_contexts": {
-    "2026-12-02T09:00+08:00": {
-      "jobs": {},
-      "first_sources": []
-    },
     "2026-12-03T15:00+08:00": {
       "jobs": {},
       "first_sources": []
@@ -25412,6 +25416,25 @@
     },
     "2026-12-06T15:00+08:00": {
       "jobs": {},
+      "first_sources": []
+    },
+    "2026-12-07T09:00+08:00": {
+      "jobs": {
+        "字节跳动:7716487919002962229": {
+          "company_name": "字节跳动",
+          "source_id": "watch-byte",
+          "title": "金融风控产品经理 - 国际支付",
+          "official_url": "https://jobs.bytedance.com/campus/position/7716487919002962229/detail",
+          "location": "北京、上海"
+        },
+        "字节跳动:7716475874686716213": {
+          "company_name": "字节跳动",
+          "source_id": "watch-byte",
+          "title": "品牌广告产品运营 - 番茄小说",
+          "official_url": "https://jobs.bytedance.com/campus/position/7716475874686716213/detail",
+          "location": "北京"
+        }
+      },
       "first_sources": []
     }
   }

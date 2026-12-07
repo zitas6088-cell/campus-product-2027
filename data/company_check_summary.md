@@ -1,11 +1,11 @@
-2027届产品岗逐公司检查结果｜2026-12-06 15:00（北京时间）
-完成时间：2026-12-07 00:21
-共43家公司：新增0家；没有新增33家；异常10家。
+2027届产品岗逐公司检查结果｜2026-12-07 09:00（北京时间）
+完成时间：2026-12-07 17:47
+共43家公司：新增1家；没有新增37家；异常5家。
 新增仅指官网确认适用2027届的产品相关正式校招。
-运行记录：https://github.com/zitas6088-cell/campus-product-2027/actions/runs/47671844864
+运行记录：https://github.com/zitas6088-cell/campus-product-2027/actions/runs/47792308080
 第1/1条
 
-360集团：异常（未验证到可读职位列表；）
+360集团：没有新增
 
 爱奇艺：没有新增
 
@@ -27,7 +27,7 @@
 
 哈啰：没有新增
 
-海康威视：异常（产品标题尚未取得可验证岗位详情：【2027校园招聘】产品市场专员、【2027校园招聘】产品管理工程师、【2027校园招聘】产品质量工程师、【2027校园招聘】海外产品售前工程师）
+海康威视：没有新增
 
 京东：没有新增
 
@@ -49,7 +49,7 @@
 
 商汤科技：没有新增
 
-收钱吧：异常（未验证到可读职位列表；）
+收钱吧：没有新增
 
 顺丰科技：没有新增
 
@@ -63,17 +63,23 @@
 
 小红书：没有新增
 
-小米：异常（未验证到可读职位列表；TimeoutError: Page.goto: Timeout 25000ms exceeded. Call log: - navigating to "https://xiaomi.jobs.f.mioffice.cn/campus/", waiting until "domcontentlo）
+小米：没有新增
 
 携程集团：异常（产品标题尚未取得可验证岗位详情：2023届｜机票事业群｜产品经理）
 
-迅雷：异常（未验证到可读职位列表；Error: Page.content: Unable to retrieve content because the page is navigating and changing the content.）
+迅雷：没有新增
 
 用友网络：没有新增
 
 知乎：没有新增
 
-字节跳动：没有新增
+字节跳动：新增 2个岗位
+
+  字节跳动｜金融风控产品经理 - 国际支付
+https://jobs.bytedance.com/campus/position/7716487919002962229/detail
+
+  字节跳动｜品牌广告产品运营 - 番茄小说
+https://jobs.bytedance.com/campus/position/7716475874686716213/detail
 
 作业帮：没有新增
 
