@@ -1,5 +1,101 @@
 [
   {
+    "dedup_key": "f3441cff70ca8e94",
+    "source_id": "watch-xhs",
+    "company_name": "小红书",
+    "title": "【2027校招】Product Engineer-产品工程师（AI 全栈方向）-电商商家/商品/履约",
+    "location": "北京市，上海市，杭州市",
+    "official_url": "https://job.xiaohongshu.com/campus/position?positionId=22480",
+    "first_seen": "2026-12-09T12:33:59.419258+00:00",
+    "last_seen": "2026-12-09T12:33:59.419258+00:00",
+    "archived_at": "2026-12-09T22:14:39.793641+00:00",
+    "match_score": 176
+  },
+  {
+    "dedup_key": "dd72710838eb53e3",
+    "source_id": "watch-byte",
+    "company_name": "字节跳动",
+    "title": "AI产品经理（CRM方向） - 抖音电商",
+    "location": "北京、上海",
+    "official_url": "https://jobs.bytedance.com/campus/position/7667523818756655413/detail",
+    "first_seen": "2026-10-31T03:48:09.969659+00:00",
+    "last_seen": "2026-12-09T12:33:59.419258+00:00",
+    "archived_at": "2026-12-09T22:14:39.793641+00:00",
+    "match_score": 214
+  },
+  {
+    "dedup_key": "3e7dc37d6b0a6094",
+    "source_id": "watch-meituan",
+    "company_name": "美团",
+    "title": "无人车硬件产品经理- 补能和运维",
+    "location": "北京市、深圳市",
+    "official_url": "https://zhaopin.meituan.com/jobdetail?jobUnionId=4494977612",
+    "first_seen": "2026-10-31T03:48:09.969659+00:00",
+    "last_seen": "2026-12-09T12:33:59.419258+00:00",
+    "archived_at": "2026-12-09T22:14:39.793641+00:00",
+    "match_score": 178
+  },
+  {
+    "dedup_key": "49bc41ebb4a2dddd",
+    "source_id": "watch-meituan",
+    "company_name": "美团",
+    "title": "大模型运营",
+    "location": "北京市、上海市",
+    "official_url": "https://zhaopin.meituan.com/jobdetail?jobUnionId=4939132432",
+    "first_seen": "2026-11-19T16:28:33.521368+00:00",
+    "last_seen": "2026-12-09T12:33:59.419258+00:00",
+    "archived_at": "2026-12-09T22:14:39.793641+00:00",
+    "match_score": 174
+  },
+  {
+    "dedup_key": "cd34dc91333374db",
+    "source_id": "watch-meituan",
+    "company_name": "美团",
+    "title": "美团闪购-域内渠道拓展（用增方向）",
+    "location": "北京市",
+    "official_url": "https://zhaopin.meituan.com/jobdetail?jobUnionId=4597325523",
+    "first_seen": "2026-10-31T03:48:09.969659+00:00",
+    "last_seen": "2026-12-09T12:33:59.419258+00:00",
+    "archived_at": "2026-12-09T22:14:39.793641+00:00",
+    "match_score": 125
+  },
+  {
+    "dedup_key": "baa0de98672a4775",
+    "source_id": "watch-meituan",
+    "company_name": "美团",
+    "title": "用户推广—分区城市经理",
+    "location": "深圳市、广州市、杭州市",
+    "official_url": "https://zhaopin.meituan.com/jobdetail?jobUnionId=4470208578",
+    "first_seen": "2026-10-31T03:48:09.969659+00:00",
+    "last_seen": "2026-12-09T12:33:59.419258+00:00",
+    "archived_at": "2026-12-09T22:14:39.793641+00:00",
+    "match_score": 105
+  },
+  {
+    "dedup_key": "c98afd6e46ebf220",
+    "source_id": "watch-meituan",
+    "company_name": "美团",
+    "title": "KSA-选址运营",
+    "location": "利雅得",
+    "official_url": "https://zhaopin.meituan.com/jobdetail?jobUnionId=4831014322",
+    "first_seen": "2026-10-31T03:48:09.969659+00:00",
+    "last_seen": "2026-12-09T12:33:59.419258+00:00",
+    "archived_at": "2026-12-09T22:14:39.793641+00:00",
+    "match_score": 98
+  },
+  {
+    "dedup_key": "f26d5c00434143ea",
+    "source_id": "watch-meituan",
+    "company_name": "美团",
+    "title": "库存健康管理（Inventory Health Management）",
+    "location": "北京市",
+    "official_url": "https://zhaopin.meituan.com/jobdetail?jobUnionId=4878682514",
+    "first_seen": "2026-10-31T03:48:09.969659+00:00",
+    "last_seen": "2026-12-09T12:33:59.419258+00:00",
+    "archived_at": "2026-12-09T22:14:39.793641+00:00",
+    "match_score": 66
+  },
+  {
     "dedup_key": "22a16cc6b3a79d4e",
     "source_id": "watch-sheet-021",
     "company_name": "小米",
@@ -526,18 +622,6 @@
     "last_seen": "2026-12-08T19:25:50.468483+00:00",
     "archived_at": "2026-12-09T12:33:59.419258+00:00",
     "match_score": 0
-  },
-  {
-    "dedup_key": "f3441cff70ca8e94",
-    "source_id": "watch-xhs",
-    "company_name": "小红书",
-    "title": "【2027校招】Product Engineer-产品工程师（AI 全栈方向）-电商商家/商品/履约",
-    "location": "北京市，上海市，杭州市",
-    "official_url": "https://job.xiaohongshu.com/campus/position?positionId=22480",
-    "first_seen": "2026-12-07T20:39:27.793700+00:00",
-    "last_seen": "2026-12-08T11:47:18.485989+00:00",
-    "archived_at": "2026-12-08T19:25:50.468483+00:00",
-    "match_score": 176
   },
   {
     "dedup_key": "f3b736790718a16e",
