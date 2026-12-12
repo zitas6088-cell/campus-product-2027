@@ -1,5 +1,125 @@
 [
   {
+    "dedup_key": "b55f0a001140fe76",
+    "source_id": "watch-sheet-021",
+    "company_name": "小米",
+    "title": "产品操盘专员-手机-俄语",
+    "location": "",
+    "official_url": "https://xiaomi.jobs.f.mioffice.cn/campus/position/7670884590122699054/detail",
+    "first_seen": "2026-12-10T15:13:59.239430+00:00",
+    "last_seen": "2026-12-11T16:16:04.664850+00:00",
+    "archived_at": "2026-12-12T00:20:26.850629+00:00",
+    "match_score": 149
+  },
+  {
+    "dedup_key": "706e03d5c86c2cb3",
+    "source_id": "watch-sheet-019",
+    "company_name": "得物App",
+    "title": "【27届校招】商家履约产品运营-得物国际",
+    "location": "",
+    "official_url": "https://campus.dewu.com/578078/position/7677512811878189331/detail",
+    "first_seen": "2026-12-06T08:41:20.523398+00:00",
+    "last_seen": "2026-12-11T16:16:04.664850+00:00",
+    "archived_at": "2026-12-12T00:20:26.850629+00:00",
+    "match_score": 134
+  },
+  {
+    "dedup_key": "136efc9c2be85efe",
+    "source_id": "watch-sheet-019",
+    "company_name": "得物App",
+    "title": "【27届校招】商家策略产品经理-得物国际",
+    "location": "",
+    "official_url": "https://campus.dewu.com/578078/position/7677512811879614739/detail",
+    "first_seen": "2026-11-30T20:05:46.560197+00:00",
+    "last_seen": "2026-12-11T16:16:04.664850+00:00",
+    "archived_at": "2026-12-12T00:20:26.850629+00:00",
+    "match_score": 179
+  },
+  {
+    "dedup_key": "f0b7482fbe570737",
+    "source_id": "watch-sheet-019",
+    "company_name": "得物App",
+    "title": "【27届校招】商家工具产品经理-得物国际",
+    "location": "",
+    "official_url": "https://campus.dewu.com/578078/position/7677507816106084635/detail",
+    "first_seen": "2026-11-30T20:05:46.560197+00:00",
+    "last_seen": "2026-12-11T16:16:04.664850+00:00",
+    "archived_at": "2026-12-12T00:20:26.850629+00:00",
+    "match_score": 171
+  },
+  {
+    "dedup_key": "ee3e6398c5c6903e",
+    "source_id": "watch-sheet-019",
+    "company_name": "得物App",
+    "title": "【27届校招】流量策略产品经理",
+    "location": "",
+    "official_url": "https://campus.dewu.com/578078/position/7670397694233332018/detail",
+    "first_seen": "2026-11-30T20:05:46.560197+00:00",
+    "last_seen": "2026-12-11T16:16:04.664850+00:00",
+    "archived_at": "2026-12-12T00:20:26.850629+00:00",
+    "match_score": 208
+  },
+  {
+    "dedup_key": "2f7bc4d4715c8910",
+    "source_id": "watch-sheet-019",
+    "company_name": "得物App",
+    "title": "【27届校招】推荐策略产品经理",
+    "location": "",
+    "official_url": "https://campus.dewu.com/578078/position/7670395681446136107/detail",
+    "first_seen": "2026-11-30T20:05:46.560197+00:00",
+    "last_seen": "2026-12-11T16:16:04.664850+00:00",
+    "archived_at": "2026-12-12T00:20:26.850629+00:00",
+    "match_score": 196
+  },
+  {
+    "dedup_key": "7cb9b3cb2c5ea83f",
+    "source_id": "watch-sheet-019",
+    "company_name": "得物App",
+    "title": "【27届校招】搜索策略产品经理",
+    "location": "",
+    "official_url": "https://campus.dewu.com/578078/position/7670395504521431315/detail",
+    "first_seen": "2026-11-03T07:33:38.216793+00:00",
+    "last_seen": "2026-12-11T16:16:04.664850+00:00",
+    "archived_at": "2026-12-12T00:20:26.850629+00:00",
+    "match_score": 176
+  },
+  {
+    "dedup_key": "86255dc8b188776c",
+    "source_id": "watch-sheet-019",
+    "company_name": "得物App",
+    "title": "【27届校招】项目产品运营-消电食饮虚拟业务",
+    "location": "",
+    "official_url": "https://campus.dewu.com/578078/position/7672088309460781375/detail",
+    "first_seen": "2026-11-03T07:33:38.216793+00:00",
+    "last_seen": "2026-12-11T16:16:04.664850+00:00",
+    "archived_at": "2026-12-12T00:20:26.850629+00:00",
+    "match_score": 156
+  },
+  {
+    "dedup_key": "ce0829cb4fd9c49a",
+    "source_id": "watch-xhs",
+    "company_name": "小红书",
+    "title": "【2027校招】AI Agent工程师（大模型 AI 应用开发方向）-审核研发",
+    "location": "北京市，上海市，杭州市",
+    "official_url": "https://job.xiaohongshu.com/campus/position?positionId=21969",
+    "first_seen": "2026-10-31T03:48:09.969659+00:00",
+    "last_seen": "2026-12-11T16:16:04.664850+00:00",
+    "archived_at": "2026-12-12T00:20:26.850629+00:00",
+    "match_score": 155
+  },
+  {
+    "dedup_key": "3c9e3f838e2239a8",
+    "source_id": "watch-xhs",
+    "company_name": "小红书",
+    "title": "【REDstar】智能流媒体传输算法工程师",
+    "location": "北京市，上海市",
+    "official_url": "https://job.xiaohongshu.com/campus/position?positionId=21953",
+    "first_seen": "2026-10-31T03:48:09.969659+00:00",
+    "last_seen": "2026-12-11T16:16:04.664850+00:00",
+    "archived_at": "2026-12-12T00:20:26.850629+00:00",
+    "match_score": 152
+  },
+  {
     "dedup_key": "f3b736790718a16e",
     "source_id": "watch-sheet-021",
     "company_name": "小米",
@@ -1186,18 +1306,6 @@
     "last_seen": "2026-12-08T19:25:50.468483+00:00",
     "archived_at": "2026-12-09T12:33:59.419258+00:00",
     "match_score": 137
-  },
-  {
-    "dedup_key": "b55f0a001140fe76",
-    "source_id": "watch-sheet-021",
-    "company_name": "小米",
-    "title": "产品操盘专员-手机-俄语",
-    "location": "",
-    "official_url": "https://xiaomi.jobs.f.mioffice.cn/campus/position/7670884590122699054/detail",
-    "first_seen": "2026-11-19T08:39:26.800586+00:00",
-    "last_seen": "2026-12-08T19:25:50.468483+00:00",
-    "archived_at": "2026-12-09T12:33:59.419258+00:00",
-    "match_score": 149
   },
   {
     "dedup_key": "5d00153b17681437",
@@ -3046,18 +3154,6 @@
     "last_seen": "2026-12-04T15:46:34.823551+00:00",
     "archived_at": "2026-12-05T08:55:07.341681+00:00",
     "match_score": 164
-  },
-  {
-    "dedup_key": "706e03d5c86c2cb3",
-    "source_id": "watch-sheet-019",
-    "company_name": "得物App",
-    "title": "【27届校招】商家履约产品运营-得物国际",
-    "location": "",
-    "official_url": "https://campus.dewu.com/578078/position/7677512811878189331/detail",
-    "first_seen": "2026-11-03T02:17:06.384115+00:00",
-    "last_seen": "2026-12-04T15:46:34.823551+00:00",
-    "archived_at": "2026-12-05T08:55:07.341681+00:00",
-    "match_score": 134
   },
   {
     "dedup_key": "b5bbad36b4f46ff4",
@@ -5508,30 +5604,6 @@
     "match_score": 196
   },
   {
-    "dedup_key": "136efc9c2be85efe",
-    "source_id": "watch-sheet-019",
-    "company_name": "得物App",
-    "title": "【27届校招】商家策略产品经理-得物国际",
-    "location": "",
-    "official_url": "https://campus.dewu.com/578078/position/7677512811879614739/detail",
-    "first_seen": "2026-11-20T15:59:42.582199+00:00",
-    "last_seen": "2026-11-29T16:07:53.255601+00:00",
-    "archived_at": "2026-11-30T09:42:49.096430+00:00",
-    "match_score": 179
-  },
-  {
-    "dedup_key": "f0b7482fbe570737",
-    "source_id": "watch-sheet-019",
-    "company_name": "得物App",
-    "title": "【27届校招】商家工具产品经理-得物国际",
-    "location": "",
-    "official_url": "https://campus.dewu.com/578078/position/7677507816106084635/detail",
-    "first_seen": "2026-11-20T15:59:42.582199+00:00",
-    "last_seen": "2026-11-29T16:07:53.255601+00:00",
-    "archived_at": "2026-11-30T09:42:49.096430+00:00",
-    "match_score": 171
-  },
-  {
     "dedup_key": "1664cd736b5b366b",
     "source_id": "watch-sheet-127",
     "company_name": "懂车帝",
@@ -5542,30 +5614,6 @@
     "last_seen": "2026-11-29T16:07:53.255601+00:00",
     "archived_at": "2026-11-30T09:42:49.096430+00:00",
     "match_score": 208
-  },
-  {
-    "dedup_key": "ee3e6398c5c6903e",
-    "source_id": "watch-sheet-019",
-    "company_name": "得物App",
-    "title": "【27届校招】流量策略产品经理",
-    "location": "",
-    "official_url": "https://campus.dewu.com/578078/position/7670397694233332018/detail",
-    "first_seen": "2026-11-03T07:33:38.216793+00:00",
-    "last_seen": "2026-11-29T16:07:53.255601+00:00",
-    "archived_at": "2026-11-30T09:42:49.096430+00:00",
-    "match_score": 208
-  },
-  {
-    "dedup_key": "2f7bc4d4715c8910",
-    "source_id": "watch-sheet-019",
-    "company_name": "得物App",
-    "title": "【27届校招】推荐策略产品经理",
-    "location": "",
-    "official_url": "https://campus.dewu.com/578078/position/7670395681446136107/detail",
-    "first_seen": "2026-11-03T07:33:38.216793+00:00",
-    "last_seen": "2026-11-29T16:07:53.255601+00:00",
-    "archived_at": "2026-11-30T09:42:49.096430+00:00",
-    "match_score": 196
   },
   {
     "dedup_key": "bb1174766cf7eb95",
@@ -19390,30 +19438,6 @@
     "last_seen": "2026-11-02T07:56:29.134336+00:00",
     "archived_at": "2026-11-03T02:17:06.384115+00:00",
     "match_score": 202
-  },
-  {
-    "dedup_key": "7cb9b3cb2c5ea83f",
-    "source_id": "watch-sheet-019",
-    "company_name": "得物App",
-    "title": "【27届校招】搜索策略产品经理",
-    "location": "",
-    "official_url": "https://campus.dewu.com/578078/position/7670395504521431315/detail",
-    "first_seen": "2026-11-01T12:57:37.525665+00:00",
-    "last_seen": "2026-11-02T07:56:29.134336+00:00",
-    "archived_at": "2026-11-03T02:17:06.384115+00:00",
-    "match_score": 176
-  },
-  {
-    "dedup_key": "86255dc8b188776c",
-    "source_id": "watch-sheet-019",
-    "company_name": "得物App",
-    "title": "【27届校招】项目产品运营-消电食饮虚拟业务",
-    "location": "",
-    "official_url": "https://campus.dewu.com/578078/position/7672088309460781375/detail",
-    "first_seen": "2026-11-01T12:57:37.525665+00:00",
-    "last_seen": "2026-11-02T07:56:29.134336+00:00",
-    "archived_at": "2026-11-03T02:17:06.384115+00:00",
-    "match_score": 156
   },
   {
     "dedup_key": "ed1a59964954c7fd",
