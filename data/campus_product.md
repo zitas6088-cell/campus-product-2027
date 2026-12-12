@@ -1,11 +1,11 @@
-2027届产品岗逐公司检查结果｜2026-12-11 15:00（北京时间）
-完成时间：2026-12-12 08:26
+2027届产品岗逐公司检查结果｜2026-12-12 09:00（北京时间）
+完成时间：2026-12-12 23:36
 共43家公司：新增0家；没有新增32家；异常11家。
 新增仅指官网确认适用2027届的产品相关正式校招。
-运行记录：https://github.com/zitas6088-cell/campus-product-2027/actions/runs/48904919009
+运行记录：https://github.com/zitas6088-cell/campus-product-2027/actions/runs/48991748336
 第1/1条
 
-360集团：没有新增
+360集团：异常（未验证到可读职位列表；）
 
 爱奇艺：没有新增
 
@@ -13,7 +13,7 @@
 
 哔哩哔哩：没有新增
 
-传音控股：异常（未验证到可读职位列表；）
+传音控股：没有新增
 
 得物App：没有新增
 
@@ -25,13 +25,13 @@
 
 度小满：异常（抓取量跌为 0（历史峰值 7，疑似改版/失效））
 
-哈啰：没有新增
+哈啰：异常（未验证到可读职位列表；）
 
-海康威视：异常（产品标题尚未取得可验证岗位详情：【2027校园招聘】产品管理工程师、【2027校园招聘】产品质量工程师、【2027校园招聘】新产品导入工程师、【2027校园招聘】海外产品售前工程师）
+海康威视：异常（未验证到可读职位列表；TimeoutError: Page.goto: Timeout 25000ms exceeded. Call log: - navigating to "https://campushr.hikvision.com/school?schoolType=nozxf", waiting until ）
 
 京东：没有新增
 
-科大讯飞：异常（未验证到可读职位列表；）
+科大讯飞：没有新增
 
 快手：没有新增
 
@@ -49,7 +49,7 @@
 
 商汤科技：没有新增
 
-收钱吧：没有新增
+收钱吧：异常（未验证到可读职位列表；）
 
 顺丰科技：没有新增
 
@@ -67,7 +67,7 @@
 
 携程集团：异常（产品标题尚未取得可验证岗位详情：2023届｜机票事业群｜产品经理）
 
-迅雷：异常（未验证到可读职位列表；Error: Page.content: Unable to retrieve content because the page is navigating and changing the content.）
+迅雷：异常（未验证到可读职位列表；TimeoutError: Page.goto: Timeout 25000ms exceeded. Call log: - navigating to "https://hr.xunlei.com/", waiting until "domcontentloaded"）
 
 用友网络：没有新增
 
@@ -87,17 +87,17 @@ Shopee：异常（抓取量跌为 0（历史峰值 13，疑似改版/失效）�
 
 Soul：没有新增
 
-vivo：异常（未验证到可读职位列表；TimeoutError: Locator.wait_for: Timeout 18000ms exceeded. Call log: - waiting for locator("[class*=\"JobTitle\"]").first to be visible）
+vivo：没有新增
 
 Wind万得：没有新增
 
 ---
 
-# 2027届校招监控｜2026-12-12 08:26（北京时间）
+# 2027届校招监控｜2026-12-12 23:36（北京时间）
 
 仅新增且已确认适用2027届的产品相关正式校招岗位进入飞书提醒。非产品、实习、社招及届别未确认岗位不推送。
 
-## ⭐ 产品重点 · 583 条
+## ⭐ 产品重点 · 588 条
 
 - ⭐ 产品重点｜字节跳动｜AI产品经理（业务风控方向） - TikTok研发
   地点：北京、杭州
@@ -999,6 +999,11 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7669686024138459397/detail
 
+- ⭐ 产品重点｜哈啰｜【英才2027】用增产品经理-用户平台(J21658)
+  地点：官网未注明
+  官网届别文字：2027届
+  https://hellobike.zhiye.com/campus/detail?jobAdId=8ec31765-f9bf-4d80-9532-987e4ff965a4
+
 - ⭐ 产品重点｜字节跳动｜抖音星图产品运营经理 - 抖音品牌营销与星图达人
   地点：北京、上海
   官网届别文字：2027届
@@ -1043,11 +1048,6 @@ Wind万得：没有新增
   地点：官网未注明
   官网届别文字：2027届
   https://campus.kuaishou.cn/#/campus/job-info/13191
-
-- ⭐ 产品重点｜哈啰｜【英才2027】用增产品经理-用户平台(J21658)
-  地点：官网未注明
-  官网届别文字：2027届
-  https://hellobike.zhiye.com/campus/detail?jobAdId=8ec31765-f9bf-4d80-9532-987e4ff965a4
 
 - ⭐ 产品重点｜同花顺｜增长产品经理（27届）
   地点：官网未注明
@@ -1299,6 +1299,11 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://campus.kuaishou.cn/#/campus/job-info/13247
 
+- ⭐ 产品重点｜得物App｜【27届校招】流量策略产品经理
+  地点：官网未注明
+  官网届别文字：27届
+  https://campus.dewu.com/578078/position/7670397694233332018/detail
+
 - ⭐ 产品重点｜懂车帝｜大模型产品经理（2027届校招）
   地点：官网未注明
   官网届别文字：2027届
@@ -1368,11 +1373,6 @@ Wind万得：没有新增
   地点：北京、上海
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7667451268918675765/detail
-
-- ⭐ 产品重点｜字节跳动｜导购产品经理 - 抖音电商
-  地点：上海、北京
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7667421333009156405/detail
 
 - ⭐ 产品重点｜字节跳动｜AI社交产品工程师（抖音AI产品人才校招） - 抖音社交与互动
   地点：北京、深圳
@@ -1574,15 +1574,15 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://campus.10jqka.com.cn/job/detail?id=2155
 
-- ⭐ 产品重点｜哔哩哔哩｜SLG产品运营【2027届】
-  地点：官网未注明
-  官网届别文字：2027届
-  https://jobs.bilibili.com/campus/positions/29735
-
 - ⭐ 产品重点｜哈啰｜【英才2027】交易产品经理-顺风车/打车(J21741)
   地点：官网未注明
   官网届别文字：2027届
   https://hellobike.zhiye.com/campus/detail?jobAdId=d79fdf1e-bb5d-4234-b75b-623c7c0d8996
+
+- ⭐ 产品重点｜哔哩哔哩｜SLG产品运营【2027届】
+  地点：官网未注明
+  官网届别文字：2027届
+  https://jobs.bilibili.com/campus/positions/29735
 
 - ⭐ 产品重点｜商汤科技｜【27届校招】产品经理-大装置
   地点：官网未注明
@@ -1733,6 +1733,11 @@ Wind万得：没有新增
   地点：官网未注明
   官网届别文字：2027届
   https://campus.kuaishou.cn/#/campus/job-info/13286
+
+- ⭐ 产品重点｜得物App｜【27届校招】推荐策略产品经理
+  地点：官网未注明
+  官网届别文字：27届
+  https://campus.dewu.com/578078/position/7670395681446136107/detail
 
 - ⭐ 产品重点｜得物App｜【27届校招】补贴策略产品经理
   地点：官网未注明
@@ -1944,11 +1949,6 @@ Wind万得：没有新增
   官网届别文字：27届
   https://app.mokahr.com/campus-recruitment/shopee/2962#/job/50685a7c-c963-498b-9484-c35b0e32282b
 
-- ⭐ 产品重点｜科大讯飞｜硬件产品经理(J14426)
-  地点：官网未注明
-  官网届别文字：2027届
-  https://iflytek.zhiye.com/campus/detail?jobAdId=0fc66c39-d0eb-4b3f-9eeb-942b13d4c62c
-
 - ⭐ 产品重点｜字节跳动｜视频与CDN产品运营 - 音视频技术
   地点：北京、深圳
   官网届别文字：2027届
@@ -1973,6 +1973,11 @@ Wind万得：没有新增
   地点：上海
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7665603476447561989/detail
+
+- ⭐ 产品重点｜科大讯飞｜硬件产品经理(J14426)
+  地点：官网未注明
+  官网届别文字：2027届
+  https://iflytek.zhiye.com/campus/detail?jobAdId=0fc66c39-d0eb-4b3f-9eeb-942b13d4c62c
 
 - ⭐ 产品重点｜字节跳动｜AI产品经理 - 抖音电商
   地点：北京
@@ -2189,6 +2194,11 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7668325434836273461/detail
 
+- ⭐ 产品重点｜得物App｜【27届校招】商家策略产品经理-得物国际
+  地点：官网未注明
+  官网届别文字：27届
+  https://campus.dewu.com/578078/position/7677512811879614739/detail
+
 - ⭐ 产品重点｜字节跳动｜AI产品设计师 - 广告业务
   地点：上海、北京
   官网届别文字：2027届
@@ -2258,6 +2268,11 @@ Wind万得：没有新增
   地点：上海市，杭州市
   官网届别文字：2027校招
   https://job.xiaohongshu.com/campus/position?positionId=22482
+
+- ⭐ 产品重点｜得物App｜【27届校招】搜索策略产品经理
+  地点：官网未注明
+  官网届别文字：27届
+  https://campus.dewu.com/578078/position/7670395504521431315/detail
 
 - ⭐ 产品重点｜字节跳动｜B端增长平台产品经理 - 番茄小说
   地点：北京
@@ -2363,6 +2378,11 @@ Wind万得：没有新增
   地点：官网未注明
   官网届别文字：27届
   https://campus.dewu.com/578078/position/7670391599005141294/detail
+
+- ⭐ 产品重点｜得物App｜【27届校招】商家工具产品经理-得物国际
+  地点：官网未注明
+  官网届别文字：27届
+  https://campus.dewu.com/578078/position/7677507816106084635/detail
 
 - ⭐ 产品重点｜Shopee｜（27届秋招）支付产品经理 - 深圳
   地点：官网未注明
@@ -2679,15 +2699,15 @@ Wind万得：没有新增
   官网届别文字：27届
   https://campus.dewu.com/578078/position/7671100456819427620/detail
 
-- ⭐ 产品重点｜OPPO｜互联网产品经理（游戏方向）
-  地点：官网未注明
-  官网届别文字：2027届
-  https://careers.oppo.com/university/oppo/campus/post/1783?recruitType=Graduate
-
 - ⭐ 产品重点｜收钱吧｜【27届校招】产品经理(J11445)
   地点：官网未注明
   官网届别文字：27届
   https://shouqianba.zhiye.com/campus/detail?jobAdId=4f63abaa-0612-49d4-9d61-7e9534902aa9
+
+- ⭐ 产品重点｜OPPO｜互联网产品经理（游戏方向）
+  地点：官网未注明
+  官网届别文字：2027届
+  https://careers.oppo.com/university/oppo/campus/post/1783?recruitType=Graduate
 
 - ⭐ 产品重点｜商米集团｜<27届校招>Android OS产品经理
   地点：官网未注明
@@ -2713,6 +2733,11 @@ Wind万得：没有新增
   地点：北京市，上海市，杭州市
   官网届别文字：2027校招
   https://job.xiaohongshu.com/campus/position?positionId=22476
+
+- ⭐ 产品重点｜得物App｜【27届校招】项目产品运营-消电食饮虚拟业务
+  地点：官网未注明
+  官网届别文字：27届
+  https://campus.dewu.com/578078/position/7672088309460781375/detail
 
 - ⭐ 产品重点｜字节跳动｜品牌广告产品运营 - 番茄小说
   地点：北京
@@ -2783,11 +2808,6 @@ Wind万得：没有新增
   地点：深圳、北京
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7669674816799230261/detail
-
-- ⭐ 产品重点｜字节跳动｜商城用户产品经理 - 抖音电商
-  地点：上海
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7668192668948678917/detail
 
 - ⭐ 产品重点｜美团｜产品设计工程师
   地点：北京市
@@ -2904,6 +2924,11 @@ Wind万得：没有新增
   官网届别文字：27届
   https://campus.dewu.com/578078/position/7705247320661739812/detail
 
+- ⭐ 产品重点｜得物App｜【27届校招】商家履约产品运营-得物国际
+  地点：官网未注明
+  官网届别文字：27届
+  https://campus.dewu.com/578078/position/7677512811878189331/detail
+
 - ⭐ 产品重点｜OPPO｜AI产品经理
   地点：官网未注明
   官网届别文字：2027届
@@ -3014,7 +3039,7 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://careers.oppo.com/university/oppo/campus/post/1816?recruitType=Graduate
 
-## 其他已确认2027届岗位 · 2008 条
+## 其他已确认2027届岗位 · 2009 条
 
 - 字节跳动｜算法工程师（用户增长） - 抖音
   地点：北京、深圳、上海
@@ -3090,6 +3115,11 @@ Wind万得：没有新增
   地点：北京、上海
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7668565372075051269/detail
+
+- 字节跳动｜数据科学 - TikTok
+  地点：上海、北京
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7669682046642293045/detail
 
 - 字节跳动｜模型运营（生活服务方向） - 内容质量与数据服务平台
   地点：北京
@@ -5201,11 +5231,6 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7667574437038967045/detail
 
-- 字节跳动｜数据科学 - TikTok
-  地点：上海、北京
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7669682046642293045/detail
-
 - 字节跳动｜AI全栈开发工程师（AI Music） - TikTok研发
   地点：上海、深圳
   官网届别文字：2027届
@@ -7170,6 +7195,11 @@ Wind万得：没有新增
   地点：北京市，上海市，杭州市
   官网届别文字：2027校招
   https://job.xiaohongshu.com/campus/position?positionId=22220
+
+- 小红书｜【2027校招】AI Agent工程师（大模型 AI 应用开发方向）-审核研发
+  地点：北京市，上海市，杭州市
+  官网届别文字：2027校招
+  https://job.xiaohongshu.com/campus/position?positionId=21969
 
 - 小红书｜【2027校招】Agent/大模型算法工程师-rednote国际化
   地点：北京市，上海市，新加坡
@@ -11731,11 +11761,6 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7685767032412260661/detail
 
-- 字节跳动｜货架供给策略 - 抖音电商
-  地点：上海、北京
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7676398396087159045/detail
-
 - 字节跳动｜达人运营 - 抖音电商
   地点：上海
   官网届别文字：2027届
@@ -12500,6 +12525,11 @@ Wind万得：没有新增
   地点：北京市-北京市、广东省-深圳市
   官网毕业时间范围：2026年10月1日至2027年9月30日
   https://campus.jd.com/#/jobs?reqId=2476
+
+- 京东｜园区经理（物业方向）
+  地点：湖北省-武汉市
+  官网毕业时间范围：2026年10月1日至2027年9月30日
+  https://campus.jd.com/#/jobs?reqId=2459
 
 - 京东｜采销（线下业态）
   地点：四川省-成都市、陕西省-西安市、广东省-广州市、天津市-天津市、湖北省-武汉市、上海市-上海市、江苏省-南京市、北京市-北京市
@@ -13313,11 +13343,6 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4559112695
 
-- ⭐ 产品重点｜美团｜自动驾驶软件产品专家
-  地点：北京市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4808035273
-
 - ⭐ 产品重点｜美团｜酒店用户C端产品经理
   地点：北京市、上海市
   官网信息未明确适用于2027届，待确认
@@ -13332,6 +13357,11 @@ Wind万得：没有新增
   地点：北京市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4717646557
+
+- ⭐ 产品重点｜美团｜自动驾驶软件产品专家
+  地点：北京市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4808035273
 
 - ⭐ 产品重点｜美团｜Longcat-MaaS产品经理
   地点：北京市、上海市、深圳市
@@ -14483,15 +14513,15 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4921866527
 
-- ⭐ 产品重点｜美团｜商品产品经理（非餐品类）
-  地点：北京市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4522007160
-
 - ⭐ 产品重点｜美团｜财务科技—AI产品经理（财务AI应用）
   地点：北京市、上海市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4734808868
+
+- ⭐ 产品重点｜美团｜商品产品经理（非餐品类）
+  地点：北京市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4522007160
 
 - ⭐ 产品重点｜美团｜理财业务高级产品经理
   地点：北京市、上海市
@@ -14813,11 +14843,6 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=2939515504
 
-- ⭐ 产品重点｜小红书｜【REDstar】Product Engineer-产品工程师-社区内容方向
-  地点：北京市，上海市
-  官网信息未明确适用于2027届，待确认
-  https://job.xiaohongshu.com/campus/position?positionId=21861
-
 - 美团｜美团联盟行业运营（到店方向）
   地点：北京市
   官网信息未明确适用于2027届，待确认
@@ -14903,11 +14928,6 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4950936435
 
-- 美团｜服务体验负责人
-  地点：北京市、上海市、杭州市、深圳市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4976190561
-
 - 美团｜合作商管理
   地点：北京市
   官网信息未明确适用于2027届，待确认
@@ -14931,6 +14951,11 @@ Wind万得：没有新增
 - 美团｜跑腿骑手流程优化运营
   地点：北京市
   官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4730867543
+
+- 美团｜跑腿骑手流程优化运营
+  地点：北京市
+  官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4729974269
 
 - 美团｜商业分析师
@@ -14938,10 +14963,10 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4617969042
 
-- 美团｜跑腿骑手流程优化运营
-  地点：北京市
+- 美团｜服务体验负责人
+  地点：北京市、上海市、杭州市、深圳市
   官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4730867543
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4976190561
 
 - 美团｜美团外卖-专项经营策略分析专家
   地点：北京市、上海市
@@ -15093,11 +15118,6 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://job.xiaohongshu.com/campus/position?positionId=20886
 
-- ⭐ 产品重点｜美团｜通行治理策略产品运营
-  地点：北京市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4916453597
-
 - ⭐ 产品重点｜美团｜拼好饭-用户增长产品
   地点：北京市
   官网信息未明确适用于2027届，待确认
@@ -15107,6 +15127,11 @@ Wind万得：没有新增
   地点：北京市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4951680081
+
+- ⭐ 产品重点｜美团｜通行治理策略产品运营
+  地点：北京市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4916453597
 
 - 美团｜用户增长商分（广告分析方向）
   地点：北京市
@@ -15958,10 +15983,10 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4533196877
 
-- 美团｜战略规划
-  地点：北京市
+- ⭐ 产品重点｜收钱吧｜餐饮SaaS高级产品经理(J11246)
+  地点：官网未注明
   官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4991974843
+  https://shouqianba.zhiye.com/social/detail?jobAdId=86e765d2-c534-4f90-b94f-d04d27e4170f
 
 - 美团｜骑行事业部电单业务风控
   地点：北京市
@@ -15972,6 +15997,11 @@ Wind万得：没有新增
   地点：北京市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4893942944
+
+- 美团｜战略规划
+  地点：北京市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4991974843
 
 - 美团｜Agent评测负责人
   地点：北京市
@@ -16023,11 +16053,6 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://job.xiaohongshu.com/campus/position?positionId=20889
 
-- ⭐ 产品重点｜收钱吧｜餐饮SaaS高级产品经理(J11246)
-  地点：官网未注明
-  官网信息未明确适用于2027届，待确认
-  https://shouqianba.zhiye.com/social/detail?jobAdId=86e765d2-c534-4f90-b94f-d04d27e4170f
-
 - ⭐ 产品重点｜美团｜AI产品运营
   地点：北京市
   官网信息未明确适用于2027届，待确认
@@ -16057,6 +16082,11 @@ Wind万得：没有新增
   地点：北京市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4697285242
+
+- 小红书｜【REDstar】智能流媒体传输算法工程师
+  地点：北京市，上海市
+  官网信息未明确适用于2027届，待确认
+  https://job.xiaohongshu.com/campus/position?positionId=21953
 
 - ⭐ 产品重点｜小米｜产品操盘专员-运营商
   地点：官网未注明
@@ -16123,15 +16153,15 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4737897645
 
-- 美团｜品类计划岗
-  地点：北京市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=3510056738
-
 - 美团｜履约-策略运营专家
   地点：北京市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4915502132
+
+- 美团｜品类计划岗
+  地点：北京市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=3510056738
 
 - 美团｜闪购商业分析-品牌BP方向
   地点：北京市
@@ -16378,20 +16408,20 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://xiaomi.jobs.f.mioffice.cn/campus/position/7670930653174008127/detail
 
-- ⭐ 产品重点｜小米｜产品操盘专员-手机
+- ⭐ 产品重点｜小米｜产品操盘专员-local
   地点：官网未注明
   官网信息未明确适用于2027届，待确认
-  https://xiaomi.jobs.f.mioffice.cn/campus/position/7670884567754901806/detail
+  https://xiaomi.jobs.f.mioffice.cn/campus/position/7670934698793404681/detail
 
 - ⭐ 产品重点｜小米｜产品操盘专员-local
   地点：官网未注明
   官网信息未明确适用于2027届，待确认
   https://xiaomi.jobs.f.mioffice.cn/campus/position/7694594747994097962/detail
 
-- ⭐ 产品重点｜小米｜产品操盘专员-local
+- ⭐ 产品重点｜小米｜产品操盘专员-手机-俄语
   地点：官网未注明
   官网信息未明确适用于2027届，待确认
-  https://xiaomi.jobs.f.mioffice.cn/campus/position/7670934698793404681/detail
+  https://xiaomi.jobs.f.mioffice.cn/campus/position/7670884590122699054/detail
 
 - ⭐ 产品重点｜小米｜产品操盘专员-手机-西语
   地点：官网未注明
@@ -16418,11 +16448,6 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://xiaomi.jobs.f.mioffice.cn/campus/position/7670884938706585894/detail
 
-- 美团｜经营分析专家
-  地点：北京市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4796305368
-
 - 美团｜AI组织转型
   地点：上海市
   官网信息未明确适用于2027届，待确认
@@ -16432,6 +16457,11 @@ Wind万得：没有新增
   地点：北京市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4981637989
+
+- 美团｜经营分析专家
+  地点：北京市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4796305368
 
 - 美团｜人才发展专家
   地点：北京市
@@ -16467,11 +16497,6 @@ Wind万得：没有新增
   地点：官网未注明
   官网信息未明确适用于2027届，待确认
   https://soulapp.jobs.feishu.cn/index/position/7686459906308737323/detail
-
-- ⭐ 产品重点｜科大讯飞｜产品经理(J13399)
-  地点：官网未注明
-  官网信息未明确适用于2027届，待确认
-  https://iflytek.zhiye.com/campus/detail?jobAdId=ed343410-6036-4902-b8cf-3b11b8416142
 
 - ⭐ 产品重点｜美团｜闪购-IT赋能业务-产品运营
   地点：北京市
@@ -16673,6 +16698,11 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=2936400656
 
+- ⭐ 产品重点｜科大讯飞｜产品经理(J13399)
+  地点：官网未注明
+  官网信息未明确适用于2027届，待确认
+  https://iflytek.zhiye.com/campus/detail?jobAdId=ed343410-6036-4902-b8cf-3b11b8416142
+
 - 美团｜酒店流量策略和供需匹配机制负责人
   地点：北京市、上海市
   官网信息未明确适用于2027届，待确认
@@ -16707,11 +16737,6 @@ Wind万得：没有新增
   地点：深圳市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4535110575
-
-- ⭐ 产品重点｜小米｜产品运营经理
-  地点：官网未注明
-  官网信息未明确适用于2027届，待确认
-  https://xiaomi.jobs.f.mioffice.cn/campus/position/7670930784789989675/detail
 
 - ⭐ 产品重点｜度小满｜财富C端产品经理
   地点：官网未注明
@@ -17098,15 +17123,15 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4950582198
 
-- 美团｜AI业务客户成功负责人
-  地点：北京市、上海市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4948082245
-
 - 美团｜大客户KA销售（运动户外/奢侈品）
   地点：上海市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4901347731
+
+- 美团｜AI业务客户成功负责人
+  地点：北京市、上海市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4948082245
 
 - 美团｜中餐商品研发
   地点：北京市
@@ -17278,6 +17303,11 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4531768589
 
+- 美团｜餐饮系统-外卖运营
+  地点：北京市、上海市、广州市、成都市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4912067757
+
 - 美团｜商业分析师-业务BP
   地点：北京市
   官网信息未明确适用于2027届，待确认
@@ -17297,11 +17327,6 @@ Wind万得：没有新增
   地点：上海市、北京市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=3057805095
-
-- 美团｜餐饮系统-外卖运营
-  地点：北京市、上海市、广州市、成都市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4912067757
 
 - 美团｜美团外卖 -  供给增长策略运营
   地点：北京市
@@ -17593,11 +17618,6 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://soulapp.jobs.feishu.cn/index/position/7669711712409012522/detail
 
-- ⭐ 产品重点｜美团｜Keeta-零售产品运营
-  地点：北京市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4995106816
-
 - ⭐ 产品重点｜美团｜闪购SaaS仓储物流产品经理
   地点：北京市
   官网信息未明确适用于2027届，待确认
@@ -17622,6 +17642,11 @@ Wind万得：没有新增
   地点：北京市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4166342899
+
+- ⭐ 产品重点｜美团｜Keeta-零售产品运营
+  地点：北京市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4995106816
 
 - ⭐ 产品重点｜美团｜商家产品运营专家 | Business Product Operations
   地点：迪拜
@@ -18033,15 +18058,15 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://job.xiaohongshu.com/campus/position?positionId=20878
 
-- ⭐ 产品重点｜美团｜Keeta-零售-商家产品
-  地点：北京市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4995149901
-
 - 美团｜流量投放和运营专家
   地点：北京市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4943243250
+
+- ⭐ 产品重点｜美团｜Keeta-零售-商家产品
+  地点：北京市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4995149901
 
 - 美团｜工程财务BP
   地点：北京市
@@ -18328,16 +18353,6 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=3466728633
 
-- ⭐ 产品重点｜美团｜下沉市场-属地化广告产品运营（线下广告方向）
-  地点：北京市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4226761152
-
-- 美团｜小象超市-线上店运营中台-经营和目标管理
-  地点：北京市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4974796922
-
 - 美团｜到餐-资源与费效分析师
   地点：北京市
   官网信息未明确适用于2027届，待确认
@@ -18357,6 +18372,16 @@ Wind万得：没有新增
   地点：昆明市、贵阳市、南宁市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4680777278
+
+- ⭐ 产品重点｜美团｜下沉市场-属地化广告产品运营（线下广告方向）
+  地点：北京市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4226761152
+
+- 美团｜小象超市-线上店运营中台-经营和目标管理
+  地点：北京市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4974796922
 
 - 美团｜商业分析师（单车经营分析）
   地点：北京市
@@ -18472,11 +18497,6 @@ Wind万得：没有新增
   地点：官网未注明
   官网信息未明确适用于2027届，待确认
   https://soulapp.jobs.feishu.cn/index/position/7321559832367991050/detail
-
-- ⭐ 产品重点｜科大讯飞｜产品运营(J13401)
-  地点：官网未注明
-  官网信息未明确适用于2027届，待确认
-  https://iflytek.zhiye.com/campus/detail?jobAdId=8dc3e06b-c960-4031-81c2-ee498604e611
 
 - 美团｜物流仓网规划
   地点：北京市
@@ -18622,6 +18642,11 @@ Wind万得：没有新增
   地点：北京市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=3300336612
+
+- ⭐ 产品重点｜科大讯飞｜产品运营(J13401)
+  地点：官网未注明
+  官网信息未明确适用于2027届，待确认
+  https://iflytek.zhiye.com/campus/detail?jobAdId=8dc3e06b-c960-4031-81c2-ee498604e611
 
 - 美团｜美团会员-商家生态权益运营
   地点：北京市
@@ -18818,11 +18843,6 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4293712339
 
-- ⭐ 产品重点｜科大讯飞｜PMO经理-产品管理方向(J13554)
-  地点：官网未注明
-  官网信息未明确适用于2027届，待确认
-  https://iflytek.zhiye.com/campus/detail?jobAdId=7438c192-246b-4619-bec9-666e757808dc
-
 - ⭐ 产品重点｜腾讯｜产品策划
   地点：深圳总部 北京 上海 广州 成都 杭州 
   官网信息未明确适用于2027届，待确认
@@ -18932,6 +18952,11 @@ Wind万得：没有新增
   地点：北京市、上海市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4529954465
+
+- ⭐ 产品重点｜科大讯飞｜PMO经理-产品管理方向(J13554)
+  地点：官网未注明
+  官网信息未明确适用于2027届，待确认
+  https://iflytek.zhiye.com/campus/detail?jobAdId=7438c192-246b-4619-bec9-666e757808dc
 
 - 美团｜到餐-商业分析师（供给策略方向）
   地点：北京市
@@ -19088,15 +19113,15 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=2034698307
 
-- ⭐ 产品重点｜小米｜产品操盘专员-西语-local
-  地点：官网未注明
-  官网信息未明确适用于2027届，待确认
-  https://xiaomi.jobs.f.mioffice.cn/campus/position/7670934555872348470/detail
-
 - ⭐ 产品重点｜小米｜产品操盘专员-法语-local
   地点：官网未注明
   官网信息未明确适用于2027届，待确认
   https://xiaomi.jobs.f.mioffice.cn/campus/position/7670933400378804534/detail
+
+- ⭐ 产品重点｜小米｜产品操盘专员-西语-local
+  地点：官网未注明
+  官网信息未明确适用于2027届，待确认
+  https://xiaomi.jobs.f.mioffice.cn/campus/position/7670934555872348470/detail
 
 - ⭐ 产品重点｜小米｜产品操盘专员-手机-外派
   地点：官网未注明
@@ -19212,11 +19237,6 @@ Wind万得：没有新增
   地点：北京市，上海市
   官网信息未明确适用于2027届，待确认
   https://job.xiaohongshu.com/campus/position?positionId=20868
-
-- 小红书｜【REDstar】AI Agent Infra 工程师
-  地点：北京市，上海市，杭州市
-  官网信息未明确适用于2027届，待确认
-  https://job.xiaohongshu.com/campus/position?positionId=21899
 
 - 小红书｜【REDstar】大模型 Infra 工程师
   地点：北京市，上海市，杭州市
@@ -19518,25 +19538,10 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4798490565
 
-- ⭐ 产品重点｜美团｜小象超市-杭州水产品控主管
-  地点：杭州市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4953005089
-
 - 美团｜用工管理方向-AI Agent工程师
   地点：北京市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4966103901
-
-- ⭐ 产品重点｜美团｜小象超市-上海水产品控
-  地点：上海市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4961389489
-
-- ⭐ 产品重点｜美团｜小象超市-水产品控管理
-  地点：合肥市、南京市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4989783748
 
 - 美团｜小象超市-选品策略运营专家
   地点：北京市
@@ -19557,6 +19562,21 @@ Wind万得：没有新增
   地点：深圳市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4718654834
+
+- ⭐ 产品重点｜美团｜小象超市-杭州水产品控主管
+  地点：杭州市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4953005089
+
+- ⭐ 产品重点｜美团｜小象超市-上海水产品控
+  地点：上海市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4961389489
+
+- ⭐ 产品重点｜美团｜小象超市-水产品控管理
+  地点：合肥市、南京市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4989783748
 
 - 美团｜高级策略运营-增长策略方向
   地点：圣保罗
@@ -19748,20 +19768,10 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4695102332
 
-- 美团｜美团骑行-运营主管（上海）
-  地点：上海市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4960051003
-
 - 美团｜美团名酒行品类运营
   地点：北京市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4971297039
-
-- 美团｜反洗钱合规和公共事务高级专家（AI增强）
-  地点：北京市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4449644471
 
 - 美团｜小象超市-供应商规则治理专家
   地点：北京市
@@ -19783,6 +19793,11 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4970265493
 
+- 美团｜美团骑行-运营主管（上海）
+  地点：上海市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4960051003
+
 - 美团｜美团骑行-用户运营
   地点：上海市
   官网信息未明确适用于2027届，待确认
@@ -19792,6 +19807,11 @@ Wind万得：没有新增
   地点：北京市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4566579169
+
+- 美团｜反洗钱合规和公共事务高级专家（AI增强）
+  地点：北京市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4449644471
 
 - 美团｜城市经理-南宁主城区
   地点：南宁市
@@ -19829,7 +19849,7 @@ Wind万得：没有新增
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4931545709
 
 - 美团｜东南配送经理
-  地点：杭州市、宁波市
+  地点：杭州市、宁波市、厦门市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4807012093
 
@@ -20048,20 +20068,10 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://job.xiaohongshu.com/campus/position?positionId=20877
 
-- ⭐ 产品重点｜科大讯飞｜产品运营经理-2B2C市场方向(J13402)
-  地点：官网未注明
-  官网信息未明确适用于2027届，待确认
-  https://iflytek.zhiye.com/campus/detail?jobAdId=583b9eb2-5164-439d-b1c6-5d6e976bd2cb
-
 - 美团｜职能招聘经理
   地点：北京市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4864949349
-
-- 美团｜解决方案
-  地点：北京市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4419209700
 
 - 美团｜商家履约管理岗
   地点：北京市、上海市
@@ -20082,6 +20092,11 @@ Wind万得：没有新增
   地点：洛阳市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=2891399964
+
+- 美团｜解决方案
+  地点：北京市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4419209700
 
 - 美团｜酒店开发区域负责人
   地点：北京市、金华市、合肥市、郑州市、广州市
@@ -20203,30 +20218,20 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=2195843141
 
-- 美团｜商业化运营管理专家
-  地点：上海市
+- ⭐ 产品重点｜科大讯飞｜产品运营经理-2B2C市场方向(J13402)
+  地点：官网未注明
   官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4992339029
+  https://iflytek.zhiye.com/campus/detail?jobAdId=583b9eb2-5164-439d-b1c6-5d6e976bd2cb
 
 - 美团｜美团酒旅目的地城市营销
   地点：北京市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4854228168
 
-- 美团｜企业平台AI研发工程师
-  地点：成都市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4872872497
-
 - 美团｜LongCat-基座Agent评测分析算法研究员
   地点：北京市、上海市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4977027378
-
-- 美团｜AI Agent 工程师（AI 招聘业务）
-  地点：北京市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4763504561
 
 - 美团｜美团酒店-整合营销岗
   地点：北京市
@@ -20247,6 +20252,21 @@ Wind万得：没有新增
   地点：北京市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4670280247
+
+- 美团｜商业化运营管理专家
+  地点：上海市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4992339029
+
+- 美团｜企业平台AI研发工程师
+  地点：成都市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4872872497
+
+- 美团｜AI Agent 工程师（AI 招聘业务）
+  地点：北京市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4763504561
 
 - 美团｜研发学习发展LP
   地点：北京市
@@ -20597,6 +20617,11 @@ Wind万得：没有新增
   地点：北京市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=3496647624
+
+- 美团｜医药健康-快递电商-药品商品运营
+  地点：北京市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4957182357
 
 - 美团｜Admin Specialist
   地点：深圳市
@@ -20973,20 +20998,10 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4739222752
 
-- 美团｜美团外卖-策略分析专家（区域KA）
-  地点：北京市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4992668744
-
 - 美团｜小象超市-线下店品类运营
   地点：北京市、上海市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4954989741
-
-- 美团｜娱乐营销
-  地点：北京市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4776707305
 
 - 美团｜经营分析（财务方向）- 到餐业务
   地点：北京市
@@ -21008,10 +21023,20 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4929933570
 
+- 美团｜娱乐营销
+  地点：北京市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4776707305
+
 - 美团｜配送安全经理
   地点：天津市、石家庄市、唐山市、秦皇岛市、邯郸市、保定市、廊坊市、太原市、西安市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4713288261
+
+- 美团｜美团外卖-策略分析专家（区域KA）
+  地点：北京市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4992668744
 
 - 美团｜快乐猴-城市安防经理
   地点：金华市、东莞市、佛山市、湖州市、廊坊市、嘉兴市
@@ -21608,11 +21633,6 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://job.xiaohongshu.com/campus/position?positionId=21827
 
-- 美团｜分布式存储研发工程师
-  地点：北京市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=2407942805
-
 - 美团｜闪购-酒饮官旗闪电仓-供应链计划专家
   地点：北京市
   官网信息未明确适用于2027届，待确认
@@ -21632,6 +21652,11 @@ Wind万得：没有新增
   地点：北京市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4757679740
+
+- 美团｜分布式存储研发工程师
+  地点：北京市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=2407942805
 
 - 美团｜AI教育教研专家
   地点：北京市、上海市、深圳市
@@ -22518,15 +22543,15 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://xiaomi.jobs.f.mioffice.cn/campus/position/7670914878768597274/detail
 
-- 美团｜partnership management manager
-  地点：利雅得、达曼
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4751448395
-
 - ⭐ 产品重点｜收钱吧｜产品运营（营销方向）(J11411)
   地点：官网未注明
   官网信息未明确适用于2027届，待确认
   https://shouqianba.zhiye.com/social/detail?jobAdId=59b92795-9508-4be7-993d-341da6d86aa8
+
+- 美团｜partnership management manager
+  地点：利雅得、达曼
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4751448395
 
 - 腾讯｜微信-WeLM多模态大模型Agentic RL研究
   地点：上海 
@@ -22548,16 +22573,6 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4949768329
 
-- 美团｜美团骑行-城市主管-江苏
-  地点：南通市、苏州市、南京市、常州市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4989943166
-
-- 美团｜无人车业务部-高速接口电路工程师（偏GMSL+高速链路+射频经验）
-  地点：北京市、上海市、深圳市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4849933994
-
 - 美团｜收益经理
   地点：成都市
   官网信息未明确适用于2027届，待确认
@@ -22567,6 +22582,11 @@ Wind万得：没有新增
   地点：北京市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4807909522
+
+- 美团｜美团骑行-城市主管-江苏
+  地点：南通市、苏州市、南京市、常州市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4989943166
 
 - 美团｜区域策略运营专家
   地点：北京市
@@ -22583,15 +22603,20 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4855796333
 
-- 美团｜闪购-歪马-督导经理（山东/辽宁/吉林/黑龙江）
-  地点：长春市、哈尔滨市、济南市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4402809516
-
 - 美团｜无人车业务部-城市群增长负责人
   地点：南通市、常州市、苏州市、杭州市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4775045128
+
+- 美团｜无人车业务部-高速接口电路工程师（偏GMSL+高速链路+射频经验）
+  地点：北京市、上海市、深圳市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4849933994
+
+- 美团｜闪购-歪马-督导经理（山东/辽宁/吉林/黑龙江）
+  地点：长春市、哈尔滨市、济南市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4402809516
 
 - 美团｜小象超市-品牌社媒账号矩阵运营专家
   地点：北京市
@@ -23193,11 +23218,6 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://job.xiaohongshu.com/campus/position?positionId=20882
 
-- 美团｜空间运营CoE-绘图
-  地点：北京市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4981305419
-
 - 美团｜小象超市-商品品类运营专家（3R)
   地点：北京市、上海市
   官网信息未明确适用于2027届，待确认
@@ -23232,6 +23252,11 @@ Wind万得：没有新增
   地点：北京市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4973850540
+
+- 美团｜空间运营CoE-绘图
+  地点：北京市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4981305419
 
 - 美团｜小象超市-商品品类运营专家（肉禽蛋）
   地点：北京市
@@ -23608,15 +23633,15 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4981019978
 
-- 美团｜小象超市-服务站分区经理-华西
-  地点：重庆市、成都市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4456227994
-
 - 美团｜闪购-神价供给运营
   地点：北京市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4004545019
+
+- 美团｜小象超市-服务站分区经理-华西
+  地点：重庆市、成都市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4456227994
 
 - 美团｜战略大客户销售顾问
   地点：北京市
@@ -23698,11 +23723,6 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4957376480
 
-- 美团｜小象超市上海品控专家
-  地点：上海市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4960244756
-
 - 美团｜易生活宠物行业大客户销售
   地点：上海市
   官网信息未明确适用于2027届，待确认
@@ -23737,6 +23757,11 @@ Wind万得：没有新增
   地点：北京市、成都市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4921099985
+
+- 美团｜小象超市上海品控专家
+  地点：上海市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4960244756
 
 - 美团｜家电行业大客户销售运营经理
   地点：上海市
@@ -24408,20 +24433,10 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://careers.tencent.com/jobdesc.html?postId=1284528300198503424
 
-- 美团｜快驴-台州驻仓\前置揽收品控
-  地点：台州市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4992787113
-
 - 美团｜小象超市 -配送主管（杭州）
   地点：杭州市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4968451573
-
-- 美团｜小象超市-深圳城市分区经理
-  地点：深圳市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4986310809
 
 - 美团｜小象超市-商品传播专家
   地点：北京市
@@ -24463,11 +24478,6 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4765565069
 
-- 美团｜拼好饭 - 卖场治理体系运营
-  地点：北京市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4695183994
-
 - 美团｜闪购-店铺运营专家-华北
   地点：北京市、青岛市、石家庄市
   官网信息未明确适用于2027届，待确认
@@ -24482,6 +24492,21 @@ Wind万得：没有新增
   地点：上海市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=3861331616
+
+- 美团｜快驴-台州驻仓\前置揽收品控
+  地点：台州市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4992787113
+
+- 美团｜小象超市-深圳城市分区经理
+  地点：深圳市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4986310809
+
+- 美团｜拼好饭 - 卖场治理体系运营
+  地点：北京市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4695183994
 
 - 美团｜美团骑行-政企大客户专家-河南片区
   地点：郑州市
@@ -25013,16 +25038,6 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4407236844
 
-- 美团｜Keemart Position-Operation Bahrain
-  地点：麦纳麦
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4994952980
-
-- 美团｜PB包装材料管理设计师
-  地点：北京市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4984607060
-
 - 美团｜小象超市-线下店整合营销
   地点：北京市、上海市
   官网信息未明确适用于2027届，待确认
@@ -25047,6 +25062,16 @@ Wind万得：没有新增
   地点：北京市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4773863153
+
+- 美团｜Keemart Position-Operation Bahrain
+  地点：麦纳麦
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4994952980
+
+- 美团｜PB包装材料管理设计师
+  地点：北京市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4984607060
 
 - 美团｜交易系统平台-券平台-技术专家
   地点：北京市、上海市
@@ -26513,15 +26538,15 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=2227465898
 
-- 美团｜餐饮系统-大客户销售（京津冀）
-  地点：北京市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4973183886
-
 - 美团｜大连蔬菜地采
   地点：大连市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4905155562
+
+- 美团｜餐饮系统-大客户销售（京津冀）
+  地点：北京市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4973183886
 
 - 美团｜快驴-进向-上海运营主管
   地点：上海市
@@ -26633,15 +26658,15 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=3954309447
 
-- 美团｜客户交付专家（餐饮SaaS发票方向）
-  地点：北京市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4961417218
-
 - 美团｜支付公共事务高级专家（AI工具驱动）
   地点：北京市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4434484244
+
+- 美团｜客户交付专家（餐饮SaaS发票方向）
+  地点：北京市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4961417218
 
 - 美团｜合作商赋能提效
   地点：北京市
@@ -27288,11 +27313,6 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4912651987
 
-- 美团｜风险客诉服务中心迟滞/高投（外招加活水）
-  地点：石家庄市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4994264311
-
 - 美团｜物流运营（用工方向）
   地点：北京市
   官网信息未明确适用于2027届，待确认
@@ -27302,6 +27322,11 @@ Wind万得：没有新增
   地点：合肥市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4878244960
+
+- 美团｜风险客诉高投-武汉（1月）
+  地点：武汉市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4994270121
 
 - 美团｜小象超市-配送主管(北京)
   地点：北京市
@@ -27347,6 +27372,11 @@ Wind万得：没有新增
   地点：北京市、天津市、上海市、徐州市、苏州市、合肥市、厦门市、济南市、东莞市、昆明市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4288095608
+
+- 美团｜风险客诉服务中心迟滞/高投（外招加活水）
+  地点：石家庄市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4994264311
 
 - 美团｜前置仓-装修项目经理
   地点：北京市、上海市、成都市、广州市、深圳市、杭州市
@@ -28598,11 +28628,6 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://careers.tencent.com/jobdesc.html?postId=1279259082272121866
 
-- 美团｜快乐猴物流主管（厦门）
-  地点：厦门市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4989345041
-
 - 美团｜闪购-歪马-实验室技术专员
   地点：北京市
   官网信息未明确适用于2027届，待确认
@@ -28612,6 +28637,11 @@ Wind万得：没有新增
   地点：北京市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4982374894
+
+- 美团｜快乐猴物流主管（厦门）
+  地点：厦门市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4989345041
 
 - 美团｜校园开发-销售运营支持
   地点：北京市
@@ -29663,30 +29693,15 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4650477966
 
-- 美团｜休闲零食品类PB采购
-  地点：北京市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4975193600
-
 - 美团｜里白酒店内部员工及门店员工培训专家
   地点：北京市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4882634743
 
-- 美团｜大客户经理（家庭服务）
-  地点：上海市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4642440255
-
 - 美团｜美团外卖-KA大客户经理
   地点：上海市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4980860278
-
-- 美团｜鲜猪肉自营采购-广东
-  地点：广州市、深圳市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4969588730
 
 - 美团｜鲜猪肉自营采购-杭州
   地点：杭州市
@@ -29747,6 +29762,21 @@ Wind万得：没有新增
   地点：上海市、北京市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4731272937
+
+- 美团｜休闲零食品类PB采购
+  地点：北京市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4975193600
+
+- 美团｜大客户经理（家庭服务）
+  地点：上海市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4642440255
+
+- 美团｜鲜猪肉自营采购-广东
+  地点：广州市、深圳市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4969588730
 
 - 美团｜HRBP for CLC HR
   地点：北京市
@@ -30683,7 +30713,7 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=1553972946
 
-## 实习参考（不推送） · 834 条
+## 实习参考（不推送） · 832 条
 
 - ⭐ 产品重点｜美团｜AI 产品经理实习生（营销补贴提效方向）
   地点：北京市
@@ -31485,11 +31515,6 @@ Wind万得：没有新增
   实习单列，不发正式校招提醒
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4348820765
 
-- 美团｜【基座大模型北斗实习】大模型预训练研究
-  地点：北京市、上海市
-  实习单列，不发正式校招提醒
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4346299240
-
 - ⭐ 产品重点｜美团｜餐饮系统-CRM系统产品运营实习生
   地点：成都市
   实习单列，不发正式校招提醒
@@ -31805,20 +31830,15 @@ Wind万得：没有新增
   实习单列，不发正式校招提醒
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4346490662
 
-- 美团｜【基座大模型北斗实习】大模型推理前沿研究
-  地点：北京市、上海市
+- 美团｜【北斗实习】广告大模型训练推理工程师-【生成式广告大模型】
+  地点：北京市
   实习单列，不发正式校招提醒
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4348813830
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4177281953
 
 - 美团｜【北斗实习】广告大模型应用算法工程师-【广告预估基座模型】
   地点：上海市
   实习单列，不发正式校招提醒
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4177311305
-
-- 美团｜【北斗实习】广告大模型训练推理工程师-【生成式广告大模型】
-  地点：北京市
-  实习单列，不发正式校招提醒
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4177281953
 
 - 美团｜【北斗实习】大模型应用算法工程师-【推荐大模型】
   地点：北京市
@@ -34858,8 +34878,8 @@ Wind万得：没有新增
 ## 信源状态
 
 - watch-tencent：抓取 867 条
-- watch-byte：抓取 2103 条
-- watch-jd：抓取 132 条
+- watch-byte：抓取 2100 条
+- watch-jd：抓取 133 条
 - watch-meituan：抓取 3424 条
 - watch-xhs：抓取 203 条
 - watch-pdd：抓取 35 条
@@ -34871,27 +34891,30 @@ Wind万得：没有新增
 - watch-sheet-016：抓取 2 条
 - watch-sheet-017：抓取 0 条
 - watch-sheet-018：抓取 0 条
-- watch-sheet-019：抓取 17 条
+- watch-sheet-019：抓取 24 条
 - watch-sheet-020：抓取量跌为 0（历史峰值 13，疑似改版/失效）
-- watch-sheet-021：抓取 73 条
-- watch-sheet-022：RuntimeError: RuntimeError: 未验证到可读职位列表；TimeoutError: Locator.wait_for: Timeout 18000ms exceeded.
-Call log:
-  - waiting for locator("[class*=\"JobTitle\"]").first to be visible
-
+- watch-sheet-021：抓取 72 条
+- watch-sheet-022：抓取 0 条
 - watch-sheet-023：抓取 14 条
-- watch-sheet-029：RuntimeError: RuntimeError: 未验证到可读职位列表；
+- watch-sheet-029：抓取 5 条
 - watch-sheet-030：抓取 1 条
 - watch-sheet-036：抓取 3 条
 - watch-sheet-038：抓取 2 条
 - watch-sheet-040：抓取 0 条
-- watch-sheet-046：RuntimeError: RuntimeError: 未验证到可读职位列表；
-- watch-sheet-062：RuntimeError: RuntimeError: 未验证到可读职位列表；Error: Page.content: Unable to retrieve content because the page is navigating and changing the content.
-- watch-sheet-079：RuntimeError: RuntimeError: 产品标题尚未取得可验证岗位详情：【2027校园招聘】产品管理工程师、【2027校园招聘】产品质量工程师、【2027校园招聘】新产品导入工程师、【2027校园招聘】海外产品售前工程师
+- watch-sheet-046：抓取 0 条
+- watch-sheet-062：RuntimeError: RuntimeError: 未验证到可读职位列表；TimeoutError: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to "https://hr.xunlei.com/", waiting until "domcontentloaded"
+
+- watch-sheet-079：RuntimeError: RuntimeError: 未验证到可读职位列表；TimeoutError: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to "https://campushr.hikvision.com/school?schoolType=nozxf", waiting until "domcontentloaded"
+
 - watch-sheet-089：抓取 7 条
 - watch-sheet-094：抓取 2 条
 - watch-sheet-099：RuntimeError: RuntimeError: 浏览器站点安全策略拒绝访问该招聘域名；暂停自动读取，保留原数据，等待用户处理
 - watch-sheet-108：抓取 6 条
-- watch-sheet-111：抓取 2 条
+- watch-sheet-111：RuntimeError: RuntimeError: 未验证到可读职位列表；
 - watch-sheet-113：抓取量跌为 0（历史峰值 7，疑似改版/失效）
 - watch-sheet-116：抓取 5 条
 - watch-sheet-126：抓取 4 条
@@ -34899,8 +34922,8 @@ Call log:
 - watch-sheet-128：抓取 12 条
 - watch-sheet-131：RuntimeError: RuntimeError: 未验证到可读职位列表；HTTP 403
 - watch-sheet-137：抓取 0 条
-- watch-sheet-138：抓取 3 条
-- watch-sheet-139：抓取 1 条
+- watch-sheet-138：RuntimeError: RuntimeError: 未验证到可读职位列表；
+- watch-sheet-139：RuntimeError: RuntimeError: 未验证到可读职位列表；
 - watch-sheet-153：抓取 6 条
 - watch-sheet-157：抓取 0 条
 

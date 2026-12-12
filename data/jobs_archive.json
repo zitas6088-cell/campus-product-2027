@@ -1,5 +1,113 @@
 [
   {
+    "dedup_key": "516a45bb3a103bb3",
+    "source_id": "watch-xhs",
+    "company_name": "小红书",
+    "title": "【REDstar】Product Engineer-产品工程师-社区内容方向",
+    "location": "北京市，上海市",
+    "official_url": "https://job.xiaohongshu.com/campus/position?positionId=21861",
+    "first_seen": "2026-12-12T00:20:26.850629+00:00",
+    "last_seen": "2026-12-12T00:20:26.850629+00:00",
+    "archived_at": "2026-12-12T15:30:26.448582+00:00",
+    "match_score": 170
+  },
+  {
+    "dedup_key": "0fffd114835b859e",
+    "source_id": "watch-xhs",
+    "company_name": "小红书",
+    "title": "【REDstar】AI Agent Infra 工程师",
+    "location": "北京市，上海市，杭州市",
+    "official_url": "https://job.xiaohongshu.com/campus/position?positionId=21899",
+    "first_seen": "2026-12-12T00:20:26.850629+00:00",
+    "last_seen": "2026-12-12T00:20:26.850629+00:00",
+    "archived_at": "2026-12-12T15:30:26.448582+00:00",
+    "match_score": 125
+  },
+  {
+    "dedup_key": "4f81aa58d424c765",
+    "source_id": "watch-sheet-021",
+    "company_name": "小米",
+    "title": "产品运营经理",
+    "location": "",
+    "official_url": "https://xiaomi.jobs.f.mioffice.cn/campus/position/7670930784789989675/detail",
+    "first_seen": "2026-12-10T15:13:59.239430+00:00",
+    "last_seen": "2026-12-12T00:20:26.850629+00:00",
+    "archived_at": "2026-12-12T15:30:26.448582+00:00",
+    "match_score": 146
+  },
+  {
+    "dedup_key": "85190545c0312174",
+    "source_id": "watch-sheet-021",
+    "company_name": "小米",
+    "title": "产品操盘专员-手机",
+    "location": "",
+    "official_url": "https://xiaomi.jobs.f.mioffice.cn/campus/position/7670884567754901806/detail",
+    "first_seen": "2026-11-09T17:20:35.668266+00:00",
+    "last_seen": "2026-12-12T00:20:26.850629+00:00",
+    "archived_at": "2026-12-12T15:30:26.448582+00:00",
+    "match_score": 149
+  },
+  {
+    "dedup_key": "96a5542d8667a0d1",
+    "source_id": "watch-byte",
+    "company_name": "字节跳动",
+    "title": "导购产品经理 - 抖音电商",
+    "location": "上海、北京",
+    "official_url": "https://jobs.bytedance.com/campus/position/7667421333009156405/detail",
+    "first_seen": "2026-10-31T03:48:09.969659+00:00",
+    "last_seen": "2026-12-12T00:20:26.850629+00:00",
+    "archived_at": "2026-12-12T15:30:26.448582+00:00",
+    "match_score": 207
+  },
+  {
+    "dedup_key": "0e59775a837d9538",
+    "source_id": "watch-byte",
+    "company_name": "字节跳动",
+    "title": "商城用户产品经理 - 抖音电商",
+    "location": "上海",
+    "official_url": "https://jobs.bytedance.com/campus/position/7668192668948678917/detail",
+    "first_seen": "2026-10-31T03:48:09.969659+00:00",
+    "last_seen": "2026-12-12T00:20:26.850629+00:00",
+    "archived_at": "2026-12-12T15:30:26.448582+00:00",
+    "match_score": 149
+  },
+  {
+    "dedup_key": "177a993cf520bdd4",
+    "source_id": "watch-meituan",
+    "company_name": "美团",
+    "title": "【基座大模型北斗实习】大模型预训练研究",
+    "location": "北京市、上海市",
+    "official_url": "https://zhaopin.meituan.com/jobdetail?jobUnionId=4346299240",
+    "first_seen": "2026-10-31T03:48:09.969659+00:00",
+    "last_seen": "2026-12-12T00:20:26.850629+00:00",
+    "archived_at": "2026-12-12T15:30:26.448582+00:00",
+    "match_score": 120
+  },
+  {
+    "dedup_key": "1741bf14e986797b",
+    "source_id": "watch-byte",
+    "company_name": "字节跳动",
+    "title": "货架供给策略 - 抖音电商",
+    "location": "上海、北京",
+    "official_url": "https://jobs.bytedance.com/campus/position/7676398396087159045/detail",
+    "first_seen": "2026-10-31T06:19:50.188739+00:00",
+    "last_seen": "2026-12-12T00:20:26.850629+00:00",
+    "archived_at": "2026-12-12T15:30:26.448582+00:00",
+    "match_score": 110
+  },
+  {
+    "dedup_key": "f71ced47c3b7f755",
+    "source_id": "watch-meituan",
+    "company_name": "美团",
+    "title": "【基座大模型北斗实习】大模型推理前沿研究",
+    "location": "北京市、上海市",
+    "official_url": "https://zhaopin.meituan.com/jobdetail?jobUnionId=4348813830",
+    "first_seen": "2026-10-31T03:48:09.969659+00:00",
+    "last_seen": "2026-12-12T00:20:26.850629+00:00",
+    "archived_at": "2026-12-12T15:30:26.448582+00:00",
+    "match_score": 107
+  },
+  {
     "dedup_key": "b55f0a001140fe76",
     "source_id": "watch-sheet-021",
     "company_name": "小米",
@@ -252,18 +360,6 @@
     "match_score": 170
   },
   {
-    "dedup_key": "516a45bb3a103bb3",
-    "source_id": "watch-xhs",
-    "company_name": "小红书",
-    "title": "【REDstar】Product Engineer-产品工程师-社区内容方向",
-    "location": "北京市，上海市",
-    "official_url": "https://job.xiaohongshu.com/campus/position?positionId=21861",
-    "first_seen": "2026-10-31T03:48:09.969659+00:00",
-    "last_seen": "2026-12-10T23:55:32.417923+00:00",
-    "archived_at": "2026-12-11T16:16:04.664850+00:00",
-    "match_score": 170
-  },
-  {
     "dedup_key": "e17c5a35d3ff4177",
     "source_id": "watch-meituan",
     "company_name": "美团",
@@ -334,18 +430,6 @@
     "last_seen": "2026-12-10T23:55:32.417923+00:00",
     "archived_at": "2026-12-11T16:16:04.664850+00:00",
     "match_score": 127
-  },
-  {
-    "dedup_key": "0fffd114835b859e",
-    "source_id": "watch-xhs",
-    "company_name": "小红书",
-    "title": "【REDstar】AI Agent Infra 工程师",
-    "location": "北京市，上海市，杭州市",
-    "official_url": "https://job.xiaohongshu.com/campus/position?positionId=21899",
-    "first_seen": "2026-10-31T03:48:09.969659+00:00",
-    "last_seen": "2026-12-10T23:55:32.417923+00:00",
-    "archived_at": "2026-12-11T16:16:04.664850+00:00",
-    "match_score": 125
   },
   {
     "dedup_key": "967a29d649e04db4",
@@ -1726,18 +1810,6 @@
     "last_seen": "2026-12-08T19:25:50.468483+00:00",
     "archived_at": "2026-12-09T12:33:59.419258+00:00",
     "match_score": 0
-  },
-  {
-    "dedup_key": "4f81aa58d424c765",
-    "source_id": "watch-sheet-021",
-    "company_name": "小米",
-    "title": "产品运营经理",
-    "location": "",
-    "official_url": "https://xiaomi.jobs.f.mioffice.cn/campus/position/7670930784789989675/detail",
-    "first_seen": "2026-11-30T09:42:49.096430+00:00",
-    "last_seen": "2026-12-08T11:47:18.485989+00:00",
-    "archived_at": "2026-12-08T19:25:50.468483+00:00",
-    "match_score": 146
   },
   {
     "dedup_key": "3f7ab78a773edcfa",
@@ -16270,18 +16342,6 @@
     "last_seen": "2026-11-08T07:35:58.020312+00:00",
     "archived_at": "2026-11-09T07:49:46.589312+00:00",
     "match_score": 151
-  },
-  {
-    "dedup_key": "85190545c0312174",
-    "source_id": "watch-sheet-021",
-    "company_name": "小米",
-    "title": "产品操盘专员-手机",
-    "location": "",
-    "official_url": "https://xiaomi.jobs.f.mioffice.cn/campus/position/7670884567754901806/detail",
-    "first_seen": "2026-11-01T12:57:37.525665+00:00",
-    "last_seen": "2026-11-08T02:13:22.156804+00:00",
-    "archived_at": "2026-11-09T07:49:46.589312+00:00",
-    "match_score": 149
   },
   {
     "dedup_key": "73f4282afb0c4261",
