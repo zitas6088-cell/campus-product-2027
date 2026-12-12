@@ -1,5 +1,29 @@
 [
   {
+    "dedup_key": "3ba9a6800a3841c8",
+    "source_id": "watch-sheet-128",
+    "company_name": "Soul",
+    "title": "会员产品经理",
+    "location": "",
+    "official_url": "https://soulapp.jobs.feishu.cn/index/position/7697224495613872410/detail",
+    "first_seen": "2026-12-08T19:25:50.468483+00:00",
+    "last_seen": "2026-12-12T15:30:26.448582+00:00",
+    "archived_at": "2026-12-12T22:59:41.545203+00:00",
+    "match_score": 195
+  },
+  {
+    "dedup_key": "6947df72ae62943c",
+    "source_id": "watch-meituan",
+    "company_name": "美团",
+    "title": "AI产品增长产品经理",
+    "location": "北京市",
+    "official_url": "https://zhaopin.meituan.com/jobdetail?jobUnionId=4413741939",
+    "first_seen": "2026-10-31T03:48:09.969659+00:00",
+    "last_seen": "2026-12-12T15:30:26.448582+00:00",
+    "archived_at": "2026-12-12T22:59:41.545203+00:00",
+    "match_score": 266
+  },
+  {
     "dedup_key": "516a45bb3a103bb3",
     "source_id": "watch-xhs",
     "company_name": "小红书",
@@ -1990,18 +2014,6 @@
     "last_seen": "2026-12-08T11:47:18.485989+00:00",
     "archived_at": "2026-12-08T19:25:50.468483+00:00",
     "match_score": 60
-  },
-  {
-    "dedup_key": "3ba9a6800a3841c8",
-    "source_id": "watch-sheet-128",
-    "company_name": "Soul",
-    "title": "会员产品经理",
-    "location": "",
-    "official_url": "https://soulapp.jobs.feishu.cn/index/position/7697224495613872410/detail",
-    "first_seen": "2026-12-01T17:14:37.514572+00:00",
-    "last_seen": "2026-12-07T20:39:27.793700+00:00",
-    "archived_at": "2026-12-08T11:47:18.485989+00:00",
-    "match_score": 195
   },
   {
     "dedup_key": "ad76fbdf3952020b",
