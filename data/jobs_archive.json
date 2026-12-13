@@ -1,5 +1,17 @@
 [
   {
+    "dedup_key": "cc768f68a4220c0c",
+    "source_id": "watch-sheet-021",
+    "company_name": "小米",
+    "title": "产品经理-驾驶安全方向",
+    "location": "",
+    "official_url": "https://xiaomi.jobs.f.mioffice.cn/campus/position/7670918646432975113/detail",
+    "first_seen": "2026-12-10T15:13:59.239430+00:00",
+    "last_seen": "2026-12-12T22:59:41.545203+00:00",
+    "archived_at": "2026-12-13T14:19:13.896294+00:00",
+    "match_score": 181
+  },
+  {
     "dedup_key": "3ba9a6800a3841c8",
     "source_id": "watch-sheet-128",
     "company_name": "Soul",
@@ -1882,18 +1894,6 @@
     "last_seen": "2026-12-08T11:47:18.485989+00:00",
     "archived_at": "2026-12-08T19:25:50.468483+00:00",
     "match_score": 158
-  },
-  {
-    "dedup_key": "cc768f68a4220c0c",
-    "source_id": "watch-sheet-021",
-    "company_name": "小米",
-    "title": "产品经理-驾驶安全方向",
-    "location": "",
-    "official_url": "https://xiaomi.jobs.f.mioffice.cn/campus/position/7670918646432975113/detail",
-    "first_seen": "2026-11-26T09:21:39.625829+00:00",
-    "last_seen": "2026-12-08T11:47:18.485989+00:00",
-    "archived_at": "2026-12-08T19:25:50.468483+00:00",
-    "match_score": 181
   },
   {
     "dedup_key": "90bc65b8b9ef6ee4",
