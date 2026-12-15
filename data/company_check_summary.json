@@ -1,12 +1,12 @@
 {
-  "slot": "2026-12-14T09:00+08:00",
-  "generated_at": "2026-12-14 23:35",
+  "slot": "2026-12-14T15:00+08:00",
+  "generated_at": "2026-12-15 11:30",
   "companies": [
     {
       "company": "360集团",
       "source_id": "watch-sheet-139",
-      "status": "没有新增",
-      "detail": "",
+      "status": "异常",
+      "detail": "未验证到可读职位列表；",
       "jobs": []
     },
     {
@@ -40,8 +40,8 @@
     {
       "company": "得物App",
       "source_id": "watch-sheet-019",
-      "status": "异常",
-      "detail": "职位列表分页未完成；RuntimeError: 下一页未发生变化，无法确认完整列表",
+      "status": "没有新增",
+      "detail": "",
       "jobs": []
     },
     {
@@ -68,22 +68,22 @@
     {
       "company": "度小满",
       "source_id": "watch-sheet-113",
-      "status": "异常",
-      "detail": "抓取量跌为 0（历史峰值 7，疑似改版/失效）",
+      "status": "没有新增",
+      "detail": "",
       "jobs": []
     },
     {
       "company": "哈啰",
       "source_id": "watch-sheet-111",
-      "status": "没有新增",
-      "detail": "",
+      "status": "异常",
+      "detail": "未验证到可读职位列表；",
       "jobs": []
     },
     {
       "company": "海康威视",
       "source_id": "watch-sheet-079",
       "status": "异常",
-      "detail": "TimeoutError:",
+      "detail": "职位列表分页未完成；RuntimeError: 下一页未发生变化，无法确认完整列表",
       "jobs": []
     },
     {
@@ -159,8 +159,8 @@
     {
       "company": "收钱吧",
       "source_id": "watch-sheet-138",
-      "status": "没有新增",
-      "detail": "",
+      "status": "异常",
+      "detail": "未验证到可读职位列表；",
       "jobs": []
     },
     {
@@ -208,8 +208,8 @@
     {
       "company": "小米",
       "source_id": "watch-sheet-021",
-      "status": "异常",
-      "detail": "职位列表分页未完成；RuntimeError: 下一页未发生变化，无法确认完整列表",
+      "status": "没有新增",
+      "detail": "",
       "jobs": []
     },
     {
