@@ -1,5 +1,41 @@
 [
   {
+    "dedup_key": "9925eed47b7358a4",
+    "source_id": "watch-sheet-021",
+    "company_name": "小米",
+    "title": "产品技术工程师-local",
+    "location": "",
+    "official_url": "https://xiaomi.jobs.f.mioffice.cn/campus/position/7670932376785275190/detail",
+    "first_seen": "2026-12-15T20:10:15.952911+00:00",
+    "last_seen": "2026-12-16T12:13:03.388554+00:00",
+    "archived_at": "2026-12-16T17:51:58.248875+00:00",
+    "match_score": 122
+  },
+  {
+    "dedup_key": "36a393ba0ba0cadf",
+    "source_id": "watch-meituan",
+    "company_name": "美团",
+    "title": "商家策略负责人",
+    "location": "圣保罗",
+    "official_url": "https://zhaopin.meituan.com/jobdetail?jobUnionId=3687048019",
+    "first_seen": "2026-10-31T03:48:09.969659+00:00",
+    "last_seen": "2026-12-16T12:13:03.388554+00:00",
+    "archived_at": "2026-12-16T17:51:58.248875+00:00",
+    "match_score": 150
+  },
+  {
+    "dedup_key": "68cfacf857fad65f",
+    "source_id": "watch-meituan",
+    "company_name": "美团",
+    "title": "大客户战区负责人-公共服务方向",
+    "location": "北京市、上海市、广州市、成都市",
+    "official_url": "https://zhaopin.meituan.com/jobdetail?jobUnionId=4701875942",
+    "first_seen": "2026-10-31T03:48:09.969659+00:00",
+    "last_seen": "2026-12-16T12:13:03.388554+00:00",
+    "archived_at": "2026-12-16T17:51:58.248875+00:00",
+    "match_score": 108
+  },
+  {
     "dedup_key": "c5643adb90fefc3e",
     "source_id": "watch-sheet-021",
     "company_name": "小米",
@@ -826,18 +862,6 @@
     "last_seen": "2026-12-13T22:43:40.651524+00:00",
     "archived_at": "2026-12-15T03:24:56.277501+00:00",
     "match_score": 171
-  },
-  {
-    "dedup_key": "9925eed47b7358a4",
-    "source_id": "watch-sheet-021",
-    "company_name": "小米",
-    "title": "产品技术工程师-local",
-    "location": "",
-    "official_url": "https://xiaomi.jobs.f.mioffice.cn/campus/position/7670932376785275190/detail",
-    "first_seen": "2026-12-10T15:13:59.239430+00:00",
-    "last_seen": "2026-12-13T22:43:40.651524+00:00",
-    "archived_at": "2026-12-15T03:24:56.277501+00:00",
-    "match_score": 122
   },
   {
     "dedup_key": "b3bf4eff1b19298b",

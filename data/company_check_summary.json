@@ -1,12 +1,12 @@
 {
-  "slot": "2026-12-16T09:00+08:00",
-  "generated_at": "2026-12-16 20:19",
+  "slot": "2026-12-16T15:00+08:00",
+  "generated_at": "2026-12-17 01:58",
   "companies": [
     {
       "company": "360集团",
       "source_id": "watch-sheet-139",
       "status": "异常",
-      "detail": "未验证到可读职位列表；",
+      "detail": "抓取量跌为 0（历史峰值 5，疑似改版/失效）",
       "jobs": []
     },
     {
@@ -75,15 +75,15 @@
     {
       "company": "哈啰",
       "source_id": "watch-sheet-111",
-      "status": "异常",
-      "detail": "未验证到可读职位列表；",
+      "status": "没有新增",
+      "detail": "",
       "jobs": []
     },
     {
       "company": "海康威视",
       "source_id": "watch-sheet-079",
       "status": "异常",
-      "detail": "产品标题尚未取得可验证岗位详情：【2027校园招聘】产品管理工程师、【2027校园招聘】产品质量工程师、【2027校园招聘】海外产品售前工程师、【2027校园招聘】海外产品市场专员",
+      "detail": "TimeoutError:",
       "jobs": []
     },
     {
@@ -159,8 +159,8 @@
     {
       "company": "收钱吧",
       "source_id": "watch-sheet-138",
-      "status": "异常",
-      "detail": "未验证到可读职位列表；",
+      "status": "没有新增",
+      "detail": "",
       "jobs": []
     },
     {
@@ -243,17 +243,9 @@
     {
       "company": "字节跳动",
       "source_id": "watch-byte",
-      "status": "新增",
+      "status": "没有新增",
       "detail": "",
-      "jobs": [
-        {
-          "company_name": "字节跳动",
-          "source_id": "watch-byte",
-          "title": "内容理解AI产品经理（抖音AI产品人才校招） - 抖音平台",
-          "official_url": "https://jobs.bytedance.com/campus/position/7719772714111191301/detail",
-          "location": "北京"
-        }
-      ]
+      "jobs": []
     },
     {
       "company": "作业帮",
