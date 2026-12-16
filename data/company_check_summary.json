@@ -1,6 +1,6 @@
 {
-  "slot": "2026-12-15T09:00+08:00",
-  "generated_at": "2026-12-16 04:16",
+  "slot": "2026-12-15T15:00+08:00",
+  "generated_at": "2026-12-16 10:58",
   "companies": [
     {
       "company": "360集团",
@@ -83,7 +83,7 @@
       "company": "海康威视",
       "source_id": "watch-sheet-079",
       "status": "异常",
-      "detail": "TimeoutError:",
+      "detail": "职位列表分页未完成；TimeoutError: Locator.click: Timeout 3500ms exceeded. Call log: - waiting for locator(\"button[aria-label=\\\"Next page\\\"],button[aria-label=\\\"下一页\\\"],li.",
       "jobs": []
     },
     {
@@ -222,8 +222,8 @@
     {
       "company": "迅雷",
       "source_id": "watch-sheet-062",
-      "status": "没有新增",
-      "detail": "",
+      "status": "异常",
+      "detail": "未验证到可读职位列表；TimeoutError: Page.goto: Timeout 25000ms exceeded. Call log: - navigating to \"https://hr.xunlei.com/\", waiting until \"domcontentloaded\"",
       "jobs": []
     },
     {
