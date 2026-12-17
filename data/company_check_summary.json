@@ -1,6 +1,6 @@
 {
-  "slot": "2026-12-16T15:00+08:00",
-  "generated_at": "2026-12-17 01:58",
+  "slot": "2026-12-17T09:00+08:00",
+  "generated_at": "2026-12-17 15:08",
   "companies": [
     {
       "company": "360集团",
@@ -222,8 +222,8 @@
     {
       "company": "迅雷",
       "source_id": "watch-sheet-062",
-      "status": "没有新增",
-      "detail": "",
+      "status": "异常",
+      "detail": "未验证到可读职位列表；Error: Page.content: Unable to retrieve content because the page is navigating and changing the content.",
       "jobs": []
     },
     {
