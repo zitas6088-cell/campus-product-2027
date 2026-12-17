@@ -2,7 +2,7 @@
   "watch-tencent": {
     "consecutive_failures": 0,
     "status": "active",
-    "last_success_at": "2026-12-17T07:06:11.117082+00:00",
+    "last_success_at": "2026-12-17T14:08:53.615786+00:00",
     "last_error": "",
     "last_count": 869,
     "peak_count": 890,
@@ -11,16 +11,16 @@
   "watch-byte": {
     "consecutive_failures": 0,
     "status": "active",
-    "last_success_at": "2026-12-17T07:07:09.271532+00:00",
+    "last_success_at": "2026-12-17T14:10:05.735716+00:00",
     "last_error": "",
-    "last_count": 2049,
+    "last_count": 2051,
     "peak_count": 2298,
     "alert": ""
   },
   "watch-jd": {
     "consecutive_failures": 0,
     "status": "active",
-    "last_success_at": "2026-12-17T07:07:12.246058+00:00",
+    "last_success_at": "2026-12-17T14:10:08.960292+00:00",
     "last_error": "",
     "last_count": 133,
     "peak_count": 133,
@@ -29,17 +29,17 @@
   "watch-meituan": {
     "consecutive_failures": 0,
     "status": "active",
-    "last_success_at": "2026-12-17T07:08:28.388148+00:00",
+    "last_success_at": "2026-12-17T14:11:20.630610+00:00",
     "last_error": "",
-    "last_count": 3452,
-    "peak_count": 3452,
+    "last_count": 3462,
+    "peak_count": 3462,
     "alert": ""
   },
   "watch-xhs": {
-    "consecutive_failures": 0,
+    "consecutive_failures": 1,
     "status": "active",
     "last_success_at": "2026-12-17T07:08:35.271652+00:00",
-    "last_error": "",
+    "last_error": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>",
     "last_count": 205,
     "peak_count": 210,
     "alert": ""
@@ -47,7 +47,7 @@
   "watch-pdd": {
     "consecutive_failures": 0,
     "status": "active",
-    "last_success_at": "2026-12-17T07:08:39.371642+00:00",
+    "last_success_at": "2026-12-17T14:12:15.415366+00:00",
     "last_error": "",
     "last_count": 35,
     "peak_count": 37,
@@ -66,8 +66,8 @@
     "consecutive_failures": 0,
     "status": "active",
     "last_error": "",
-    "last_success_at": "2026-12-17T07:08:39.371783+00:00",
-    "last_count": 6,
+    "last_success_at": "2026-12-17T14:12:15.415479+00:00",
+    "last_count": 7,
     "peak_count": 9,
     "alert": ""
   },
@@ -75,7 +75,7 @@
     "consecutive_failures": 0,
     "status": "active",
     "last_error": "",
-    "last_success_at": "2026-12-17T07:08:39.372330+00:00",
+    "last_success_at": "2026-12-17T14:12:15.415838+00:00",
     "last_count": 16,
     "peak_count": 16,
     "alert": ""
@@ -84,7 +84,7 @@
     "consecutive_failures": 0,
     "status": "active",
     "last_error": "",
-    "last_success_at": "2026-12-17T07:08:39.372906+00:00",
+    "last_success_at": "2026-12-17T14:12:15.416189+00:00",
     "last_count": 19,
     "peak_count": 23,
     "alert": ""
@@ -104,7 +104,7 @@
     "last_error": "RuntimeError: RuntimeError: 校招投递转至已被浏览器站点安全策略拦截的campus.163.com；暂停自动读取，保留原数据，等待用户处理"
   },
   "watch-sheet-014": {
-    "consecutive_failures": 81,
+    "consecutive_failures": 82,
     "status": "blocked",
     "last_success_at": "2026-11-04T15:24:23.507808+00:00",
     "last_error": "RuntimeError: RuntimeError: 产品标题尚未取得可验证岗位详情：2023届｜机票事业群｜产品经理",
@@ -115,7 +115,7 @@
   "watch-sheet-015": {
     "consecutive_failures": 0,
     "status": "active",
-    "last_success_at": "2026-12-17T07:08:39.372941+00:00",
+    "last_success_at": "2026-12-17T14:12:15.416220+00:00",
     "last_error": "",
     "last_count": 0,
     "peak_count": 11,
@@ -125,7 +125,7 @@
     "consecutive_failures": 0,
     "status": "active",
     "last_error": "",
-    "last_success_at": "2026-12-17T07:08:39.373028+00:00",
+    "last_success_at": "2026-12-17T14:12:15.416275+00:00",
     "last_count": 2,
     "peak_count": 2,
     "alert": ""
@@ -133,7 +133,7 @@
   "watch-sheet-017": {
     "consecutive_failures": 0,
     "status": "active",
-    "last_success_at": "2026-12-17T07:08:39.373038+00:00",
+    "last_success_at": "2026-12-17T14:12:15.416281+00:00",
     "last_error": "",
     "last_count": 0,
     "peak_count": 0,
@@ -143,7 +143,7 @@
     "consecutive_failures": 0,
     "status": "active",
     "last_error": "",
-    "last_success_at": "2026-12-17T07:08:39.373045+00:00",
+    "last_success_at": "2026-12-17T14:12:15.416287+00:00",
     "last_count": 0,
     "peak_count": 0,
     "alert": ""
@@ -151,7 +151,7 @@
   "watch-sheet-019": {
     "consecutive_failures": 0,
     "status": "active",
-    "last_success_at": "2026-12-17T07:08:39.373973+00:00",
+    "last_success_at": "2026-12-17T14:12:15.416819+00:00",
     "last_error": "",
     "last_count": 24,
     "peak_count": 29,
@@ -160,7 +160,7 @@
   "watch-sheet-020": {
     "consecutive_failures": 0,
     "status": "active",
-    "last_success_at": "2026-12-17T07:08:39.373987+00:00",
+    "last_success_at": "2026-12-17T14:12:15.416825+00:00",
     "last_error": "",
     "last_count": 0,
     "peak_count": 13,
@@ -169,9 +169,9 @@
   "watch-sheet-021": {
     "consecutive_failures": 0,
     "status": "active",
-    "last_success_at": "2026-12-17T07:08:39.375838+00:00",
+    "last_success_at": "2026-12-17T14:12:15.418074+00:00",
     "last_error": "",
-    "last_count": 64,
+    "last_count": 69,
     "peak_count": 84,
     "alert": ""
   },
@@ -179,7 +179,7 @@
     "consecutive_failures": 0,
     "status": "active",
     "last_error": "",
-    "last_success_at": "2026-12-17T07:08:39.375857+00:00",
+    "last_success_at": "2026-12-17T14:12:15.418084+00:00",
     "last_count": 0,
     "peak_count": 0,
     "alert": "",
@@ -201,7 +201,7 @@
     "consecutive_failures": 0,
     "status": "active",
     "last_error": "",
-    "last_success_at": "2026-12-17T07:08:39.376268+00:00",
+    "last_success_at": "2026-12-17T14:12:15.418352+00:00",
     "last_count": 14,
     "peak_count": 14,
     "alert": ""
@@ -251,7 +251,7 @@
     "consecutive_failures": 0,
     "status": "active",
     "last_error": "",
-    "last_success_at": "2026-12-17T07:08:39.376462+00:00",
+    "last_success_at": "2026-12-17T14:12:15.418475+00:00",
     "last_count": 5,
     "peak_count": 23,
     "alert": ""
@@ -260,7 +260,7 @@
     "consecutive_failures": 0,
     "status": "active",
     "last_error": "",
-    "last_success_at": "2026-12-17T07:08:39.376509+00:00",
+    "last_success_at": "2026-12-17T14:12:15.418498+00:00",
     "last_count": 1,
     "peak_count": 2,
     "alert": ""
@@ -306,7 +306,7 @@
     "consecutive_failures": 0,
     "status": "active",
     "last_error": "",
-    "last_success_at": "2026-12-17T07:08:39.376628+00:00",
+    "last_success_at": "2026-12-17T14:12:15.418573+00:00",
     "last_count": 3,
     "peak_count": 6,
     "alert": ""
@@ -324,7 +324,7 @@
     "consecutive_failures": 0,
     "status": "active",
     "last_error": "",
-    "last_success_at": "2026-12-17T07:08:39.376707+00:00",
+    "last_success_at": "2026-12-17T14:12:15.418624+00:00",
     "last_count": 2,
     "peak_count": 2,
     "alert": ""
@@ -341,7 +341,7 @@
   "watch-sheet-040": {
     "consecutive_failures": 0,
     "status": "active",
-    "last_success_at": "2026-12-17T07:08:39.376715+00:00",
+    "last_success_at": "2026-12-17T14:12:15.418629+00:00",
     "last_error": "",
     "last_count": 0,
     "peak_count": 1,
@@ -396,7 +396,7 @@
     "consecutive_failures": 0,
     "status": "active",
     "last_error": "",
-    "last_success_at": "2026-12-17T07:08:39.376723+00:00",
+    "last_success_at": "2026-12-17T14:12:15.418635+00:00",
     "last_count": 0,
     "peak_count": 0,
     "alert": ""
@@ -525,7 +525,7 @@
     "alert": ""
   },
   "watch-sheet-062": {
-    "consecutive_failures": 1,
+    "consecutive_failures": 2,
     "status": "active",
     "last_error": "RuntimeError: RuntimeError: 未验证到可读职位列表；Error: Page.content: Unable to retrieve content because the page is navigating and changing the content.",
     "last_success_at": "2026-12-16T17:58:36.666647+00:00",
@@ -658,9 +658,9 @@
     "alert": ""
   },
   "watch-sheet-079": {
-    "consecutive_failures": 20,
+    "consecutive_failures": 21,
     "status": "blocked",
-    "last_error": "RuntimeError: TimeoutError: ",
+    "last_error": "RuntimeError: RuntimeError: 产品标题尚未取得可验证岗位详情：【2027校园招聘】海外产品售前工程师",
     "last_success_at": "2026-12-07T09:47:17.139743+00:00",
     "last_count": 6,
     "peak_count": 6,
@@ -743,7 +743,7 @@
     "consecutive_failures": 0,
     "status": "active",
     "last_error": "",
-    "last_success_at": "2026-12-17T07:08:39.376974+00:00",
+    "last_success_at": "2026-12-17T14:12:15.418816+00:00",
     "last_count": 7,
     "peak_count": 7,
     "alert": ""
@@ -775,7 +775,7 @@
   "watch-sheet-094": {
     "consecutive_failures": 0,
     "status": "active",
-    "last_success_at": "2026-12-17T07:08:39.376985+00:00",
+    "last_success_at": "2026-12-17T14:12:15.418823+00:00",
     "last_error": "",
     "last_count": 0,
     "peak_count": 3,
@@ -810,7 +810,7 @@
     "last_error": "RuntimeError: RuntimeError: 产品标题尚未取得可验证岗位详情：AI-数据产品经理、AI产品经理-海创汇、工业AI平台产品经理"
   },
   "watch-sheet-099": {
-    "consecutive_failures": 96,
+    "consecutive_failures": 97,
     "status": "blocked",
     "last_error": "RuntimeError: RuntimeError: 浏览器站点安全策略拒绝访问该招聘域名；暂停自动读取，保留原数据，等待用户处理"
   },
@@ -869,7 +869,7 @@
   "watch-sheet-108": {
     "consecutive_failures": 0,
     "status": "active",
-    "last_success_at": "2026-12-17T07:08:39.377186+00:00",
+    "last_success_at": "2026-12-17T14:12:15.418956+00:00",
     "last_error": "",
     "last_count": 6,
     "peak_count": 6,
@@ -893,7 +893,7 @@
     "consecutive_failures": 0,
     "status": "active",
     "last_error": "",
-    "last_success_at": "2026-12-17T07:08:39.377275+00:00",
+    "last_success_at": "2026-12-17T14:12:15.419015+00:00",
     "last_count": 2,
     "peak_count": 6,
     "alert": ""
@@ -910,7 +910,7 @@
   "watch-sheet-113": {
     "consecutive_failures": 0,
     "status": "active",
-    "last_success_at": "2026-12-17T07:08:39.377284+00:00",
+    "last_success_at": "2026-12-17T14:12:15.419022+00:00",
     "last_error": "",
     "last_count": 0,
     "peak_count": 7,
@@ -937,7 +937,7 @@
   "watch-sheet-116": {
     "consecutive_failures": 0,
     "status": "active",
-    "last_success_at": "2026-12-17T07:08:39.377478+00:00",
+    "last_success_at": "2026-12-17T14:12:15.419146+00:00",
     "last_error": "",
     "last_count": 5,
     "peak_count": 9,
@@ -1004,7 +1004,7 @@
     "consecutive_failures": 0,
     "status": "active",
     "last_error": "",
-    "last_success_at": "2026-12-17T07:08:39.377621+00:00",
+    "last_success_at": "2026-12-17T14:12:15.419235+00:00",
     "last_count": 4,
     "peak_count": 4,
     "alert": ""
@@ -1013,7 +1013,7 @@
     "consecutive_failures": 0,
     "status": "active",
     "last_error": "",
-    "last_success_at": "2026-12-17T07:08:39.377756+00:00",
+    "last_success_at": "2026-12-17T14:12:15.419321+00:00",
     "last_count": 4,
     "peak_count": 12,
     "alert": ""
@@ -1021,7 +1021,7 @@
   "watch-sheet-128": {
     "consecutive_failures": 0,
     "status": "active",
-    "last_success_at": "2026-12-17T07:08:39.378143+00:00",
+    "last_success_at": "2026-12-17T14:12:15.419560+00:00",
     "last_error": "",
     "last_count": 12,
     "peak_count": 13,
@@ -1046,7 +1046,7 @@
     "alert": ""
   },
   "watch-sheet-131": {
-    "consecutive_failures": 47,
+    "consecutive_failures": 48,
     "status": "blocked",
     "last_error": "RuntimeError: RuntimeError: 未验证到可读职位列表；HTTP 403",
     "last_success_at": "2026-11-22T15:17:25.911855+00:00",
@@ -1099,7 +1099,7 @@
     "consecutive_failures": 0,
     "status": "active",
     "last_error": "",
-    "last_success_at": "2026-12-17T07:08:39.378162+00:00",
+    "last_success_at": "2026-12-17T14:12:15.419573+00:00",
     "last_count": 0,
     "peak_count": 0,
     "alert": ""
@@ -1108,7 +1108,7 @@
     "consecutive_failures": 0,
     "status": "active",
     "last_error": "",
-    "last_success_at": "2026-12-17T07:08:39.378270+00:00",
+    "last_success_at": "2026-12-17T14:12:15.419637+00:00",
     "last_count": 3,
     "peak_count": 3,
     "alert": ""
@@ -1117,7 +1117,7 @@
     "consecutive_failures": 0,
     "status": "active",
     "last_error": "",
-    "last_success_at": "2026-12-17T07:08:39.378279+00:00",
+    "last_success_at": "2026-12-17T14:12:15.419642+00:00",
     "last_count": 0,
     "peak_count": 5,
     "alert": "抓取量跌为 0（历史峰值 5，疑似改版/失效）"
@@ -1218,7 +1218,7 @@
   "watch-sheet-153": {
     "consecutive_failures": 0,
     "status": "active",
-    "last_success_at": "2026-12-17T07:08:39.378504+00:00",
+    "last_success_at": "2026-12-17T14:12:15.420002+00:00",
     "last_error": "",
     "last_count": 6,
     "peak_count": 6,
@@ -1250,7 +1250,7 @@
   "watch-sheet-157": {
     "consecutive_failures": 0,
     "status": "active",
-    "last_success_at": "2026-12-17T07:08:39.378513+00:00",
+    "last_success_at": "2026-12-17T14:12:15.420010+00:00",
     "last_error": "",
     "last_count": 0,
     "peak_count": 0,

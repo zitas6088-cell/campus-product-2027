@@ -1,5 +1,101 @@
 [
   {
+    "dedup_key": "adad9687d6bf8aad",
+    "source_id": "watch-sheet-021",
+    "company_name": "小米",
+    "title": "产品操盘专员-AIoT-俄语-外派",
+    "location": "",
+    "official_url": "https://xiaomi.jobs.f.mioffice.cn/campus/position/7670884403308054830/detail",
+    "first_seen": "2026-12-11T16:16:04.664850+00:00",
+    "last_seen": "2026-12-17T07:01:56.980656+00:00",
+    "archived_at": "2026-12-17T14:05:15.878289+00:00",
+    "match_score": 131
+  },
+  {
+    "dedup_key": "ad76fbdf3952020b",
+    "source_id": "watch-sheet-021",
+    "company_name": "小米",
+    "title": "产品经理（用户研究方向）",
+    "location": "",
+    "official_url": "https://xiaomi.jobs.f.mioffice.cn/campus/position/7670892057284348210/detail",
+    "first_seen": "2026-12-08T19:25:50.468483+00:00",
+    "last_seen": "2026-12-17T07:01:56.980656+00:00",
+    "archived_at": "2026-12-17T14:05:15.878289+00:00",
+    "match_score": 197
+  },
+  {
+    "dedup_key": "7896d67eafb0050d",
+    "source_id": "watch-sheet-021",
+    "company_name": "小米",
+    "title": "硬件产品经理-生态链",
+    "location": "",
+    "official_url": "https://xiaomi.jobs.f.mioffice.cn/campus/position/7671288929840580890/detail",
+    "first_seen": "2026-12-06T08:41:20.523398+00:00",
+    "last_seen": "2026-12-17T07:01:56.980656+00:00",
+    "archived_at": "2026-12-17T14:05:15.878289+00:00",
+    "match_score": 156
+  },
+  {
+    "dedup_key": "393ecf6079b92329",
+    "source_id": "watch-meituan",
+    "company_name": "美团",
+    "title": "品控运营-策略运营（专项&AI提效）",
+    "location": "北京市",
+    "official_url": "https://zhaopin.meituan.com/jobdetail?jobUnionId=4406399745",
+    "first_seen": "2026-10-31T03:48:09.969659+00:00",
+    "last_seen": "2026-12-17T07:01:56.980656+00:00",
+    "archived_at": "2026-12-17T14:05:15.878289+00:00",
+    "match_score": 184
+  },
+  {
+    "dedup_key": "ff4115d77c7b2eca",
+    "source_id": "watch-byte",
+    "company_name": "字节跳动",
+    "title": "战略分析师 - 火山引擎",
+    "location": "北京",
+    "official_url": "https://jobs.bytedance.com/campus/position/7667548798541531445/detail",
+    "first_seen": "2026-10-31T06:19:50.188739+00:00",
+    "last_seen": "2026-12-17T07:01:56.980656+00:00",
+    "archived_at": "2026-12-17T14:05:15.878289+00:00",
+    "match_score": 148
+  },
+  {
+    "dedup_key": "eebc4d43b64e7161",
+    "source_id": "watch-meituan",
+    "company_name": "美团",
+    "title": "无人车业务部-算法数据开发工程师",
+    "location": "北京市、深圳市",
+    "official_url": "https://zhaopin.meituan.com/jobdetail?jobUnionId=4614784854",
+    "first_seen": "2026-10-31T03:48:09.969659+00:00",
+    "last_seen": "2026-12-17T07:01:56.980656+00:00",
+    "archived_at": "2026-12-17T14:05:15.878289+00:00",
+    "match_score": 140
+  },
+  {
+    "dedup_key": "277c852420a5b3eb",
+    "source_id": "watch-meituan",
+    "company_name": "美团",
+    "title": "运营策略",
+    "location": "成都市",
+    "official_url": "https://zhaopin.meituan.com/jobdetail?jobUnionId=4885077550",
+    "first_seen": "2026-11-16T16:53:52.040072+00:00",
+    "last_seen": "2026-12-17T07:01:56.980656+00:00",
+    "archived_at": "2026-12-17T14:05:15.878289+00:00",
+    "match_score": 126
+  },
+  {
+    "dedup_key": "f485269c82fcd388",
+    "source_id": "watch-meituan",
+    "company_name": "美团",
+    "title": "北京-CLC-到餐-轻快餐供给数据实习生",
+    "location": "北京市",
+    "official_url": "https://zhaopin.meituan.com/jobdetail?jobUnionId=4986735243",
+    "first_seen": "2026-12-10T15:13:59.239430+00:00",
+    "last_seen": "2026-12-17T07:01:56.980656+00:00",
+    "archived_at": "2026-12-17T14:05:15.878289+00:00",
+    "match_score": 111
+  },
+  {
     "dedup_key": "c5643adb90fefc3e",
     "source_id": "watch-sheet-021",
     "company_name": "小米",
@@ -3408,18 +3504,6 @@
     "match_score": 0
   },
   {
-    "dedup_key": "adad9687d6bf8aad",
-    "source_id": "watch-sheet-021",
-    "company_name": "小米",
-    "title": "产品操盘专员-AIoT-俄语-外派",
-    "location": "",
-    "official_url": "https://xiaomi.jobs.f.mioffice.cn/campus/position/7670884403308054830/detail",
-    "first_seen": "2026-12-08T19:25:50.468483+00:00",
-    "last_seen": "2026-12-10T15:13:59.239430+00:00",
-    "archived_at": "2026-12-10T23:55:32.417923+00:00",
-    "match_score": 131
-  },
-  {
     "dedup_key": "4d5cb19f248d1c67",
     "source_id": "watch-sheet-021",
     "company_name": "小米",
@@ -4596,18 +4680,6 @@
     "match_score": 60
   },
   {
-    "dedup_key": "ad76fbdf3952020b",
-    "source_id": "watch-sheet-021",
-    "company_name": "小米",
-    "title": "产品经理（用户研究方向）",
-    "location": "",
-    "official_url": "https://xiaomi.jobs.f.mioffice.cn/campus/position/7670892057284348210/detail",
-    "first_seen": "2026-11-20T15:59:42.582199+00:00",
-    "last_seen": "2026-12-07T20:39:27.793700+00:00",
-    "archived_at": "2026-12-08T11:47:18.485989+00:00",
-    "match_score": 197
-  },
-  {
     "dedup_key": "b9b5bfb7f466a9ae",
     "source_id": "watch-sheet-011",
     "company_name": "快手",
@@ -5674,18 +5746,6 @@
     "last_seen": "2026-12-05T08:55:07.341681+00:00",
     "archived_at": "2026-12-05T16:15:29.577411+00:00",
     "match_score": 114
-  },
-  {
-    "dedup_key": "7896d67eafb0050d",
-    "source_id": "watch-sheet-021",
-    "company_name": "小米",
-    "title": "硬件产品经理-生态链",
-    "location": "",
-    "official_url": "https://xiaomi.jobs.f.mioffice.cn/campus/position/7671288929840580890/detail",
-    "first_seen": "2026-11-27T17:21:46.055041+00:00",
-    "last_seen": "2026-12-05T08:55:07.341681+00:00",
-    "archived_at": "2026-12-05T16:15:29.577411+00:00",
-    "match_score": 156
   },
   {
     "dedup_key": "48927c9dc20e1ce9",
