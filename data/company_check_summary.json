@@ -1,19 +1,19 @@
 {
-  "slot": "2026-12-17T15:00+08:00",
-  "generated_at": "2026-12-17 22:12",
+  "slot": "2026-12-18T09:00+08:00",
+  "generated_at": "2026-12-18 14:31",
   "companies": [
     {
       "company": "360集团",
       "source_id": "watch-sheet-139",
       "status": "异常",
-      "detail": "抓取量跌为 0（历史峰值 5，疑似改版/失效）",
+      "detail": "未验证到可读职位列表；HTTP 504",
       "jobs": []
     },
     {
       "company": "爱奇艺",
       "source_id": "watch-sheet-017",
-      "status": "没有新增",
-      "detail": "",
+      "status": "异常",
+      "detail": "TimeoutError:",
       "jobs": []
     },
     {
@@ -33,8 +33,8 @@
     {
       "company": "传音控股",
       "source_id": "watch-sheet-046",
-      "status": "没有新增",
-      "detail": "",
+      "status": "异常",
+      "detail": "未验证到可读职位列表；HTTP 504",
       "jobs": []
     },
     {
@@ -75,15 +75,15 @@
     {
       "company": "哈啰",
       "source_id": "watch-sheet-111",
-      "status": "没有新增",
-      "detail": "",
+      "status": "异常",
+      "detail": "未验证到可读职位列表；HTTP 504",
       "jobs": []
     },
     {
       "company": "海康威视",
       "source_id": "watch-sheet-079",
       "status": "异常",
-      "detail": "产品标题尚未取得可验证岗位详情：【2027校园招聘】海外产品售前工程师",
+      "detail": "产品标题尚未取得可验证岗位详情：【2027校园招聘】产品管理工程师、【2027校园招聘】新产品导入工程师、【2027校园招聘】海外产品售前工程师、【2027校园招聘】海外产品市场专员",
       "jobs": []
     },
     {
@@ -96,8 +96,8 @@
     {
       "company": "科大讯飞",
       "source_id": "watch-sheet-029",
-      "status": "没有新增",
-      "detail": "",
+      "status": "异常",
+      "detail": "未验证到可读职位列表；HTTP 504",
       "jobs": []
     },
     {
@@ -110,17 +110,9 @@
     {
       "company": "蚂蚁集团",
       "source_id": "watch-sheet-005",
-      "status": "新增",
+      "status": "没有新增",
       "detail": "",
-      "jobs": [
-        {
-          "company_name": "蚂蚁集团",
-          "source_id": "watch-sheet-005",
-          "title": "产品经理-用户型",
-          "official_url": "https://talent.antgroup.com/campus-position?positionId=260721010986435",
-          "location": "杭州"
-        }
-      ]
+      "jobs": []
     },
     {
       "company": "美团",
@@ -167,8 +159,8 @@
     {
       "company": "收钱吧",
       "source_id": "watch-sheet-138",
-      "status": "没有新增",
-      "detail": "",
+      "status": "异常",
+      "detail": "未验证到可读职位列表；HTTP 504",
       "jobs": []
     },
     {
@@ -209,8 +201,8 @@
     {
       "company": "小红书",
       "source_id": "watch-xhs",
-      "status": "异常",
-      "detail": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>",
+      "status": "没有新增",
+      "detail": "",
       "jobs": []
     },
     {
@@ -231,7 +223,7 @@
       "company": "迅雷",
       "source_id": "watch-sheet-062",
       "status": "异常",
-      "detail": "未验证到可读职位列表；Error: Page.content: Unable to retrieve content because the page is navigating and changing the content.",
+      "detail": "职位列表分页未完成；RuntimeError: 下一页未发生变化，无法确认完整列表",
       "jobs": []
     },
     {
@@ -300,8 +292,8 @@
     {
       "company": "vivo",
       "source_id": "watch-sheet-022",
-      "status": "没有新增",
-      "detail": "",
+      "status": "异常",
+      "detail": "未验证到可读职位列表；TimeoutError: Locator.wait_for: Timeout 18000ms exceeded. Call log: - waiting for locator(\"[class*=\\\"JobTitle\\\"]\").first to be visible",
       "jobs": []
     },
     {

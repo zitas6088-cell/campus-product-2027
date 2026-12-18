@@ -1,19 +1,19 @@
-2027届产品岗逐公司检查结果｜2026-12-17 15:00（北京时间）
-完成时间：2026-12-17 22:12
-共43家公司：新增1家；没有新增32家；异常10家。
+2027届产品岗逐公司检查结果｜2026-12-18 09:00（北京时间）
+完成时间：2026-12-18 14:31
+共43家公司：新增0家；没有新增28家；异常15家。
 新增仅指官网确认适用2027届的产品相关正式校招。
-运行记录：https://github.com/zitas6088-cell/campus-product-2027/actions/runs/50071036318
+运行记录：https://github.com/zitas6088-cell/campus-product-2027/actions/runs/50239708957
 第1/1条
 
-360集团：异常（抓取量跌为 0（历史峰值 5，疑似改版/失效））
+360集团：异常（未验证到可读职位列表；HTTP 504）
 
-爱奇艺：没有新增
+爱奇艺：异常（TimeoutError:）
 
 百度：没有新增
 
 哔哩哔哩：没有新增
 
-传音控股：没有新增
+传音控股：异常（未验证到可读职位列表；HTTP 504）
 
 得物App：没有新增
 
@@ -25,20 +25,17 @@
 
 度小满：异常（抓取量跌为 0（历史峰值 7，疑似改版/失效））
 
-哈啰：没有新增
+哈啰：异常（未验证到可读职位列表；HTTP 504）
 
-海康威视：异常（产品标题尚未取得可验证岗位详情：【2027校园招聘】海外产品售前工程师）
+海康威视：异常（产品标题尚未取得可验证岗位详情：【2027校园招聘】产品管理工程师、【2027校园招聘】新产品导入工程师、【2027校园招聘】海外产品售前工程师、【2027校园招聘】海外产品市场专员）
 
 京东：没有新增
 
-科大讯飞：没有新增
+科大讯飞：异常（未验证到可读职位列表；HTTP 504）
 
 快手：没有新增
 
-蚂蚁集团：新增 1个岗位
-
-  蚂蚁集团｜产品经理-用户型
-https://talent.antgroup.com/campus-position?positionId=260721010986435
+蚂蚁集团：没有新增
 
 美团：没有新增
 
@@ -52,7 +49,7 @@ https://talent.antgroup.com/campus-position?positionId=260721010986435
 
 商汤科技：没有新增
 
-收钱吧：没有新增
+收钱吧：异常（未验证到可读职位列表；HTTP 504）
 
 顺丰科技：没有新增
 
@@ -64,13 +61,13 @@ https://talent.antgroup.com/campus-position?positionId=260721010986435
 
 网易互联网：异常（浏览器站点安全策略拒绝访问该招聘域名；暂停自动读取，保留原数据，等待用户处理）
 
-小红书：异常（URLError: <urlopen error _ssl.c:994: The handshake operation timed out>）
+小红书：没有新增
 
 小米：没有新增
 
 携程集团：异常（产品标题尚未取得可验证岗位详情：2023届｜机票事业群｜产品经理）
 
-迅雷：异常（未验证到可读职位列表；Error: Page.content: Unable to retrieve content because the page is navigating and changing the content.）
+迅雷：异常（职位列表分页未完成；RuntimeError: 下一页未发生变化，无法确认完整列表）
 
 用友网络：没有新增
 
@@ -90,6 +87,6 @@ Shopee：异常（抓取量跌为 0（历史峰值 13，疑似改版/失效）�
 
 Soul：没有新增
 
-vivo：没有新增
+vivo：异常（未验证到可读职位列表；TimeoutError: Locator.wait_for: Timeout 18000ms exceeded. Call log: - waiting for locator("[class*=\"JobTitle\"]").first to be visible）
 
 Wind万得：没有新增
