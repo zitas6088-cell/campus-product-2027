@@ -25370,6 +25370,10 @@
     "蚂蚁集团:b2da1b20cb10f8062b71f321": {
       "sent_at": "2026-12-17T14:12:17.503114+00:00",
       "title": "产品经理-用户型"
+    },
+    "字节跳动:7720531590199740677": {
+      "sent_at": "2026-12-18T13:49:33.055728+00:00",
+      "title": "AI产品经理（模型训练策略方向） - AI数据与安全"
     }
   },
   "scope_baselines": {
@@ -25402,10 +25406,6 @@
     "watch-sheet-009": "2026-11-01-priority24-v1"
   },
   "company_status_contexts": {
-    "2026-12-14T15:00+08:00": {
-      "jobs": {},
-      "first_sources": []
-    },
     "2026-12-15T09:00+08:00": {
       "jobs": {},
       "first_sources": []
@@ -25448,6 +25448,18 @@
     },
     "2026-12-18T09:00+08:00": {
       "jobs": {},
+      "first_sources": []
+    },
+    "2026-12-18T15:00+08:00": {
+      "jobs": {
+        "字节跳动:7720531590199740677": {
+          "company_name": "字节跳动",
+          "source_id": "watch-byte",
+          "title": "AI产品经理（模型训练策略方向） - AI数据与安全",
+          "official_url": "https://jobs.bytedance.com/campus/position/7720531590199740677/detail",
+          "location": "北京"
+        }
+      },
       "first_sources": []
     }
   }
