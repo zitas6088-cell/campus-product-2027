@@ -1,5 +1,29 @@
 [
   {
+    "dedup_key": "2fbfb23bb8720412",
+    "source_id": "watch-sheet-021",
+    "company_name": "小米",
+    "title": "产品操盘专员-local",
+    "location": "",
+    "official_url": "https://xiaomi.jobs.f.mioffice.cn/campus/position/7694594747994097962/detail",
+    "first_seen": "2026-12-17T14:05:15.878289+00:00",
+    "last_seen": "2026-12-19T06:02:01.905234+00:00",
+    "archived_at": "2026-12-19T13:02:00.798974+00:00",
+    "match_score": 149
+  },
+  {
+    "dedup_key": "869063fa57864583",
+    "source_id": "watch-sheet-019",
+    "company_name": "得物App",
+    "title": "【27届校招】用户产品经理",
+    "location": "",
+    "official_url": "https://campus.dewu.com/578078/position/7680886172494874890/detail",
+    "first_seen": "2026-12-15T20:10:15.952911+00:00",
+    "last_seen": "2026-12-19T06:02:01.905234+00:00",
+    "archived_at": "2026-12-19T13:02:00.798974+00:00",
+    "match_score": 189
+  },
+  {
     "dedup_key": "33676bcbcbcfc080",
     "source_id": "watch-sheet-021",
     "company_name": "小米",
@@ -1078,18 +1102,6 @@
     "last_seen": "2026-12-16T17:51:58.248875+00:00",
     "archived_at": "2026-12-17T07:01:56.980656+00:00",
     "match_score": 102
-  },
-  {
-    "dedup_key": "2fbfb23bb8720412",
-    "source_id": "watch-sheet-021",
-    "company_name": "小米",
-    "title": "产品操盘专员-local",
-    "location": "",
-    "official_url": "https://xiaomi.jobs.f.mioffice.cn/campus/position/7694594747994097962/detail",
-    "first_seen": "2026-12-09T12:33:59.419258+00:00",
-    "last_seen": "2026-12-16T17:51:58.248875+00:00",
-    "archived_at": "2026-12-17T07:01:56.980656+00:00",
-    "match_score": 149
   },
   {
     "dedup_key": "606c93c30b61635b",
@@ -2242,18 +2254,6 @@
     "last_seen": "2026-12-13T22:43:40.651524+00:00",
     "archived_at": "2026-12-15T03:24:56.277501+00:00",
     "match_score": 137
-  },
-  {
-    "dedup_key": "869063fa57864583",
-    "source_id": "watch-sheet-019",
-    "company_name": "得物App",
-    "title": "【27届校招】用户产品经理",
-    "location": "",
-    "official_url": "https://campus.dewu.com/578078/position/7680886172494874890/detail",
-    "first_seen": "2026-12-06T08:41:20.523398+00:00",
-    "last_seen": "2026-12-13T22:43:40.651524+00:00",
-    "archived_at": "2026-12-15T03:24:56.277501+00:00",
-    "match_score": 189
   },
   {
     "dedup_key": "2bb0b840f88d5b4c",
