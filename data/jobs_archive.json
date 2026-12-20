@@ -1,5 +1,173 @@
 [
   {
+    "dedup_key": "2bb0b840f88d5b4c",
+    "source_id": "watch-sheet-019",
+    "company_name": "得物App",
+    "title": "【27届校招】AI搜推产品经理",
+    "location": "",
+    "official_url": "https://campus.dewu.com/578078/position/7670396304825207066/detail",
+    "first_seen": "2026-12-15T20:10:15.952911+00:00",
+    "last_seen": "2026-12-19T13:02:00.798974+00:00",
+    "archived_at": "2026-12-20T06:00:47.858670+00:00",
+    "match_score": 166
+  },
+  {
+    "dedup_key": "1664cd736b5b366b",
+    "source_id": "watch-sheet-127",
+    "company_name": "懂车帝",
+    "title": "大模型产品经理（2027届校招）",
+    "location": "",
+    "official_url": "https://dcar.jobs.feishu.cn/campus/position/7665918508656838963/detail",
+    "first_seen": "2026-11-30T20:05:46.560197+00:00",
+    "last_seen": "2026-12-19T13:02:00.798974+00:00",
+    "archived_at": "2026-12-20T06:00:47.858670+00:00",
+    "match_score": 208
+  },
+  {
+    "dedup_key": "a5f8bf2ee20b89ee",
+    "source_id": "watch-sheet-127",
+    "company_name": "懂车帝",
+    "title": "大模型产品运营（2027届校招）",
+    "location": "",
+    "official_url": "https://dcar.jobs.feishu.cn/campus/position/7665916508773779718/detail",
+    "first_seen": "2026-11-30T20:05:46.560197+00:00",
+    "last_seen": "2026-12-19T13:02:00.798974+00:00",
+    "archived_at": "2026-12-20T06:00:47.858670+00:00",
+    "match_score": 183
+  },
+  {
+    "dedup_key": "41cd448b20c8aef9",
+    "source_id": "watch-meituan",
+    "company_name": "美团",
+    "title": "【大模型北斗实习】大模型预训练数据构建理论与算法研究",
+    "location": "北京市、上海市",
+    "official_url": "https://zhaopin.meituan.com/jobdetail?jobUnionId=3155393936",
+    "first_seen": "2026-11-05T07:50:28.160145+00:00",
+    "last_seen": "2026-12-19T13:02:00.798974+00:00",
+    "archived_at": "2026-12-20T06:00:47.858670+00:00",
+    "match_score": 147
+  },
+  {
+    "dedup_key": "09e6bc9b1a1c96ad",
+    "source_id": "watch-meituan",
+    "company_name": "美团",
+    "title": "渠道增长专家",
+    "location": "北京市",
+    "official_url": "https://zhaopin.meituan.com/jobdetail?jobUnionId=4645979716",
+    "first_seen": "2026-10-31T03:48:09.969659+00:00",
+    "last_seen": "2026-12-19T13:02:00.798974+00:00",
+    "archived_at": "2026-12-20T06:00:47.858670+00:00",
+    "match_score": 162
+  },
+  {
+    "dedup_key": "48c7a8516f30b691",
+    "source_id": "watch-meituan",
+    "company_name": "美团",
+    "title": "搜索产品经理（AI方向）",
+    "location": "北京市",
+    "official_url": "https://zhaopin.meituan.com/jobdetail?jobUnionId=4549616172",
+    "first_seen": "2026-10-31T03:48:09.969659+00:00",
+    "last_seen": "2026-12-19T13:02:00.798974+00:00",
+    "archived_at": "2026-12-20T06:00:47.858670+00:00",
+    "match_score": 149
+  },
+  {
+    "dedup_key": "70ee318aeccdc791",
+    "source_id": "watch-meituan",
+    "company_name": "美团",
+    "title": "大模型评测专家",
+    "location": "北京市、上海市",
+    "official_url": "https://zhaopin.meituan.com/jobdetail?jobUnionId=4387197037",
+    "first_seen": "2026-10-31T03:48:09.969659+00:00",
+    "last_seen": "2026-12-19T13:02:00.798974+00:00",
+    "archived_at": "2026-12-20T06:00:47.858670+00:00",
+    "match_score": 139
+  },
+  {
+    "dedup_key": "3c1c9508c5a911b3",
+    "source_id": "watch-meituan",
+    "company_name": "美团",
+    "title": "玩乐行业运营",
+    "location": "上海市",
+    "official_url": "https://zhaopin.meituan.com/jobdetail?jobUnionId=4892299632",
+    "first_seen": "2026-11-03T02:17:06.384115+00:00",
+    "last_seen": "2026-12-19T13:02:00.798974+00:00",
+    "archived_at": "2026-12-20T06:00:47.858670+00:00",
+    "match_score": 137
+  },
+  {
+    "dedup_key": "5d107f8aa33e5642",
+    "source_id": "watch-meituan",
+    "company_name": "美团",
+    "title": "商城全栈开发工程师",
+    "location": "北京市",
+    "official_url": "https://zhaopin.meituan.com/jobdetail?jobUnionId=3440962087",
+    "first_seen": "2026-10-31T03:48:09.969659+00:00",
+    "last_seen": "2026-12-19T13:02:00.798974+00:00",
+    "archived_at": "2026-12-20T06:00:47.858670+00:00",
+    "match_score": 121
+  },
+  {
+    "dedup_key": "f7208094a40a2a92",
+    "source_id": "watch-meituan",
+    "company_name": "美团",
+    "title": "美团外卖渠道策略与增长负责人",
+    "location": "北京市",
+    "official_url": "https://zhaopin.meituan.com/jobdetail?jobUnionId=4775134587",
+    "first_seen": "2026-10-31T03:48:09.969659+00:00",
+    "last_seen": "2026-12-19T13:02:00.798974+00:00",
+    "archived_at": "2026-12-20T06:00:47.858670+00:00",
+    "match_score": 105
+  },
+  {
+    "dedup_key": "32ef25967b0c0fdb",
+    "source_id": "watch-meituan",
+    "company_name": "美团",
+    "title": "履约技术-Java高级工程师（AI Agent开发 & AI Coding方向）",
+    "location": "北京市",
+    "official_url": "https://zhaopin.meituan.com/jobdetail?jobUnionId=4403550878",
+    "first_seen": "2026-10-31T03:48:09.969659+00:00",
+    "last_seen": "2026-12-19T13:02:00.798974+00:00",
+    "archived_at": "2026-12-20T06:00:47.858670+00:00",
+    "match_score": 102
+  },
+  {
+    "dedup_key": "d3b5bf43775e286f",
+    "source_id": "watch-meituan",
+    "company_name": "美团",
+    "title": "班组负责人",
+    "location": "广州市",
+    "official_url": "https://zhaopin.meituan.com/jobdetail?jobUnionId=4791703023",
+    "first_seen": "2026-10-31T03:48:09.969659+00:00",
+    "last_seen": "2026-12-19T13:02:00.798974+00:00",
+    "archived_at": "2026-12-20T06:00:47.858670+00:00",
+    "match_score": 68
+  },
+  {
+    "dedup_key": "0773d17734dc0d4b",
+    "source_id": "watch-meituan",
+    "company_name": "美团",
+    "title": "医美咨询师",
+    "location": "上海市",
+    "official_url": "https://zhaopin.meituan.com/jobdetail?jobUnionId=4776463144",
+    "first_seen": "2026-10-31T03:48:09.969659+00:00",
+    "last_seen": "2026-12-19T13:02:00.798974+00:00",
+    "archived_at": "2026-12-20T06:00:47.858670+00:00",
+    "match_score": 64
+  },
+  {
+    "dedup_key": "fc1d0a8048cfdca1",
+    "source_id": "watch-meituan",
+    "company_name": "美团",
+    "title": "白洋酒PB采购",
+    "location": "北京市",
+    "official_url": "https://zhaopin.meituan.com/jobdetail?jobUnionId=4642389852",
+    "first_seen": "2026-10-31T03:48:09.969659+00:00",
+    "last_seen": "2026-12-19T13:02:00.798974+00:00",
+    "archived_at": "2026-12-20T06:00:47.858670+00:00",
+    "match_score": 9
+  },
+  {
     "dedup_key": "2fbfb23bb8720412",
     "source_id": "watch-sheet-021",
     "company_name": "小米",
@@ -2254,18 +2422,6 @@
     "last_seen": "2026-12-13T22:43:40.651524+00:00",
     "archived_at": "2026-12-15T03:24:56.277501+00:00",
     "match_score": 137
-  },
-  {
-    "dedup_key": "2bb0b840f88d5b4c",
-    "source_id": "watch-sheet-019",
-    "company_name": "得物App",
-    "title": "【27届校招】AI搜推产品经理",
-    "location": "",
-    "official_url": "https://campus.dewu.com/578078/position/7670396304825207066/detail",
-    "first_seen": "2026-12-06T08:41:20.523398+00:00",
-    "last_seen": "2026-12-13T22:43:40.651524+00:00",
-    "archived_at": "2026-12-15T03:24:56.277501+00:00",
-    "match_score": 166
   },
   {
     "dedup_key": "18e788018ca11aee",
@@ -8964,18 +9120,6 @@
     "match_score": 122
   },
   {
-    "dedup_key": "1664cd736b5b366b",
-    "source_id": "watch-sheet-127",
-    "company_name": "懂车帝",
-    "title": "大模型产品经理（2027届校招）",
-    "location": "",
-    "official_url": "https://dcar.jobs.feishu.cn/campus/position/7665918508656838963/detail",
-    "first_seen": "2026-11-11T07:40:03.994087+00:00",
-    "last_seen": "2026-11-29T16:07:53.255601+00:00",
-    "archived_at": "2026-11-30T09:42:49.096430+00:00",
-    "match_score": 208
-  },
-  {
     "dedup_key": "bb1174766cf7eb95",
     "source_id": "watch-byte",
     "company_name": "字节跳动",
@@ -8998,18 +9142,6 @@
     "last_seen": "2026-11-29T16:07:53.255601+00:00",
     "archived_at": "2026-11-30T09:42:49.096430+00:00",
     "match_score": 210
-  },
-  {
-    "dedup_key": "a5f8bf2ee20b89ee",
-    "source_id": "watch-sheet-127",
-    "company_name": "懂车帝",
-    "title": "大模型产品运营（2027届校招）",
-    "location": "",
-    "official_url": "https://dcar.jobs.feishu.cn/campus/position/7665916508773779718/detail",
-    "first_seen": "2026-11-02T01:01:12.103884+00:00",
-    "last_seen": "2026-11-29T16:07:53.255601+00:00",
-    "archived_at": "2026-11-30T09:42:49.096430+00:00",
-    "match_score": 183
   },
   {
     "dedup_key": "1f08bbc4674e9e2b",
@@ -21694,18 +21826,6 @@
     "last_seen": "2026-11-04T07:25:14.708323+00:00",
     "archived_at": "2026-11-04T15:17:58.574319+00:00",
     "match_score": 153
-  },
-  {
-    "dedup_key": "41cd448b20c8aef9",
-    "source_id": "watch-meituan",
-    "company_name": "美团",
-    "title": "【大模型北斗实习】大模型预训练数据构建理论与算法研究",
-    "location": "北京市、上海市",
-    "official_url": "https://zhaopin.meituan.com/jobdetail?jobUnionId=3155393936",
-    "first_seen": "2026-10-31T03:48:09.969659+00:00",
-    "last_seen": "2026-11-04T07:25:14.708323+00:00",
-    "archived_at": "2026-11-04T15:17:58.574319+00:00",
-    "match_score": 147
   },
   {
     "dedup_key": "1807ab3d5900b35e",

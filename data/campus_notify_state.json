@@ -25406,18 +25406,6 @@
     "watch-sheet-009": "2026-11-01-priority24-v1"
   },
   "company_status_contexts": {
-    "2026-12-16T09:00+08:00": {
-      "jobs": {
-        "字节跳动:7719772714111191301": {
-          "company_name": "字节跳动",
-          "source_id": "watch-byte",
-          "title": "内容理解AI产品经理（抖音AI产品人才校招） - 抖音平台",
-          "official_url": "https://jobs.bytedance.com/campus/position/7719772714111191301/detail",
-          "location": "北京"
-        }
-      },
-      "first_sources": []
-    },
     "2026-12-16T15:00+08:00": {
       "jobs": {},
       "first_sources": []
@@ -25459,6 +25447,10 @@
       "first_sources": []
     },
     "2026-12-19T15:00+08:00": {
+      "jobs": {},
+      "first_sources": []
+    },
+    "2026-12-20T09:00+08:00": {
       "jobs": {},
       "first_sources": []
     }
