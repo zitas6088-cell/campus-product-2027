@@ -1,6 +1,6 @@
 {
-  "slot": "2026-12-21T15:00+08:00",
-  "generated_at": "2026-12-22 00:51",
+  "slot": "2026-12-22T09:00+08:00",
+  "generated_at": "2026-12-22 15:34",
   "companies": [
     {
       "company": "360集团",
@@ -33,8 +33,8 @@
     {
       "company": "传音控股",
       "source_id": "watch-sheet-046",
-      "status": "异常",
-      "detail": "未验证到可读职位列表；",
+      "status": "没有新增",
+      "detail": "",
       "jobs": []
     },
     {
@@ -48,14 +48,14 @@
       "company": "滴滴",
       "source_id": "watch-sheet-015",
       "status": "异常",
-      "detail": "抓取量跌为 0（历史峰值 11，疑似改版/失效）",
+      "detail": "未验证到可读职位列表；HTTP 405; HTTP 405",
       "jobs": []
     },
     {
       "company": "东方财富",
       "source_id": "watch-sheet-040",
-      "status": "没有新增",
-      "detail": "",
+      "status": "异常",
+      "detail": "未验证到可读职位列表；HTTP 405; HTTP 405",
       "jobs": []
     },
     {
@@ -68,8 +68,8 @@
     {
       "company": "度小满",
       "source_id": "watch-sheet-113",
-      "status": "没有新增",
-      "detail": "",
+      "status": "异常",
+      "detail": "抓取量跌为 0（历史峰值 7，疑似改版/失效）",
       "jobs": []
     },
     {
@@ -83,7 +83,7 @@
       "company": "海康威视",
       "source_id": "watch-sheet-079",
       "status": "异常",
-      "detail": "TimeoutError:",
+      "detail": "产品标题尚未取得可验证岗位详情：【2027校园招聘】产品管理工程师、【2027校园招聘】产品质量工程师、【2027校园招聘】新产品导入工程师、【2027校园招聘】海外产品售前工程师、【2027校园招聘】海外产品市场专员",
       "jobs": []
     },
     {
@@ -96,8 +96,8 @@
     {
       "company": "科大讯飞",
       "source_id": "watch-sheet-029",
-      "status": "异常",
-      "detail": "未验证到可读职位列表；",
+      "status": "没有新增",
+      "detail": "",
       "jobs": []
     },
     {
@@ -145,8 +145,8 @@
     {
       "company": "商米集团",
       "source_id": "watch-sheet-153",
-      "status": "没有新增",
-      "detail": "",
+      "status": "异常",
+      "detail": "未验证到可读职位列表；HTTP 405",
       "jobs": []
     },
     {
@@ -201,8 +201,8 @@
     {
       "company": "小红书",
       "source_id": "watch-xhs",
-      "status": "没有新增",
-      "detail": "",
+      "status": "异常",
+      "detail": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>",
       "jobs": []
     },
     {
@@ -222,8 +222,8 @@
     {
       "company": "迅雷",
       "source_id": "watch-sheet-062",
-      "status": "没有新增",
-      "detail": "",
+      "status": "异常",
+      "detail": "未验证到可读职位列表；HTTP 405; HTTP 405",
       "jobs": []
     },
     {
@@ -236,30 +236,22 @@
     {
       "company": "知乎",
       "source_id": "watch-sheet-094",
-      "status": "没有新增",
-      "detail": "",
+      "status": "异常",
+      "detail": "未验证到可读职位列表；HTTP 405; HTTP 405",
       "jobs": []
     },
     {
       "company": "字节跳动",
       "source_id": "watch-byte",
-      "status": "新增",
+      "status": "没有新增",
       "detail": "",
-      "jobs": [
-        {
-          "company_name": "字节跳动",
-          "source_id": "watch-byte",
-          "title": "创作者平台产品经理 - 番茄小说",
-          "official_url": "https://jobs.bytedance.com/campus/position/7721653518817937717/detail",
-          "location": "北京"
-        }
-      ]
+      "jobs": []
     },
     {
       "company": "作业帮",
       "source_id": "watch-sheet-036",
-      "status": "没有新增",
-      "detail": "",
+      "status": "异常",
+      "detail": "未验证到可读职位列表；HTTP 405",
       "jobs": []
     },
     {
@@ -287,7 +279,7 @@
       "company": "Shopee",
       "source_id": "watch-sheet-020",
       "status": "异常",
-      "detail": "抓取量跌为 0（历史峰值 13，疑似改版/失效）",
+      "detail": "未验证到可读职位列表；HTTP 405",
       "jobs": []
     },
     {
@@ -300,8 +292,8 @@
     {
       "company": "vivo",
       "source_id": "watch-sheet-022",
-      "status": "异常",
-      "detail": "未验证到可读职位列表；TimeoutError: Locator.wait_for: Timeout 18000ms exceeded. Call log: - waiting for locator(\"[class*=\\\"JobTitle\\\"]\").first to be visible",
+      "status": "没有新增",
+      "detail": "",
       "jobs": []
     },
     {
