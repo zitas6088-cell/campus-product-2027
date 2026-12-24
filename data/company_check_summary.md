@@ -1,8 +1,8 @@
-2027届产品岗逐公司检查结果｜2026-12-24 09:00（北京时间）
-完成时间：2026-12-24 15:22
-共43家公司：新增0家；没有新增25家；异常18家。
+2027届产品岗逐公司检查结果｜2026-12-24 15:00（北京时间）
+完成时间：2026-12-24 22:51
+共43家公司：新增1家；没有新增28家；异常14家。
 新增仅指官网确认适用2027届的产品相关正式校招。
-运行记录：https://github.com/zitas6088-cell/campus-product-2027/actions/runs/51533968580
+运行记录：https://github.com/zitas6088-cell/campus-product-2027/actions/runs/51607362900
 第1/1条
 
 360集团：异常（抓取量跌为 0（历史峰值 5，疑似改版/失效））
@@ -13,7 +13,7 @@
 
 哔哩哔哩：没有新增
 
-传音控股：异常（未验证到可读职位列表；）
+传音控股：没有新增
 
 得物App：没有新增
 
@@ -31,7 +31,7 @@
 
 京东：没有新增
 
-科大讯飞：异常（未验证到可读职位列表；）
+科大讯飞：没有新增
 
 快手：没有新增
 
@@ -61,19 +61,22 @@
 
 网易互联网：异常（浏览器站点安全策略拒绝访问该招聘域名；暂停自动读取，保留原数据，等待用户处理）
 
-小红书：异常（URLError: <urlopen error _ssl.c:994: The handshake operation timed out>）
+小红书：没有新增
 
 小米：没有新增
 
 携程集团：异常（产品标题尚未取得可验证岗位详情：2023届｜机票事业群｜产品经理）
 
-迅雷：异常（未验证到可读职位列表；TimeoutError: Page.goto: Timeout 25000ms exceeded. Call log: - navigating to "https://hr.xunlei.com/", waiting until "domcontentloaded"）
+迅雷：异常（未验证到可读职位列表；Error: Page.content: Unable to retrieve content because the page is navigating and changing the content.）
 
 用友网络：没有新增
 
 知乎：异常（未验证到可读职位列表；HTTP 405; HTTP 405）
 
-字节跳动：没有新增
+字节跳动：新增 1个岗位
+
+  字节跳动｜即梦AI产品设计师 - 剪映CapCut
+https://jobs.bytedance.com/campus/position/7722769547107961093/detail
 
 作业帮：异常（未验证到可读职位列表；HTTP 405）
 
@@ -87,6 +90,6 @@ Shopee：异常（未验证到可读职位列表；HTTP 405）
 
 Soul：没有新增
 
-vivo：异常（未验证到可读职位列表；TimeoutError: Locator.wait_for: Timeout 18000ms exceeded. Call log: - waiting for locator("[class*=\"JobTitle\"]").first to be visible）
+vivo：没有新增
 
 Wind万得：没有新增

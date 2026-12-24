@@ -25378,6 +25378,10 @@
     "字节跳动:7721653518817937717": {
       "sent_at": "2026-12-21T16:51:43.456910+00:00",
       "title": "创作者平台产品经理 - 番茄小说"
+    },
+    "字节跳动:7722769547107961093": {
+      "sent_at": "2026-12-24T14:51:17.043677+00:00",
+      "title": "即梦AI产品设计师 - 剪映CapCut"
     }
   },
   "scope_baselines": {
@@ -25410,10 +25414,6 @@
     "watch-sheet-009": "2026-11-01-priority24-v1"
   },
   "company_status_contexts": {
-    "2026-12-20T15:00+08:00": {
-      "jobs": {},
-      "first_sources": []
-    },
     "2026-12-21T09:00+08:00": {
       "jobs": {},
       "first_sources": []
@@ -25448,6 +25448,18 @@
     },
     "2026-12-24T09:00+08:00": {
       "jobs": {},
+      "first_sources": []
+    },
+    "2026-12-24T15:00+08:00": {
+      "jobs": {
+        "字节跳动:7722769547107961093": {
+          "company_name": "字节跳动",
+          "source_id": "watch-byte",
+          "title": "即梦AI产品设计师 - 剪映CapCut",
+          "official_url": "https://jobs.bytedance.com/campus/position/7722769547107961093/detail",
+          "location": "北京、深圳"
+        }
+      },
       "first_sources": []
     }
   }
