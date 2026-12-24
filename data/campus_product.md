@@ -1,11 +1,11 @@
-2027届产品岗逐公司检查结果｜2026-12-23 15:00（北京时间）
-完成时间：2026-12-23 22:56
-共43家公司：新增0家；没有新增26家；异常17家。
+2027届产品岗逐公司检查结果｜2026-12-24 09:00（北京时间）
+完成时间：2026-12-24 15:22
+共43家公司：新增0家；没有新增25家；异常18家。
 新增仅指官网确认适用2027届的产品相关正式校招。
-运行记录：https://github.com/zitas6088-cell/campus-product-2027/actions/runs/51359385923
+运行记录：https://github.com/zitas6088-cell/campus-product-2027/actions/runs/51533968580
 第1/1条
 
-360集团：异常（未验证到可读职位列表；）
+360集团：异常（抓取量跌为 0（历史峰值 5，疑似改版/失效））
 
 爱奇艺：没有新增
 
@@ -13,7 +13,7 @@
 
 哔哩哔哩：没有新增
 
-传音控股：没有新增
+传音控股：异常（未验证到可读职位列表；）
 
 得物App：没有新增
 
@@ -25,13 +25,13 @@
 
 度小满：异常（抓取量跌为 0（历史峰值 7，疑似改版/失效））
 
-哈啰：异常（未验证到可读职位列表；）
+哈啰：没有新增
 
-海康威视：异常（产品标题尚未取得可验证岗位详情：【2027校园招聘】产品管理工程师、【2027校园招聘】产品质量工程师、【2027校园招聘】新产品导入工程师、【2027校园招聘】海外产品售前工程师、【2027校园招聘】海外产品市场专员）
+海康威视：异常（TimeoutError:）
 
 京东：没有新增
 
-科大讯飞：没有新增
+科大讯飞：异常（未验证到可读职位列表；）
 
 快手：没有新增
 
@@ -49,7 +49,7 @@
 
 商汤科技：没有新增
 
-收钱吧：异常（未验证到可读职位列表；）
+收钱吧：没有新增
 
 顺丰科技：没有新增
 
@@ -67,7 +67,7 @@
 
 携程集团：异常（产品标题尚未取得可验证岗位详情：2023届｜机票事业群｜产品经理）
 
-迅雷：异常（未验证到可读职位列表；HTTP 405; HTTP 405）
+迅雷：异常（未验证到可读职位列表；TimeoutError: Page.goto: Timeout 25000ms exceeded. Call log: - navigating to "https://hr.xunlei.com/", waiting until "domcontentloaded"）
 
 用友网络：没有新增
 
@@ -87,17 +87,17 @@ Shopee：异常（未验证到可读职位列表；HTTP 405）
 
 Soul：没有新增
 
-vivo：没有新增
+vivo：异常（未验证到可读职位列表；TimeoutError: Locator.wait_for: Timeout 18000ms exceeded. Call log: - waiting for locator("[class*=\"JobTitle\"]").first to be visible）
 
 Wind万得：没有新增
 
 ---
 
-# 2027届校招监控｜2026-12-23 22:56（北京时间）
+# 2027届校招监控｜2026-12-24 15:22（北京时间）
 
 仅新增且已确认适用2027届的产品相关正式校招岗位进入飞书提醒。非产品、实习、社招及届别未确认岗位不推送。
 
-## ⭐ 产品重点 · 568 条
+## ⭐ 产品重点 · 569 条
 
 - ⭐ 产品重点｜字节跳动｜AI产品经理（业务风控方向） - TikTok研发
   地点：北京、杭州
@@ -214,15 +214,15 @@ Wind万得：没有新增
   官网届别文字：27届
   https://campus.didiglobal.com/campus_apply/didiglobal/96064#/job/aaa2328e-b32c-4152-884e-ddd9097add4f
 
-- ⭐ 产品重点｜字节跳动｜大模型策略产品经理 - TikTok
-  地点：北京
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7669652440381688069/detail
-
 - ⭐ 产品重点｜字节跳动｜AI产品经理 - 开发者服务
   地点：杭州、北京、上海、深圳
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7667874143609588021/detail
+
+- ⭐ 产品重点｜字节跳动｜大模型策略产品经理 - TikTok
+  地点：北京
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7669652440381688069/detail
 
 - ⭐ 产品重点｜字节跳动｜评论内容AI策略产品经理（抖音AI产品人才校招） - 抖音生态
   地点：北京
@@ -294,15 +294,15 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7668605480803617029/detail
 
-- ⭐ 产品重点｜字节跳动｜AI产品经理 - 数据BP
-  地点：北京、杭州、上海
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7668246456235739397/detail
-
 - ⭐ 产品重点｜字节跳动｜短剧产品经理 - 抖音短剧
   地点：北京
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7669696122201868597/detail
+
+- ⭐ 产品重点｜字节跳动｜AI产品经理 - 数据BP
+  地点：北京、杭州、上海
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7668246456235739397/detail
 
 - ⭐ 产品重点｜字节跳动｜技术产品经理（智能经营Agent方向） - 中国交易与广告
   地点：北京、上海、成都
@@ -354,15 +354,15 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7667799990534965557/detail
 
-- ⭐ 产品重点｜字节跳动｜用户增长产品经理 - TikTok Shop
-  地点：上海、北京
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7668327844800088373/detail
-
 - ⭐ 产品重点｜字节跳动｜AI产品经理 - 国际化短剧
   地点：北京
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7669664821348387125/detail
+
+- ⭐ 产品重点｜字节跳动｜用户增长产品经理 - TikTok Shop
+  地点：上海、北京
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7668327844800088373/detail
 
 - ⭐ 产品重点｜携程集团｜产品经理（2027届秋招）(MJ036633)
   地点：官网未注明
@@ -379,15 +379,15 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7667507513423677749/detail
 
-- ⭐ 产品重点｜字节跳动｜AI产品经理（直播治理方向） - TikTok
-  地点：上海
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7688569734046714117/detail
-
 - ⭐ 产品重点｜字节跳动｜用户增长运营产品经理 - 财经业务
   地点：北京
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7714263201006323973/detail
+
+- ⭐ 产品重点｜字节跳动｜AI产品经理（直播治理方向） - TikTok
+  地点：上海
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7688569734046714117/detail
 
 - ⭐ 产品重点｜字节跳动｜社交策略运营（抖音AI产品人才校招） - 抖音社交与互动
   地点：深圳、北京
@@ -449,25 +449,30 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7665616268529879301/detail
 
+- ⭐ 产品重点｜字节跳动｜AI策略产品经理（抖音AI产品人才校招） - 抖音UGC
+  地点：北京、上海
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7667854518877604149/detail
+
 - ⭐ 产品重点｜字节跳动｜大模型策略产品经理（抖音AI产品人才校招） - 抖音UGC
   地点：北京
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7667855299516320005/detail
+
+- ⭐ 产品重点｜字节跳动｜AI产品经理（人审Agent平台方向） - TikTok
+  地点：北京
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7667854281463023925/detail
 
 - ⭐ 产品重点｜字节跳动｜经验决策AI策略产品经理（抖音AI产品人才校招） - 抖音生态
   地点：北京
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7667795863509518597/detail
 
-- ⭐ 产品重点｜字节跳动｜AI策略产品经理（抖音AI产品人才校招） - 抖音UGC
-  地点：北京、上海
+- ⭐ 产品重点｜字节跳动｜AI产品经理（商家经营方向） - 抖音生活服务
+  地点：上海、北京
   官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7667854518877604149/detail
-
-- ⭐ 产品重点｜字节跳动｜AI产品经理（人审Agent平台方向） - TikTok
-  地点：北京
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7667854281463023925/detail
+  https://jobs.bytedance.com/campus/position/7669691023411087621/detail
 
 - ⭐ 产品重点｜字节跳动｜抖音热点策略运营经理（抖音AI产品人才校招） - 抖音内容运营
   地点：北京
@@ -584,30 +589,25 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7667800162559641909/detail
 
+- ⭐ 产品重点｜字节跳动｜AI多模态产品经理 - 音视频技术
+  地点：北京、上海、杭州
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7667449963626072373/detail
+
 - ⭐ 产品重点｜字节跳动｜达人产品经理（AI方向） - TikTok生活服务
   地点：上海、北京
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7684119291016743221/detail
-
-- ⭐ 产品重点｜字节跳动｜AI产品经理（智能运营和数字分身方向） - TikTok Shop
-  地点：上海
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7669458168032676101/detail
 
 - ⭐ 产品重点｜字节跳动｜AI产品经理 - 数据平台
   地点：北京、上海、深圳、杭州
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7667083864120002869/detail
 
-- ⭐ 产品重点｜字节跳动｜AI多模态产品经理 - 音视频技术
-  地点：北京、上海、杭州
+- ⭐ 产品重点｜字节跳动｜AI产品经理（智能运营和数字分身方向） - TikTok Shop
+  地点：上海
   官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7667449963626072373/detail
-
-- ⭐ 产品重点｜字节跳动｜风险情报分析产品经理 - 风控
-  地点：杭州、北京
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7669733095578716469/detail
+  https://jobs.bytedance.com/campus/position/7669458168032676101/detail
 
 - ⭐ 产品重点｜字节跳动｜国际消费金融产品经理 - 国际支付
   地点：上海、深圳
@@ -623,6 +623,11 @@ Wind万得：没有新增
   地点：上海、北京、深圳
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7701243488148424965/detail
+
+- ⭐ 产品重点｜字节跳动｜风险情报分析产品经理 - 风控
+  地点：杭州、北京
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7669733095578716469/detail
 
 - ⭐ 产品重点｜字节跳动｜直播产品经理 - TikTok Shop
   地点：上海
@@ -669,15 +674,15 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7667767817475901749/detail
 
-- ⭐ 产品重点｜字节跳动｜AI产品经理（医疗服务方向） - 小荷健康
-  地点：北京
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7686816711521732917/detail
-
 - ⭐ 产品重点｜字节跳动｜增长产品经理 - 红果短剧
   地点：北京
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7698570105329568005/detail
+
+- ⭐ 产品重点｜字节跳动｜AI产品经理（医疗服务方向） - 小荷健康
+  地点：北京
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7686816711521732917/detail
 
 - ⭐ 产品重点｜字节跳动｜AI产品经理（增长方向） - 火山引擎
   地点：北京
@@ -714,11 +719,6 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7668544708158753077/detail
 
-- ⭐ 产品重点｜字节跳动｜用户增长补贴策略产品 - 抖音生活服务
-  地点：上海、北京
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7669681498493159733/detail
-
 - ⭐ 产品重点｜字节跳动｜内容产品经理 - TikTok生活服务
   地点：上海、北京
   官网届别文字：2027届
@@ -728,6 +728,11 @@ Wind万得：没有新增
   地点：北京
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7695679894605334837/detail
+
+- ⭐ 产品重点｜字节跳动｜用户增长补贴策略产品 - 抖音生活服务
+  地点：上海、北京
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7669681498493159733/detail
 
 - ⭐ 产品重点｜字节跳动｜AI产品经理（会员权益方向） - 剪映CapCut
   地点：北京
@@ -859,15 +864,15 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7667769076329482501/detail
 
-- ⭐ 产品重点｜字节跳动｜策略产品经理 - 抖音生活服务
-  地点：北京、上海、成都
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7668576797001664821/detail
-
 - ⭐ 产品重点｜字节跳动｜AI产品经理（供给增长方向） - 抖音电商
   地点：北京、上海
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7667523818755492149/detail
+
+- ⭐ 产品重点｜字节跳动｜策略产品经理 - 抖音生活服务
+  地点：北京、上海、成都
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7668576797001664821/detail
 
 - ⭐ 产品重点｜字节跳动｜用户产品经理（欧美商城） - TikTok Shop
   地点：北京
@@ -919,11 +924,6 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7676433354120038661/detail
 
-- ⭐ 产品重点｜字节跳动｜AI产品经理 - 体验与服务
-  地点：北京
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7670118849173604661/detail
-
 - ⭐ 产品重点｜字节跳动｜用户体验判责策略产品经理（AI Agent方向） - 抖音电商
   地点：上海、北京
   官网届别文字：2027届
@@ -933,6 +933,11 @@ Wind万得：没有新增
   地点：上海、北京
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7694222239787059461/detail
+
+- ⭐ 产品重点｜字节跳动｜AI产品经理 - 体验与服务
+  地点：北京
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7670118849173604661/detail
 
 - ⭐ 产品重点｜字节跳动｜AI医疗模型产品经理 - 小荷健康
   地点：北京
@@ -964,11 +969,6 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7669686024138459397/detail
 
-- ⭐ 产品重点｜哈啰｜【英才2027】用增产品经理-用户平台(J21658)
-  地点：官网未注明
-  官网届别文字：2027届
-  https://hellobike.zhiye.com/campus/detail?jobAdId=8ec31765-f9bf-4d80-9532-987e4ff965a4
-
 - ⭐ 产品重点｜字节跳动｜增长策略运营（抖音AI产品人才校招） - 抖音音乐
   地点：北京
   官网届别文字：2027届
@@ -979,15 +979,15 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7703467526621923637/detail
 
-- ⭐ 产品重点｜字节跳动｜用户产品经理 - 抖音生活服务
-  地点：北京、上海
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7668583584987252997/detail
-
 - ⭐ 产品重点｜字节跳动｜AI产品经理（即梦用户增长方向） - 剪映CapCut
   地点：北京
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7667172332508006709/detail
+
+- ⭐ 产品重点｜字节跳动｜用户产品经理 - 抖音生活服务
+  地点：北京、上海
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7668583584987252997/detail
 
 - ⭐ 产品重点｜字节跳动｜安全策略产品经理 - 番茄小说
   地点：北京
@@ -1014,6 +1014,11 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://campus.kuaishou.cn/#/campus/job-info/13191
 
+- ⭐ 产品重点｜哈啰｜【英才2027】用增产品经理-用户平台(J21658)
+  地点：官网未注明
+  官网届别文字：2027届
+  https://hellobike.zhiye.com/campus/detail?jobAdId=8ec31765-f9bf-4d80-9532-987e4ff965a4
+
 - ⭐ 产品重点｜同花顺｜增长产品经理（27届）
   地点：官网未注明
   官网届别文字：27届
@@ -1024,15 +1029,15 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7668276850988566837/detail
 
-- ⭐ 产品重点｜字节跳动｜AI产品设计师 - 抖音效果与创作
-  地点：北京
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7667915168223004981/detail
-
 - ⭐ 产品重点｜字节跳动｜创意产品经理-「星璨全球」培养计划 - 国际化广告创意与品牌
   地点：深圳、北京、上海
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7667835102218684725/detail
+
+- ⭐ 产品重点｜字节跳动｜AI产品设计师 - 抖音效果与创作
+  地点：北京
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7667915168223004981/detail
 
 - ⭐ 产品重点｜字节跳动｜云安全解决方案产品经理 - 安全与风控
   地点：北京
@@ -1054,15 +1059,15 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7667181554880760117/detail
 
-- ⭐ 产品重点｜字节跳动｜AI产品经理 - 抖音电商
-  地点：上海、北京
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7667887015312345397/detail
-
 - ⭐ 产品重点｜字节跳动｜垂类Agent产品经理 - TikTok
   地点：北京、上海
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7691185619025103157/detail
+
+- ⭐ 产品重点｜字节跳动｜AI产品经理 - 抖音电商
+  地点：上海、北京
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7667887015312345397/detail
 
 - ⭐ 产品重点｜字节跳动｜音乐合作平台产品经理（抖音AI产品人才校招） - 抖音音乐
   地点：北京、上海
@@ -1104,6 +1109,11 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7674865705004976437/detail
 
+- ⭐ 产品重点｜字节跳动｜AI产品经理（研发平台方向） - 开发者服务
+  地点：北京、杭州、上海
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7667871935859034421/detail
+
 - ⭐ 产品重点｜字节跳动｜商户钱包产品 - 国际支付
   地点：上海、深圳
   官网届别文字：2027届
@@ -1124,16 +1134,6 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7669676815537572101/detail
 
-- ⭐ 产品重点｜字节跳动｜AI产品经理（研发平台方向） - 开发者服务
-  地点：北京、杭州、上海
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7667871935859034421/detail
-
-- ⭐ 产品重点｜字节跳动｜AI产品经理 - 抖音电商
-  地点：上海、北京
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7677588589015615749/detail
-
 - ⭐ 产品重点｜字节跳动｜AI产品经理（采购方向） - Corporate Services
   地点：北京
   官网届别文字：2027届
@@ -1148,6 +1148,11 @@ Wind万得：没有新增
   地点：北京
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7667889676603427077/detail
+
+- ⭐ 产品重点｜字节跳动｜AI产品经理 - 抖音电商
+  地点：上海、北京
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7677588589015615749/detail
 
 - ⭐ 产品重点｜字节跳动｜金融风控产品经理 - 国际支付
   地点：北京、上海
@@ -1319,15 +1324,20 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7667451268918675765/detail
 
+- ⭐ 产品重点｜字节跳动｜AI社交产品工程师（抖音AI产品人才校招） - 抖音社交与互动
+  地点：北京、深圳
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7667795864832936245/detail
+
 - ⭐ 产品重点｜字节跳动｜AI产品经理（用户/社交方向） - TikTok
   地点：北京
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7681137403578992949/detail
 
-- ⭐ 产品重点｜字节跳动｜AI社交产品工程师（抖音AI产品人才校招） - 抖音社交与互动
-  地点：北京、深圳
+- ⭐ 产品重点｜字节跳动｜GEO策略运营（抖音AI产品人才校招） - 抖音
+  地点：北京
   官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7667795864832936245/detail
+  https://jobs.bytedance.com/campus/position/7667840882890590469/detail
 
 - ⭐ 产品重点｜字节跳动｜智能产品经理 - 体验与服务
   地点：成都、北京
@@ -1338,11 +1348,6 @@ Wind万得：没有新增
   地点：北京
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7683416908864080181/detail
-
-- ⭐ 产品重点｜字节跳动｜GEO策略运营（抖音AI产品人才校招） - 抖音
-  地点：北京
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7667840882890590469/detail
 
 - ⭐ 产品重点｜字节跳动｜用户增长投放经理（抖音AI产品人才校招） - 抖音
   地点：北京
@@ -1404,11 +1409,6 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7667523555014494517/detail
 
-- ⭐ 产品重点｜字节跳动｜AI产品经理（商家方向） - 抖音电商
-  地点：北京、上海
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7667523819112237317/detail
-
 - ⭐ 产品重点｜字节跳动｜商业化产品经理 - 今日头条
   地点：深圳
   官网届别文字：2027届
@@ -1418,6 +1418,11 @@ Wind万得：没有新增
   地点：北京、上海
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7668575132089583925/detail
+
+- ⭐ 产品重点｜字节跳动｜AI产品经理（商家方向） - 抖音电商
+  地点：北京、上海
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7667523819112237317/detail
 
 - ⭐ 产品重点｜字节跳动｜People产品设计 - 集团信息系统
   地点：北京
@@ -1434,6 +1439,11 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7669686857256405301/detail
 
+- ⭐ 产品重点｜字节跳动｜增长策略产品 - 国际支付
+  地点：上海、北京
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7665585620055689525/detail
+
 - ⭐ 产品重点｜字节跳动｜AI产品经理（AI Agent方向） - 剪映CapCut
   地点：北京
   官网届别文字：2027届
@@ -1444,20 +1454,10 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7667887767667624197/detail
 
-- ⭐ 产品重点｜字节跳动｜增长策略产品 - 国际支付
-  地点：上海、北京
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7665585620055689525/detail
-
 - ⭐ 产品重点｜字节跳动｜大模型产品经理 - 数据平台
   地点：北京、杭州、上海
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7670016407059040517/detail
-
-- ⭐ 产品重点｜字节跳动｜平台产品经理 - AI算力基础设施
-  地点：北京
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7697184525931628853/detail
 
 - ⭐ 产品重点｜字节跳动｜AI搜索产品运营 - TikTok Shop
   地点：上海
@@ -1479,11 +1479,6 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7666018657877494069/detail
 
-- ⭐ 产品重点｜字节跳动｜产品经理（People） - 集团信息系统
-  地点：北京、上海
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7680202730417867061/detail
-
 - ⭐ 产品重点｜字节跳动｜AI产品经理（核心人事方向） - 集团信息系统
   地点：北京、上海
   官网届别文字：2027届
@@ -1494,6 +1489,11 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7668230170100304181/detail
 
+- ⭐ 产品重点｜字节跳动｜产品经理（People） - 集团信息系统
+  地点：北京、上海
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7680202730417867061/detail
+
 - ⭐ 产品重点｜字节跳动｜CoreHR产品经理 - 集团信息系统
   地点：北京、上海
   官网届别文字：2027届
@@ -1503,6 +1503,11 @@ Wind万得：没有新增
   地点：北京
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7668231942056282421/detail
+
+- ⭐ 产品重点｜字节跳动｜平台产品经理 - AI算力基础设施
+  地点：北京
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7697184525931628853/detail
 
 - ⭐ 产品重点｜蚂蚁集团｜AI产品经理
   地点：上海、杭州
@@ -1519,15 +1524,15 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://campus.10jqka.com.cn/job/detail?id=2155
 
-- ⭐ 产品重点｜哈啰｜【英才2027】交易产品经理-顺风车/打车(J21741)
-  地点：官网未注明
-  官网届别文字：2027届
-  https://hellobike.zhiye.com/campus/detail?jobAdId=d79fdf1e-bb5d-4234-b75b-623c7c0d8996
-
 - ⭐ 产品重点｜哔哩哔哩｜SLG产品运营【2027届】
   地点：官网未注明
   官网届别文字：2027届
   https://jobs.bilibili.com/campus/positions/29735
+
+- ⭐ 产品重点｜哈啰｜【英才2027】交易产品经理-顺风车/打车(J21741)
+  地点：官网未注明
+  官网届别文字：2027届
+  https://hellobike.zhiye.com/campus/detail?jobAdId=d79fdf1e-bb5d-4234-b75b-623c7c0d8996
 
 - ⭐ 产品重点｜商汤科技｜【27届校招】产品经理-大装置
   地点：官网未注明
@@ -1549,11 +1554,6 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7669692469200046341/detail
 
-- ⭐ 产品重点｜字节跳动｜营收礼物玩法AI产品经理（抖音AI产品人才校招） - 抖音直播
-  地点：深圳、北京
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7667854488603855109/detail
-
 - ⭐ 产品重点｜字节跳动｜AI Agent开发工程师（AI创作方向） - 抖音用户产品
   地点：北京、杭州、广州、深圳、上海
   官网届别文字：2027届
@@ -1568,6 +1568,11 @@ Wind万得：没有新增
   地点：北京
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7668288515009169717/detail
+
+- ⭐ 产品重点｜字节跳动｜营收礼物玩法AI产品经理（抖音AI产品人才校招） - 抖音直播
+  地点：深圳、北京
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7667854488603855109/detail
 
 - ⭐ 产品重点｜字节跳动｜算法工程师（出价产品方向） - Ads Core
   地点：北京、上海
@@ -1770,29 +1775,29 @@ Wind万得：没有新增
   https://jobs.bytedance.com/campus/position/7668277946645301557/detail
 
 - ⭐ 产品重点｜字节跳动｜AI全栈开发工程师 - 抖音用户产品
-  地点：北京、上海、成都、广州、杭州、深圳
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7666018844783528245/detail
-
-- ⭐ 产品重点｜字节跳动｜AI全栈开发工程师 - 抖音用户产品
   地点：北京、杭州、广州、深圳、上海
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7683739993118443829/detail
+
+- ⭐ 产品重点｜字节跳动｜AI全栈开发工程师 - 抖音用户产品
+  地点：北京、上海、成都、广州、杭州、深圳
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7666018844783528245/detail
 
 - ⭐ 产品重点｜字节跳动｜榜单产品经理 - 抖音生活服务
   地点：北京、上海
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7668575132492417333/detail
 
-- ⭐ 产品重点｜字节跳动｜Agent全栈研发工程师 - Seed 产品研发
-  地点：深圳、上海、北京、杭州
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7676056716118755637/detail
-
 - ⭐ 产品重点｜字节跳动｜Agent Harness研发工程师 - Seed 产品研发
   地点：深圳、上海、北京、杭州
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7676057466433521973/detail
+
+- ⭐ 产品重点｜字节跳动｜Agent全栈研发工程师 - Seed 产品研发
+  地点：深圳、上海、北京、杭州
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7676056716118755637/detail
 
 - ⭐ 产品重点｜字节跳动｜产品经理 - IT
   地点：北京
@@ -1874,6 +1879,11 @@ Wind万得：没有新增
   官网届别文字：27届
   https://app.mokahr.com/campus-recruitment/shopee/2962#/job/50685a7c-c963-498b-9484-c35b0e32282b
 
+- ⭐ 产品重点｜科大讯飞｜硬件产品经理(J14426)
+  地点：官网未注明
+  官网届别文字：2027届
+  https://iflytek.zhiye.com/campus/detail?jobAdId=0fc66c39-d0eb-4b3f-9eeb-942b13d4c62c
+
 - ⭐ 产品重点｜字节跳动｜视频与CDN产品运营 - 音视频技术
   地点：北京、深圳
   官网届别文字：2027届
@@ -1898,11 +1908,6 @@ Wind万得：没有新增
   地点：上海
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7665603476447561989/detail
-
-- ⭐ 产品重点｜科大讯飞｜硬件产品经理(J14426)
-  地点：官网未注明
-  官网届别文字：2027届
-  https://iflytek.zhiye.com/campus/detail?jobAdId=0fc66c39-d0eb-4b3f-9eeb-942b13d4c62c
 
 - ⭐ 产品重点｜字节跳动｜AI产品经理 - 抖音电商
   地点：北京
@@ -1979,30 +1984,30 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7677445885550168373/detail
 
-- ⭐ 产品重点｜字节跳动｜AI前端开发工程师（抖音搜索） - 抖音用户产品
-  地点：北京、上海、杭州
+- ⭐ 产品重点｜字节跳动｜客户端开发工程师 - 抖音用户产品
+  地点：北京、上海、深圳、成都、杭州
   官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7664507033259641093/detail
+  https://jobs.bytedance.com/campus/position/7666102159725512965/detail
 
 - ⭐ 产品重点｜字节跳动｜多媒体研发工程师 - 抖音用户产品
   地点：北京、上海、杭州
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7667427225004706101/detail
 
-- ⭐ 产品重点｜字节跳动｜客户端开发工程师 - 抖音用户产品
-  地点：北京、上海、深圳、成都、杭州
+- ⭐ 产品重点｜字节跳动｜客户端开发工程师（AI搜） - 抖音用户产品
+  地点：北京、上海、深圳
   官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7666102159725512965/detail
+  https://jobs.bytedance.com/campus/position/7664514265328503045/detail
 
 - ⭐ 产品重点｜字节跳动｜AI全栈工程师 - 抖音用户产品
   地点：北京、上海、成都
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7668203832703781125/detail
 
-- ⭐ 产品重点｜字节跳动｜客户端开发工程师（AI搜） - 抖音用户产品
-  地点：北京、上海、深圳
+- ⭐ 产品重点｜字节跳动｜AI前端开发工程师（抖音搜索） - 抖音用户产品
+  地点：北京、上海、杭州
   官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7664514265328503045/detail
+  https://jobs.bytedance.com/campus/position/7664507033259641093/detail
 
 - ⭐ 产品重点｜字节跳动｜后端开发工程师（Agent/LLM） - 抖音用户产品
   地点：北京、上海
@@ -2029,15 +2034,15 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7703471209174108421/detail
 
-- ⭐ 产品重点｜字节跳动｜算法工程师 - Seed 产品研发
-  地点：深圳
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7668273348564863237/detail
-
 - ⭐ 产品重点｜字节跳动｜后端开发工程师 - Seed 产品研发
   地点：深圳
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7668342249999894789/detail
+
+- ⭐ 产品重点｜字节跳动｜算法工程师 - Seed 产品研发
+  地点：深圳
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7668273348564863237/detail
 
 - ⭐ 产品重点｜字节跳动｜AI产品设计师 - 剪映CapCut
   地点：北京、深圳、上海
@@ -2059,11 +2064,6 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7668313062689278261/detail
 
-- ⭐ 产品重点｜字节跳动｜Agent应用开发工程师 - Seed 产品研发
-  地点：深圳
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7668303335674431797/detail
-
 - ⭐ 产品重点｜字节跳动｜直播产品经理（欧美市场） - TikTok Shop
   地点：北京
   官网届别文字：2027届
@@ -2073,6 +2073,11 @@ Wind万得：没有新增
   地点：深圳
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7668276903358449973/detail
+
+- ⭐ 产品重点｜字节跳动｜Agent应用开发工程师 - Seed 产品研发
+  地点：深圳
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7668303335674431797/detail
 
 - ⭐ 产品重点｜字节跳动｜客户端开发工程师 - Seed 产品研发
   地点：广州、深圳
@@ -2129,25 +2134,25 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7669684790506211589/detail
 
+- ⭐ 产品重点｜字节跳动｜软件工程师（支付产品与解决方案） - 国际支付
+  地点：杭州、深圳、上海
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7668319504978217221/detail
+
 - ⭐ 产品重点｜字节跳动｜品牌广告产品经理-「星璨全球」培养计划 - 国际化广告创意与品牌
   地点：北京、上海
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7667831564625135925/detail
-
-- ⭐ 产品重点｜字节跳动｜激励增长产品经理 - 番茄小说
-  地点：北京
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7669708955290994997/detail
 
 - ⭐ 产品重点｜字节跳动｜AI培训与产品运营 - 内容质量与数据服务平台
   地点：北京
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7678170173711190325/detail
 
-- ⭐ 产品重点｜字节跳动｜软件工程师（支付产品与解决方案） - 国际支付
-  地点：杭州、深圳、上海
+- ⭐ 产品重点｜字节跳动｜激励增长产品经理 - 番茄小说
+  地点：北京
   官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7668319504978217221/detail
+  https://jobs.bytedance.com/campus/position/7669708955290994997/detail
 
 - ⭐ 产品重点｜小米｜商业化产品运营
   地点：官网未注明
@@ -2309,11 +2314,6 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7667855124563511557/detail
 
-- ⭐ 产品重点｜字节跳动｜交互工程师（AI创作方向） - 抖音用户产品
-  地点：上海、北京
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7665994604938447109/detail
-
 - ⭐ 产品重点｜字节跳动｜后端开发工程师 - 抖音用户产品
   地点：北京、成都、上海、深圳、广州、杭州
   官网届别文字：2027届
@@ -2323,6 +2323,11 @@ Wind万得：没有新增
   地点：北京、上海
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7668229255391447301/detail
+
+- ⭐ 产品重点｜字节跳动｜交互工程师（AI创作方向） - 抖音用户产品
+  地点：上海、北京
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7665994604938447109/detail
 
 - ⭐ 产品重点｜字节跳动｜算法 - 抖音平台产品
   地点：北京、成都
@@ -2604,15 +2609,15 @@ Wind万得：没有新增
   官网届别文字：27届
   https://app.mokahr.com/campus-recruitment/sunmi/150512#/job/6fc38089-ab32-43f9-adc7-68b35f3cc3ca
 
-- ⭐ 产品重点｜收钱吧｜【27届校招】产品经理(J11445)
-  地点：官网未注明
-  官网届别文字：27届
-  https://shouqianba.zhiye.com/campus/detail?jobAdId=4f63abaa-0612-49d4-9d61-7e9534902aa9
-
 - ⭐ 产品重点｜OPPO｜互联网产品经理（游戏方向）
   地点：官网未注明
   官网届别文字：2027届
   https://careers.oppo.com/university/oppo/campus/post/1783?recruitType=Graduate
+
+- ⭐ 产品重点｜收钱吧｜【27届校招】产品经理(J11445)
+  地点：官网未注明
+  官网届别文字：27届
+  https://shouqianba.zhiye.com/campus/detail?jobAdId=4f63abaa-0612-49d4-9d61-7e9534902aa9
 
 - ⭐ 产品重点｜Shopee｜（27届秋招）支付产品设计师 - 深圳
   地点：官网未注明
@@ -2976,15 +2981,15 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7668657994767419701/detail
 
-- 字节跳动｜大模型安全策略运营（Agent提效方向） - 内容质量与数据服务平台
-  地点：北京
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7669705785962187061/detail
-
 - 字节跳动｜社交业务策略运营 - 内容质量与数据服务平台
   地点：北京
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7668516134585534725/detail
+
+- 字节跳动｜大模型安全策略运营（Agent提效方向） - 内容质量与数据服务平台
+  地点：北京
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7669705785962187061/detail
 
 - 字节跳动｜数据科学 - 抖音用户增长
   地点：北京、上海
@@ -3171,25 +3176,25 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7628617750193162549/detail
 
-- 字节跳动｜行业治理策略运营 - 抖音生活服务
-  地点：上海
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7668194474165602565/detail
-
 - 字节跳动｜Agentic AI研发工程师（架构方向） - TikTok研发
   地点：深圳
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7665250565488609541/detail
 
-- 字节跳动｜客户体验运营 - 内容质量与数据服务平台
-  地点：北京
+- 字节跳动｜行业治理策略运营 - 抖音生活服务
+  地点：上海
   官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7663061734682052869/detail
+  https://jobs.bytedance.com/campus/position/7668194474165602565/detail
 
 - 字节跳动｜面向复杂软件工程项目的Agentic AI Coding关键技术研究-TRAE
   地点：杭州
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7628618212869998853/detail
+
+- 字节跳动｜客户体验运营 - 内容质量与数据服务平台
+  地点：北京
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7663061734682052869/detail
 
 - 小红书｜【2027校招】智能平台开发
   地点：北京市，上海市，杭州市
@@ -3221,15 +3226,15 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7665195003154925829/detail
 
-- 字节跳动｜服务端开发工程师 - IT
-  地点：北京
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7670388202109552949/detail
-
 - 字节跳动｜算法工程师 - Global Ads Core
   地点：北京、上海
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7667852939361487109/detail
+
+- 字节跳动｜服务端开发工程师 - IT
+  地点：北京
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7670388202109552949/detail
 
 - 字节跳动｜策略分析师（AI治理与体验方向） - 抖音生活服务
   地点：上海、北京
@@ -3286,15 +3291,15 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7669688563202246917/detail
 
-- 字节跳动｜大数据开发工程师（泛抖音） - 数据BP
-  地点：北京、杭州、上海、深圳
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7665204962276116789/detail
-
 - 字节跳动｜大数据开发工程师（创新&中台方向） - 数据BP
   地点：北京、上海、深圳
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7664875787753801989/detail
+
+- 字节跳动｜大数据开发工程师（泛抖音） - 数据BP
+  地点：北京、杭州、上海、深圳
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7665204962276116789/detail
 
 - 字节跳动｜数据智能中台（大模型）工程师 - 豆包手机助手
   地点：北京
@@ -3356,15 +3361,20 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7668285113290262789/detail
 
+- 字节跳动｜Video/Image AI/ML多媒体算法工程师 - 音视频技术
+  地点：北京、深圳、上海
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7665353413696096517/detail
+
 - 字节跳动｜数据库开发工程师 - AI算力基础设施
   地点：西安
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7666326209252493573/detail
 
-- 字节跳动｜Video/Image AI/ML多媒体算法工程师 - 音视频技术
-  地点：北京、深圳、上海
+- 字节跳动｜算法工程师 - Ads Core
+  地点：北京、上海
   官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7665353413696096517/detail
+  https://jobs.bytedance.com/campus/position/7669711463841433861/detail
 
 - 字节跳动｜AI数据策略运营 - TikTok
   地点：上海、北京
@@ -3375,11 +3385,6 @@ Wind万得：没有新增
   地点：杭州、北京
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7666319253850687797/detail
-
-- 字节跳动｜算法工程师 - Ads Core
-  地点：北京、上海
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7669711463841433861/detail
 
 - 字节跳动｜数据库开发工程师 - AI算力基础设施
   地点：成都
@@ -3436,15 +3441,20 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7668652474865043765/detail
 
-- 字节跳动｜数据科学 - 剪映
-  地点：北京、深圳
+- 字节跳动｜全栈开发/测试开发工程师（用户增长） - TikTok研发
+  地点：上海
   官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7667794210841610501/detail
+  https://jobs.bytedance.com/campus/position/7668564191087855925/detail
 
 - 字节跳动｜AI Agent研发工程师 - 火山方舟
   地点：北京、杭州
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7680919763589417269/detail
+
+- 字节跳动｜数据科学 - 剪映
+  地点：北京、深圳
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7667794210841610501/detail
 
 - 字节跳动｜模型运营（生态治理） - 内容质量与数据服务平台
   地点：北京
@@ -3460,11 +3470,6 @@ Wind万得：没有新增
   地点：北京、深圳
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7667551275686594821/detail
-
-- 字节跳动｜全栈开发/测试开发工程师（用户增长） - TikTok研发
-  地点：上海
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7668564191087855925/detail
 
 - 字节跳动｜AI全栈开发工程师 - 财经业务
   地点：北京
@@ -3501,25 +3506,25 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7669705556576389381/detail
 
-- 字节跳动｜数据科学 - TikTok Shop
-  地点：上海、北京
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7704231904237390133/detail
-
 - 字节跳动｜AI智能创作-剪映（北京/上海/深圳）
   地点：深圳
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7628625458772494597/detail
+
+- 字节跳动｜数据科学 - TikTok Shop
+  地点：上海、北京
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7704231904237390133/detail
 
 - 字节跳动｜算法开发工程师（搜索） - 抖音研发
   地点：北京
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7665585620057098549/detail
 
-- 字节跳动｜后端开发工程师 - 端变现
-  地点：北京、上海
+- 字节跳动｜大语言模型研究员（数据智能体） - 数据平台
+  地点：北京、上海、杭州
   官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7668234585122375941/detail
+  https://jobs.bytedance.com/campus/position/7667469859947366661/detail
 
 - 字节跳动｜Tako AI Agent算法工程师 - TikTok算法
   地点：北京、上海、杭州
@@ -3531,10 +3536,10 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7669741058988788021/detail
 
-- 字节跳动｜大语言模型研究员（数据智能体） - 数据平台
-  地点：北京、上海、杭州
+- 字节跳动｜后端开发工程师 - 端变现
+  地点：北京、上海
   官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7667469859947366661/detail
+  https://jobs.bytedance.com/campus/position/7668234585122375941/detail
 
 - 字节跳动｜合规AI解决方案 - 抖音生活服务
   地点：北京
@@ -3731,6 +3736,11 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7663044797028960517/detail
 
+- 字节跳动｜全栈开发工程师（生活服务-治理平台） - TikTok研发
+  地点：北京、上海
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7668588056209312005/detail
+
 - 字节跳动｜运筹优化算法工程师 - TikTok Shop
   地点：上海、杭州、北京
   官网届别文字：2027届
@@ -3745,11 +3755,6 @@ Wind万得：没有新增
   地点：北京、杭州
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7672980664934025525/detail
-
-- 字节跳动｜全栈开发工程师（生活服务-治理平台） - TikTok研发
-  地点：北京、上海
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7668588056209312005/detail
 
 - 字节跳动｜AI战略分析（业务方向：豆包健康&小荷AI医生） - 小荷健康
   地点：上海
@@ -3786,15 +3791,15 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7664604682400303413/detail
 
-- 字节跳动｜全栈开发工程师（生活服务-交易） - TikTok研发
-  地点：北京、上海
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7668586665136523525/detail
-
 - 字节跳动｜全栈开发工程师（生活服务-内容） - TikTok研发
   地点：杭州、上海
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7668588385426213173/detail
+
+- 字节跳动｜全栈开发工程师（生活服务-交易） - TikTok研发
+  地点：北京、上海
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7668586665136523525/detail
 
 - 字节跳动｜客户端网络研发工程师 - AI算力基础设施
   地点：深圳、北京
@@ -3901,15 +3906,15 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7677949763196045573/detail
 
-- 字节跳动｜大模型算法工程师 - 剪映CapCut
-  地点：深圳、北京、广州
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7668203832771774725/detail
-
 - 字节跳动｜用户体验运营 - 内容质量与数据服务平台
   地点：成都
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7663053275209861381/detail
+
+- 字节跳动｜大模型算法工程师 - 剪映CapCut
+  地点：深圳、北京、广州
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7668203832771774725/detail
 
 - 字节跳动｜剪映Agent策略运营 - 剪映CapCut
   地点：深圳、北京
@@ -3976,20 +3981,15 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7667578387524225333/detail
 
-- 字节跳动｜算法工程师 - 抖音
-  地点：北京、上海、深圳
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7667913284176038197/detail
-
 - 字节跳动｜时序预测大模型算法工程师 - TikTok Shop
   地点：上海、杭州、北京
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7667581153339918597/detail
 
-- 字节跳动｜图文推荐算法工程师（大模型驱动的意图理解与个性化分发推荐） - TikTok算法
-  地点：北京、上海
+- 字节跳动｜算法工程师 - 抖音
+  地点：北京、上海、深圳
   官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7668648217572182325/detail
+  https://jobs.bytedance.com/campus/position/7667913284176038197/detail
 
 - 字节跳动｜生活服务推荐算法工程师 - TikTok算法
   地点：北京、上海
@@ -4016,15 +4016,15 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7668598472568293637/detail
 
-- 字节跳动｜大模型应用开发工程师 - 风控
-  地点：深圳、北京
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7669740035771582773/detail
-
 - 字节跳动｜短剧推荐算法工程师（面向全球化的下一代短剧推荐系统） - TikTok算法
   地点：北京、上海
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7668649718293367093/detail
+
+- 字节跳动｜大模型应用开发工程师 - 风控
+  地点：深圳、北京
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7669740035771582773/detail
 
 - 字节跳动｜算法工程师 - 抖音
   地点：上海、北京、深圳
@@ -4041,6 +4041,11 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7669427442841012485/detail
 
+- 字节跳动｜图文推荐算法工程师（大模型驱动的意图理解与个性化分发推荐） - TikTok算法
+  地点：北京、上海
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7668648217572182325/detail
+
 - 字节跳动｜风控治理运营 - 广告业务
   地点：杭州、上海、北京
   官网届别文字：2027届
@@ -4056,6 +4061,16 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7667099804536948997/detail
 
+- 字节跳动｜算法工程师 - 抖音研发
+  地点：北京
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7667177455643773237/detail
+
+- 字节跳动｜音乐推荐算法工程师（生成式音乐推荐与端到端分发） - TikTok算法
+  地点：北京、上海
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7668651000439802117/detail
+
 - 字节跳动｜AI内容策略运营 - 国际化短剧
   地点：北京
   官网届别文字：2027届
@@ -4066,11 +4081,6 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7668701836570806581/detail
 
-- 字节跳动｜算法工程师 - 抖音研发
-  地点：北京
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7667177455643773237/detail
-
 - 字节跳动｜黑灰产情报开发工程师 - 风控
   地点：北京、杭州
   官网届别文字：2027届
@@ -4080,11 +4090,6 @@ Wind万得：没有新增
   地点：北京、上海
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7672609741508266293/detail
-
-- 字节跳动｜音乐推荐算法工程师（生成式音乐推荐与端到端分发） - TikTok算法
-  地点：北京、上海
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7668651000439802117/detail
 
 - 字节跳动｜云安全工程师 - 安全与风控
   地点：北京
@@ -4226,11 +4231,6 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7633655133610461445/detail
 
-- 字节跳动｜广告场景下的生成式搜广推大模型技术研究-国际化电商广告（北京/上海/杭州）
-  地点：北京
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7628834532739156229/detail
-
 - 字节跳动｜面向大模型与AI Agent的AI云原生基础设施关键技术研究-存储
   地点：北京
   官网届别文字：2027届
@@ -4250,6 +4250,11 @@ Wind万得：没有新增
   地点：北京
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7668265081256380725/detail
+
+- 字节跳动｜广告场景下的生成式搜广推大模型技术研究-国际化电商广告（北京/上海/杭州）
+  地点：北京
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7628834532739156229/detail
 
 - 字节跳动｜AI安全模型与数据运营（模型策略方向） - TikTok
   地点：上海、北京
@@ -4371,6 +4376,11 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7669688561774037253/detail
 
+- 字节跳动｜广告算法工程师（流量策略/机制） - Ads Core
+  地点：北京、上海
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7669711027292539141/detail
+
 - 字节跳动｜战略分析师 - 红果短剧
   地点：北京
   官网届别文字：2027届
@@ -4381,15 +4391,10 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7669687543886022965/detail
 
-- 字节跳动｜视频编解码芯片算法工程师 - 音视频技术
-  地点：北京、上海
+- 字节跳动｜后端研发工程师（AI Agent方向） - 安全与风控
+  地点：北京
   官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7664637484757076277/detail
-
-- 字节跳动｜广告算法工程师（流量策略/机制） - Ads Core
-  地点：北京、上海
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7669711027292539141/detail
+  https://jobs.bytedance.com/campus/position/7668323746595735861/detail
 
 - 字节跳动｜大模型应用算法工程师 - TikTok内容安全算法
   地点：北京、上海
@@ -4401,15 +4406,15 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7675243215033813301/detail
 
-- 字节跳动｜后端研发工程师（AI Agent方向） - 安全与风控
-  地点：北京
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7668323746595735861/detail
-
 - 字节跳动｜后端开发工程师 - 业务中台
   地点：北京、深圳、上海
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7668252664689674549/detail
+
+- 字节跳动｜视频编解码芯片算法工程师 - 音视频技术
+  地点：北京、上海
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7664637484757076277/detail
 
 - 字节跳动｜广告后端开发工程师 - 国际化商业安全
   地点：上海、北京
@@ -4451,15 +4456,15 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7672980785813031221/detail
 
-- 字节跳动｜抖音大模型应用策略 - 抖音社区治理
-  地点：北京
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7667905030280415493/detail
-
 - 字节跳动｜AI Agent研发工程师 - 中国交易与广告
   地点：北京、深圳、上海
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7669651173607278901/detail
+
+- 字节跳动｜抖音大模型应用策略 - 抖音社区治理
+  地点：北京
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7667905030280415493/detail
 
 - 字节跳动｜效能Agent开发工程师 - 火山引擎
   地点：北京
@@ -4481,11 +4486,6 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7704569811935054133/detail
 
-- 字节跳动｜Code Agent策略算法工程师 - TRAE
-  地点：北京、上海、杭州
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7667467797661026613/detail
-
 - 字节跳动｜智能对话大模型算法工程师 - 抖音
   地点：上海、深圳、北京、杭州
   官网届别文字：2027届
@@ -4496,35 +4496,25 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7669705874122311941/detail
 
-- 字节跳动｜AI全栈开发工程师 - 抖音音乐
-  地点：北京、杭州、上海
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7687900692128696581/detail
-
 - 字节跳动｜抖音多业务场景的大模型训练与应用-抖音AI
   地点：杭州
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7628896431759231285/detail
+
+- 字节跳动｜AI全栈开发工程师 - 抖音音乐
+  地点：北京、杭州、上海
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7687900692128696581/detail
 
 - 字节跳动｜基于预训练大模型的端到端生成式搜索技术研究-搜索（新加坡）Research on End-to-End Generative Search Technology Based on Pre-Trained Foundation Models-Search (Singapore)
   地点：新加坡
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7637133527663970613/detail
 
-- 字节跳动｜基于主动进化技术的AI coding数据合成方案探索-AI数据与安全（北京/深圳）
-  地点：北京
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7628850831602305285/detail
-
 - 字节跳动｜抖音多业务场景的大模型训练与应用-抖音AI
   地点：北京
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7628896904629324037/detail
-
-- 字节跳动｜大数据开发工程师 - 中国交易与广告
-  地点：上海、杭州
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7669683747633400069/detail
 
 - 字节跳动｜广告创意Agent后端开发工程师 - 国际化广告创意与品牌
   地点：上海、北京、杭州
@@ -4536,20 +4526,30 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7628623984851552517/detail
 
+- 字节跳动｜大数据开发工程师 - 中国交易与广告
+  地点：上海、杭州
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7669683747633400069/detail
+
+- 字节跳动｜Code Agent策略算法工程师 - TRAE
+  地点：北京、上海、杭州
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7667467797661026613/detail
+
 - 字节跳动｜抖音多业务场景的大模型训练与应用-抖音AI
   地点：上海
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7628896674798405941/detail
 
-- 字节跳动｜商务拓展专员 - 开发者服务
-  地点：北京
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7667862065905682741/detail
-
 - 字节跳动｜AI后端开发工程师 - 抖音音乐
   地点：北京、上海
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7665605822222780725/detail
+
+- 字节跳动｜商务拓展专员 - 开发者服务
+  地点：北京
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7667862065905682741/detail
 
 - 字节跳动｜抖音多业务场景的大模型训练与应用-小荷健康
   地点：北京
@@ -4566,15 +4566,20 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7626219483847231749/detail
 
-- 字节跳动｜抖音多业务场景的大模型训练与应用-小荷健康
-  地点：上海
+- 字节跳动｜基于主动进化技术的AI coding数据合成方案探索-AI数据与安全（北京/深圳）
+  地点：北京
   官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7628895896512776453/detail
+  https://jobs.bytedance.com/campus/position/7628850831602305285/detail
 
 - 字节跳动｜基于预训练大模型的端到端生成式搜索技术研究 - 搜索
   地点：上海、北京、杭州
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7628573292438735157/detail
+
+- 字节跳动｜抖音多业务场景的大模型训练与应用-小荷健康
+  地点：上海
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7628895896512776453/detail
 
 - 字节跳动｜下一代多模态智能审核大模型及Agentic技术研究 - TikTok内容安全平台
   地点：北京、上海
@@ -4691,40 +4696,40 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7628789653273512245/detail
 
+- 字节跳动｜基于多模态大模型与用户行为理解的下一代分发与交互技术 - 抖音
+  地点：北京、上海、深圳
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7668221581466175797/detail
+
 - 字节跳动｜大模型推荐系统算法工程师 - 抖音
   地点：上海、深圳、北京
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7667406976032360709/detail
-
-- 字节跳动｜AI应用研发工程师 - IT
-  地点：北京、深圳
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7698959353864505653/detail
 
 - 字节跳动｜全栈开发/测试开发工程师（本地生活） - TikTok研发
   地点：北京、上海
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7668577695181523253/detail
 
-- 字节跳动｜基于多模态大模型与用户行为理解的下一代分发与交互技术 - 抖音
-  地点：北京、上海、深圳
+- 字节跳动｜AI应用研发工程师 - IT
+  地点：北京、深圳
   官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7668221581466175797/detail
+  https://jobs.bytedance.com/campus/position/7698959353864505653/detail
 
 - 字节跳动｜全栈开发/测试开发工程师（智能创作） - TikTok研发
   地点：上海
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7668570322971478325/detail
 
-- 字节跳动｜渲染引擎研发工程师（AI agent方向） - TikTok研发
-  地点：上海
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7665702229265041669/detail
-
 - 字节跳动｜AI Agent算法工程师 - 抖音电商
   地点：北京、上海、杭州
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7667570226904713477/detail
+
+- 字节跳动｜渲染引擎研发工程师（AI agent方向） - TikTok研发
+  地点：上海
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7665702229265041669/detail
 
 - 字节跳动｜全栈开发/测试开发工程师（社交） - TikTok研发
   地点：上海
@@ -4740,11 +4745,6 @@ Wind万得：没有新增
   地点：北京、上海
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7665977397406320949/detail
-
-- 字节跳动｜基于多模态大模型的智能审核关键技术研究 - 国际化商业安全
-  地点：上海
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7670033388814534917/detail
 
 - 字节跳动｜全栈开发/测试开发工程师（搜索） - TikTok研发
   地点：上海
@@ -4766,6 +4766,16 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7667103029132806405/detail
 
+- 字节跳动｜基于多模态大模型的智能审核关键技术研究-国际化商业安全（北京/上海）
+  地点：北京
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7628882816541575429/detail
+
+- 字节跳动｜基于多模态大模型的智能审核关键技术研究 - 国际化商业安全
+  地点：上海
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7670033388814534917/detail
+
 - 字节跳动｜视觉搜索算法工程师 - TikTok算法
   地点：北京、上海、杭州
   官网届别文字：2027届
@@ -4786,20 +4796,15 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7628077579979409717/detail
 
-- 字节跳动｜后端开发工程师（社交） - TikTok研发
-  地点：北京
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7669449274456246581/detail
-
 - 字节跳动｜基于多模态大模型的智能审核关键技术研究-国际化商业安全
   地点：上海
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7628881572112058677/detail
 
-- 字节跳动｜基于多模态大模型的智能审核关键技术研究-国际化商业安全（北京/上海）
+- 字节跳动｜后端开发工程师（社交） - TikTok研发
   地点：北京
   官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7628882816541575429/detail
+  https://jobs.bytedance.com/campus/position/7669449274456246581/detail
 
 - 字节跳动｜Agent应用开发工程师 - 豆包手机助手
   地点：上海
@@ -4936,11 +4941,6 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7665592617611692293/detail
 
-- 字节跳动｜客户端安全开发工程师 - 业务中台
-  地点：广州、上海、杭州、北京
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7667764193878427957/detail
-
 - 字节跳动｜服务策略运营（商家） - 体验与服务
   地点：北京
   官网届别文字：2027届
@@ -4951,15 +4951,25 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7665720443129006341/detail
 
-- 字节跳动｜端到端视频编解码算法工程师 - 音视频技术
-  地点：北京、杭州、上海
+- 字节跳动｜客户端安全开发工程师 - 业务中台
+  地点：广州、上海、杭州、北京
   官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7664640729823234309/detail
+  https://jobs.bytedance.com/campus/position/7667764193878427957/detail
 
 - 字节跳动｜数据安全治理运营 - 剪映CapCut
   地点：北京
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7704948378622495029/detail
+
+- 字节跳动｜端到端视频编解码算法工程师 - 音视频技术
+  地点：北京、杭州、上海
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7664640729823234309/detail
+
+- 字节跳动｜抖音人审安全运营 - 抖音社区治理
+  地点：北京
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7668252612536305925/detail
 
 - 字节跳动｜Agent研发工程师（评测方向） - 集团信息系统
   地点：北京、上海
@@ -4976,50 +4986,50 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7669711925295843589/detail
 
+- 字节跳动｜抖音AI搜索算法工程师 - 搜索
+  地点：北京、上海、杭州
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7670092828767095045/detail
+
 - 字节跳动｜机器学习系统研发工程师 - 端变现
   地点：北京、上海
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7667885273452382469/detail
-
-- 字节跳动｜营销算法工程师 - TikTok Shop
-  地点：上海、北京、杭州
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7667817420166318389/detail
 
 - 字节跳动｜推荐算法工程师 - TikTok Shop
   地点：上海、北京、杭州
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7667816003494054149/detail
 
-- 字节跳动｜搜索大模型算法工程师 - 番茄小说/红果短剧/番茄畅听
-  地点：北京、深圳
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7675704557938788661/detail
-
-- 字节跳动｜抖音AI搜索算法工程师 - 搜索
-  地点：北京、上海、杭州
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7670092828767095045/detail
-
 - 字节跳动｜机器学习研究员（Agent评测与演进方向） - Seed MaaS
   地点：北京
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7673033397752777013/detail
 
-- 字节跳动｜大模型搜索算法工程师 - 搜索
-  地点：北京、上海、杭州
+- 字节跳动｜搜索大模型算法工程师 - 番茄小说/红果短剧/番茄畅听
+  地点：北京、深圳
   官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7667167698007968005/detail
+  https://jobs.bytedance.com/campus/position/7675704557938788661/detail
 
 - 字节跳动｜数据科学 - 中国交易与广告
   地点：北京、上海
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7664446595187083525/detail
 
+- 字节跳动｜大模型搜索算法工程师 - 搜索
+  地点：北京、上海、杭州
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7667167698007968005/detail
+
 - 字节跳动｜AI测试开发工程师 - 抖音
   地点：北京、上海、杭州、深圳
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7665980778266970373/detail
+
+- 字节跳动｜营销算法工程师 - TikTok Shop
+  地点：上海、北京、杭州
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7667817420166318389/detail
 
 - 字节跳动｜推荐+广告大模型算法工程师 - 中国交易与广告
   地点：北京、上海、深圳
@@ -5030,11 +5040,6 @@ Wind万得：没有新增
   地点：北京、上海
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7670076745041348869/detail
-
-- 字节跳动｜抖音人审安全运营 - 抖音社区治理
-  地点：北京
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7668252612536305925/detail
 
 - 字节跳动｜大模型驱动的内容生产与分发：IP跨体裁生成与LLM推荐-今日头条（北京/上海/杭州）
   地点：上海
@@ -5061,25 +5066,25 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7667950077989980469/detail
 
-- 字节跳动｜豆包大模型Agent算法研究员 - Seed MaaS
-  地点：上海、北京、深圳、杭州
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7668624840068663605/detail
-
 - 字节跳动｜多模态大模型算法工程师 - PICO
   地点：北京
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7676331141710416133/detail
 
-- 字节跳动｜数据库开发工程师 - 数据平台
-  地点：北京、杭州、上海
+- 字节跳动｜豆包大模型Agent算法研究员 - Seed MaaS
+  地点：上海、北京、深圳、杭州
   官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7667468132202055941/detail
+  https://jobs.bytedance.com/campus/position/7668624840068663605/detail
 
 - 字节跳动｜豆包大模型Agent算法研究员 - Data AML
   地点：上海、北京、深圳、杭州
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7668622489120688389/detail
+
+- 字节跳动｜数据库开发工程师 - 数据平台
+  地点：北京、杭州、上海
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7667468132202055941/detail
 
 - 字节跳动｜EMG算法工程师 - PICO
   地点：北京
@@ -5121,15 +5126,15 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7667574437038967045/detail
 
-- 字节跳动｜基于多模态大模型与用户行为理解的下一代分发与交互技术-抖音（北京/上海/杭州/深圳）
-  地点：深圳
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7628626095277099269/detail
-
 - 字节跳动｜AI全栈开发工程师（AI Music） - TikTok研发
   地点：上海、深圳
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7669437786696829237/detail
+
+- 字节跳动｜基于多模态大模型与用户行为理解的下一代分发与交互技术-抖音（北京/上海/杭州/深圳）
+  地点：深圳
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7628626095277099269/detail
 
 - 字节跳动｜BSP开发工程师 - 豆包手机助手
   地点：北京
@@ -5226,6 +5231,11 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7698700771944646965/detail
 
+- 字节跳动｜多模态视频理解大模型算法工程师 - 音视频技术
+  地点：北京、深圳
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7665348578872903989/detail
+
 - 字节跳动｜集团内控业务伙伴 - 内控
   地点：北京、上海、深圳
   官网届别文字：2027届
@@ -5235,11 +5245,6 @@ Wind万得：没有新增
   地点：中国香港
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7668138161997875461/detail
-
-- 字节跳动｜多模态视频理解大模型算法工程师 - 音视频技术
-  地点：北京、深圳
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7665348578872903989/detail
 
 - 字节跳动｜面向大模型与AI Agent的AI云原生基础设施关键技术研究-计算
   地点：上海
@@ -5341,15 +5346,15 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7667125817365104949/detail
 
-- 字节跳动｜客户端开发工程师（图像Agent） - 剪映CapCut
-  地点：深圳、广州
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7667878064660007221/detail
-
 - 字节跳动｜Agent应用算法工程师（AI4SE方向） - 抖音AI
   地点：北京
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7665611078273370421/detail
+
+- 字节跳动｜客户端开发工程师（图像Agent） - 剪映CapCut
+  地点：深圳、广州
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7667878064660007221/detail
 
 - 字节跳动｜Agent开发工程师 - 豆包
   地点：北京
@@ -5391,25 +5396,25 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7680934779415677189/detail
 
-- 字节跳动｜补贴策略运营 - 抖音生活服务
-  地点：北京、上海
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7668576803619227957/detail
-
 - 字节跳动｜数据分析师 - 今日头条
   地点：北京
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7669712338309089589/detail
 
-- 字节跳动｜内容质量与评估（阿拉伯语方向） - TikTok
-  地点：上海
+- 字节跳动｜补贴策略运营 - 抖音生活服务
+  地点：北京、上海
   官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7680937803145726213/detail
+  https://jobs.bytedance.com/campus/position/7668576803619227957/detail
 
 - 字节跳动｜素材策略运营 - 番茄小说
   地点：北京
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7669709449758345525/detail
+
+- 字节跳动｜内容质量与评估（阿拉伯语方向） - TikTok
+  地点：上海
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7680937803145726213/detail
 
 - 字节跳动｜内容质量与评估（西班牙语方向） - TikTok
   地点：上海
@@ -5431,20 +5436,15 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7721738139366590725/detail
 
-- 字节跳动｜AI数据策略工程师 - 模型数据工程
-  地点：北京
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7669717404471658757/detail
-
 - 字节跳动｜广告算法工程师 - 中国交易与广告
   地点：上海、北京
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7669712735105976581/detail
 
-- 字节跳动｜推荐算法工程师（ranking与分发策略） - 中国交易与广告
-  地点：北京、上海
+- 字节跳动｜AI数据策略工程师 - 模型数据工程
+  地点：北京
   官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7669709893340055813/detail
+  https://jobs.bytedance.com/campus/position/7669717404471658757/detail
 
 - 字节跳动｜大数据开发工程师 - 抖音
   地点：深圳、杭州、北京
@@ -5456,10 +5456,20 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7670045331435342133/detail
 
+- 字节跳动｜推荐算法工程师（ranking与分发策略） - 中国交易与广告
+  地点：北京、上海
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7669709893340055813/detail
+
 - 字节跳动｜广告场景下的生成式搜广推大模型技术研究-Global Ads Infra（北京/上海）
   地点：北京
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7628905568415942917/detail
+
+- 字节跳动｜TikTok短剧多模态理解和生成技术研究-TikTok研发
+  地点：上海
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7628072661650737461/detail
 
 - 字节跳动｜Agent效果评测工程师 - 开发者服务
   地点：深圳
@@ -5476,11 +5486,6 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7670465641355299077/detail
 
-- 字节跳动｜多模态大模型算法工程师 - TikTok内容安全算法
-  地点：上海
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7669732018301045045/detail
-
 - 字节跳动｜数据仓库开发工程师 - 集团信息系统
   地点：北京、杭州
   官网届别文字：2027届
@@ -5491,10 +5496,10 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7628831003932772613/detail
 
-- 字节跳动｜TikTok短剧多模态理解和生成技术研究-TikTok研发
+- 字节跳动｜多模态大模型算法工程师 - TikTok内容安全算法
   地点：上海
   官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7628072661650737461/detail
+  https://jobs.bytedance.com/campus/position/7669732018301045045/detail
 
 - 字节跳动｜Camera软件开发工程师 - 移动OS
   地点：深圳、北京
@@ -5521,15 +5526,15 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7668265470446913797/detail
 
-- 字节跳动｜AI搜索算法工程师 - 搜索
-  地点：北京、杭州
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7673035264365758773/detail
-
 - 字节跳动｜多模态大模型算法工程师 - TikTok算法
   地点：北京、上海
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7669706036090505525/detail
+
+- 字节跳动｜AI搜索算法工程师 - 搜索
+  地点：北京、杭州
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7673035264365758773/detail
 
 - 字节跳动｜模型运营（电商机审方向） - 内容质量与数据服务平台
   地点：成都、北京、西安
@@ -5540,11 +5545,6 @@ Wind万得：没有新增
   地点：北京
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7668295110720145669/detail
-
-- 字节跳动｜Android开发工程师 - 移动OS
-  地点：北京
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7667881533285566725/detail
 
 - 字节跳动｜模型运营（广告方向） - 内容质量与数据服务平台
   地点：成都
@@ -5576,15 +5576,15 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7669693515362289925/detail
 
-- 字节跳动｜算法工程师（激励Agent方向） - Ads Core
-  地点：北京、上海
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7669711303696877829/detail
-
 - 字节跳动｜算法测试开发工程师 - PICO
   地点：北京
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7672320344141498629/detail
+
+- 字节跳动｜算法工程师（激励Agent方向） - Ads Core
+  地点：北京、上海
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7669711303696877829/detail
 
 - 字节跳动｜搜索安全策略运营 - 内容质量与数据服务平台
   地点：北京
@@ -5651,6 +5651,11 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7667886507939744053/detail
 
+- 字节跳动｜Android开发工程师 - 移动OS
+  地点：北京
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7667881533285566725/detail
+
 - 美团｜【北斗】Agent算法研究员——小团
   地点：北京市
   官网届别文字：2027届
@@ -5711,25 +5716,25 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7664634045443492149/detail
 
-- 字节跳动｜审核策略运营 - TikTok Shop
-  地点：上海
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7711323144233961733/detail
-
 - 字节跳动｜下一代推荐大模型算法工程师 - TikTok算法
   地点：北京
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7669705617649256757/detail
 
-- 字节跳动｜菲律宾IP营销 - TikTok Shop
+- 字节跳动｜审核策略运营 - TikTok Shop
   地点：上海
   官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7711275659775723829/detail
+  https://jobs.bytedance.com/campus/position/7711323144233961733/detail
 
 - 字节跳动｜多模态算法工程师 - 火山引擎
   地点：北京、上海
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7688313764001253685/detail
+
+- 字节跳动｜菲律宾IP营销 - TikTok Shop
+  地点：上海
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7711275659775723829/detail
 
 - 字节跳动｜多模态大模型算法工程师 - TikTok算法
   地点：北京、上海
@@ -5746,35 +5751,35 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7667911994129582341/detail
 
+- 字节跳动｜大模型算法工程师（AI Agent方向） - TikTok研发
+  地点：上海
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7667106441702197557/detail
+
 - 字节跳动｜广告场景下的生成式搜广推大模型技术研究-国际化电商广告（北京/上海/杭州）
   地点：北京
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7628834498291665157/detail
 
-- 字节跳动｜面向大模型与AI Agent的AI云原生基础设施关键技术研究-网络（北京//杭州）
-  地点：北京
+- 字节跳动｜计算SRE - AI算力基础设施
+  地点：北京、杭州、上海
   官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7628965614925138229/detail
-
-- 字节跳动｜大模型算法工程师（AI Agent方向） - TikTok研发
-  地点：上海
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7667106441702197557/detail
+  https://jobs.bytedance.com/campus/position/7667093439687772421/detail
 
 - 字节跳动｜风控垂域大模型基座和Agentic AI研究-风控
   地点：杭州
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7628639914620766517/detail
 
+- 字节跳动｜面向大模型与AI Agent的AI云原生基础设施关键技术研究-网络（北京//杭州）
+  地点：北京
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7628965614925138229/detail
+
 - 字节跳动｜视觉算法工程师（眼动追踪方向） - PICO
   地点：北京
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7671139204352526597/detail
-
-- 字节跳动｜数据分析师 - 抖音效果与创作
-  地点：北京
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7667929586126162229/detail
 
 - 字节跳动｜多模态大模型算法工程师 - 国际化商业安全
   地点：北京、上海
@@ -5786,10 +5791,10 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7630866669057411381/detail
 
-- 字节跳动｜计算SRE - AI算力基础设施
-  地点：北京、杭州、上海
+- 字节跳动｜数据分析师 - 抖音效果与创作
+  地点：北京
   官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7667093439687772421/detail
+  https://jobs.bytedance.com/campus/position/7667929586126162229/detail
 
 - 字节跳动｜多模态大模型算法工程师 - 国际化商业安全
   地点：北京、上海
@@ -5811,15 +5816,15 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7667869539320793397/detail
 
-- 字节跳动｜大模型安全研发工程师 - 安全与风控
-  地点：北京、深圳
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7668599082802039045/detail
-
 - 字节跳动｜AI多模态算法工程师 - 数据平台
   地点：上海、北京、杭州
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7667464295092996405/detail
+
+- 字节跳动｜大模型安全研发工程师 - 安全与风控
+  地点：北京、深圳
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7668599082802039045/detail
 
 - 字节跳动｜大模型应用开发工程师（AI Coding方向） - AI Platform
   地点：上海、杭州
@@ -5981,60 +5986,55 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7669731505744234757/detail
 
-- 字节跳动｜个性化大模型算法工程师 - Seed大模型人才校招
-  地点：北京、上海
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7622896106985015605/detail
-
 - 字节跳动｜语音大模型数据运营 - AI数据与安全
   地点：北京、上海
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7683402900953188661/detail
 
-- 字节跳动｜智能创作多媒体开发工程师 - TikTok研发
-  地点：杭州
+- 字节跳动｜个性化大模型算法工程师 - Seed大模型人才校招
+  地点：北京、上海
   官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7666010030621591861/detail
+  https://jobs.bytedance.com/campus/position/7622896106985015605/detail
 
 - 字节跳动｜内容生态策略运营 - 抖音生态
   地点：上海
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7712447074978416949/detail
 
+- 字节跳动｜智能创作多媒体开发工程师 - TikTok研发
+  地点：杭州
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7666010030621591861/detail
+
 - 字节跳动｜视觉算法工程师（手势追踪方向） - PICO
   地点：上海、北京
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7672269064887159045/detail
-
-- 字节跳动｜多模态Agent算法研究员-Seed大模型人才校招
-  地点：上海
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7622204674259912965/detail
 
 - 字节跳动｜全球物流网络规划工程师 - TikTok Shop
   地点：深圳、上海、杭州
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7668647742696261941/detail
 
-- 字节跳动｜Agent技术工程师（合规方向） - 集团信息系统
-  地点：北京、上海
+- 字节跳动｜多模态Agent算法研究员-Seed大模型人才校招
+  地点：上海
   官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7691255839865473333/detail
+  https://jobs.bytedance.com/campus/position/7622204674259912965/detail
 
 - 字节跳动｜多模态Agent算法研究员-Seed大模型人才校招
   地点：北京
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7622206477847038213/detail
 
+- 字节跳动｜Agent技术工程师（合规方向） - 集团信息系统
+  地点：北京、上海
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7691255839865473333/detail
+
 - 字节跳动｜多传感器融合算法工程师 - PICO
   地点：北京、上海
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7672272924247804165/detail
-
-- 字节跳动｜视觉多模态大模型应用算法工程师-Seed大模型人才校招
-  地点：上海
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7622244847551203589/detail
 
 - 字节跳动｜项目运营 - 抖音生活服务
   地点：北京、上海
@@ -6042,44 +6042,49 @@ Wind万得：没有新增
   https://jobs.bytedance.com/campus/position/7668621579618027781/detail
 
 - 字节跳动｜多模态与世界模型算法研究员-Seed大模型人才校招
-  地点：上海
+  地点：北京
   官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7622200663678388533/detail
+  https://jobs.bytedance.com/campus/position/7622200210034755845/detail
 
 - 字节跳动｜视觉多模态大模型应用算法工程师-Seed大模型人才校招
   地点：深圳
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7622245198294436149/detail
 
-- 字节跳动｜多模态Agent算法研究员-Seed大模型人才校招
-  地点：深圳
+- 字节跳动｜多模态与世界模型算法研究员-Seed大模型人才校招
+  地点：上海
   官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7622204931247966517/detail
+  https://jobs.bytedance.com/campus/position/7622200663678388533/detail
+
+- 字节跳动｜视觉多模态大模型应用算法工程师-Seed大模型人才校招
+  地点：上海
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7622244847551203589/detail
 
 - 字节跳动｜视觉多模态大模型应用算法工程师 - Seed大模型人才校招
   地点：北京、上海、深圳
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7622244680471529733/detail
 
-- 字节跳动｜客户端开发工程师 - 抖音研发
-  地点：北京、深圳、广州、上海
+- 字节跳动｜多模态Agent算法研究员-Seed大模型人才校招
+  地点：深圳
   官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7667473149580019973/detail
+  https://jobs.bytedance.com/campus/position/7622204931247966517/detail
 
 - 字节跳动｜模型运营（IP与版权方向） - 内容质量与数据服务平台
   地点：成都
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7675940689016998149/detail
 
-- 字节跳动｜多模态与世界模型算法研究员-Seed大模型人才校招
-  地点：北京
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7622200210034755845/detail
-
 - 字节跳动｜多模态大语言模型算法工程师 - TikTok Shop
   地点：上海、杭州、北京
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7667576488259193141/detail
+
+- 字节跳动｜客户端开发工程师 - 抖音研发
+  地点：北京、深圳、广州、上海
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7667473149580019973/detail
 
 - 字节跳动｜数据科学家 - 抖音体验
   地点：北京、上海
@@ -6196,20 +6201,15 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7628870115632335109/detail
 
-- 字节跳动｜基于多模态大模型的视频分析/理解/画质评估及增强与视频智能编码/表达-音视频技术（上海）
-  地点：上海
+- 字节跳动｜AI模型数据运营 - TikTok
+  地点：上海、北京
   官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7628573927275022645/detail
+  https://jobs.bytedance.com/campus/position/7681583171540011317/detail
 
 - 字节跳动｜渲染引擎算法工程师 - TikTok研发
   地点：上海、北京
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7665624345295177989/detail
-
-- 字节跳动｜AI模型数据运营 - TikTok
-  地点：上海、北京
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7681583171540011317/detail
 
 - 字节跳动｜多模态大模型算法研究员（AI音乐） - TikTok研发
   地点：上海、深圳
@@ -6236,15 +6236,10 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7698954151582026037/detail
 
-- 字节跳动｜后端研发工程师（AI安全权限方向） - 安全与风控
-  地点：杭州
+- 字节跳动｜Agent开发工程师（搜索） - TikTok研发
+  地点：北京、上海
   官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7668318062462896389/detail
-
-- 字节跳动｜前端开发工程师（搜索方向） - TikTok研发
-  地点：北京
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7664927757332580661/detail
+  https://jobs.bytedance.com/campus/position/7665985793949993269/detail
 
 - 字节跳动｜东南亚电商运营管培生计划（越南） - TikTok Shop
   地点：上海
@@ -6256,20 +6251,20 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7667884307688540421/detail
 
+- 字节跳动｜后端研发工程师（AI安全权限方向） - 安全与风控
+  地点：杭州
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7668318062462896389/detail
+
+- 字节跳动｜前端开发工程师（搜索方向） - TikTok研发
+  地点：北京
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7664927757332580661/detail
+
 - 字节跳动｜用户体验分析 - 抖音生活服务
   地点：北京
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7668208458525264181/detail
-
-- 字节跳动｜Agent开发工程师（搜索） - TikTok研发
-  地点：北京、上海
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7665985793949993269/detail
-
-- 字节跳动｜AI数据质量运营 - TikTok
-  地点：上海
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7677965728884427061/detail
 
 - 字节跳动｜AI Agent策略工程师 - 豆包爱学
   地点：北京、上海
@@ -6281,6 +6276,16 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7690414168255498549/detail
 
+- 字节跳动｜AI数据质量运营 - TikTok
+  地点：上海
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7677965728884427061/detail
+
+- 字节跳动｜AI大模型优化工程师 - 音视频技术
+  地点：杭州
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7686017568532941061/detail
+
 - 字节跳动｜安全检测工程师 - 安全与风控
   地点：杭州
   官网届别文字：2027届
@@ -6291,35 +6296,25 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7690413231816853765/detail
 
-- 字节跳动｜AI开发工程师 - 抖音研发中台
-  地点：北京
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7664536968654620981/detail
-
 - 字节跳动｜AI Coding大模型算法工程师 - TikTok研发
   地点：北京
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7667045458893605125/detail
-
-- 字节跳动｜AI大模型优化工程师 - 音视频技术
-  地点：杭州
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7686017568532941061/detail
 
 - 字节跳动｜大促活动营销 - 抖音生活服务
   地点：北京、上海
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7668576097404193077/detail
 
-- 字节跳动｜大模型算法工程师 - 国际化商业安全
-  地点：上海、北京
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7667867573498415365/detail
-
 - 字节跳动｜行业运营（商业综合体） - 抖音生活服务
   地点：杭州
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7666776166602852661/detail
+
+- 字节跳动｜AI开发工程师 - 抖音研发中台
+  地点：北京
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7664536968654620981/detail
 
 - 字节跳动｜推荐架构工程师 - Data-抖音/直播/电商/剪映
   地点：北京、上海、杭州
@@ -6336,25 +6331,35 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7675718594363410693/detail
 
-- 字节跳动｜视频处理和增强算法工程师 - 音视频技术
-  地点：北京、深圳、上海
+- 字节跳动｜基于多模态大模型的视频分析/理解/画质评估及增强与视频智能编码/表达-音视频技术（上海）
+  地点：上海
   官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7667452760752998661/detail
+  https://jobs.bytedance.com/campus/position/7628573927275022645/detail
+
+- 字节跳动｜大模型算法工程师 - 国际化商业安全
+  地点：上海、北京
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7667867573498415365/detail
 
 - 字节跳动｜AI安全工程师 - 豆包手机助手
   地点：深圳
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7668250605160401157/detail
 
+- 字节跳动｜集团职能招聘 - 人力与管理部
+  地点：北京、上海
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7667385537558628613/detail
+
 - 字节跳动｜AI模型数据运营（日语方向） - TikTok
   地点：上海
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7669643836788885813/detail
 
-- 字节跳动｜集团职能招聘 - 人力与管理部
-  地点：北京、上海
+- 字节跳动｜视频处理和增强算法工程师 - 音视频技术
+  地点：北京、深圳、上海
   官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7667385537558628613/detail
+  https://jobs.bytedance.com/campus/position/7667452760752998661/detail
 
 - 字节跳动｜AI研发工程师（番茄小说） - 抖音研发中台
   地点：北京、深圳
@@ -6411,20 +6416,25 @@ Wind万得：没有新增
   官网届别文字：2027校招
   https://job.xiaohongshu.com/campus/position?positionId=22063
 
-- 字节跳动｜Agent开发工程师 - 抖音
-  地点：深圳、杭州、北京
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7668156130133199109/detail
-
 - 字节跳动｜代码质量Agent开发工程师 - 开发者服务
   地点：北京、上海、深圳
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7667103749781981493/detail
 
+- 字节跳动｜Agent开发工程师 - 抖音
+  地点：深圳、杭州、北京
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7668156130133199109/detail
+
 - 字节跳动｜基于LLM的软件缺陷检测技术的探索和研究-质量技术
   地点：深圳
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7628832403796543749/detail
+
+- 字节跳动｜基于LLM的软件缺陷检测技术的探索和研究-质量技术
+  地点：上海
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7628831582910679301/detail
 
 - 字节跳动｜基于LLM的软件缺陷检测技术的探索和研究-质量技术
   地点：北京
@@ -6435,11 +6445,6 @@ Wind万得：没有新增
   地点：深圳、北京、广州
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7667137498080512261/detail
-
-- 字节跳动｜基于LLM的软件缺陷检测技术的探索和研究-质量技术
-  地点：上海
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7628831582910679301/detail
 
 - 字节跳动｜AI Agent开发工程师 - Data-抖音/直播/电商/剪映
   地点：北京、杭州、上海
@@ -6456,15 +6461,15 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7667896764933998901/detail
 
-- 字节跳动｜搜索算法工程师 - TikTok算法
-  地点：北京、上海、杭州
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7668349808459254069/detail
-
 - 字节跳动｜后端开发工程师 - 中国交易与广告
   地点：北京、深圳、上海
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7667564241175922949/detail
+
+- 字节跳动｜搜索算法工程师 - TikTok算法
+  地点：北京、上海、杭州
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7668349808459254069/detail
 
 - 字节跳动｜基于预训练大模型的端到端生成式搜索技术研究 - TikTok算法
   地点：北京、上海、杭州
@@ -6481,15 +6486,15 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7625971691780884741/detail
 
-- 字节跳动｜抖音多业务场景的大模型训练与应用-抖音直播（北京/上海/深圳/杭州）
-  地点：杭州
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7628081802842327349/detail
-
 - 字节跳动｜广告算法工程师 - 端变现
   地点：北京、上海
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7668232075413145909/detail
+
+- 字节跳动｜抖音多业务场景的大模型训练与应用-抖音直播（北京/上海/深圳/杭州）
+  地点：杭州
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7628081802842327349/detail
 
 - 字节跳动｜搜索大模型算法工程师 - TikTok Shop
   地点：上海、杭州
@@ -6501,20 +6506,15 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7628082393417746693/detail
 
-- 字节跳动｜语音算法评测工程师 - 语音
-  地点：北京
+- 字节跳动｜广告AIGC算法工程师 - 中国交易与广告
+  地点：北京、杭州、上海
   官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7667866107348945157/detail
+  https://jobs.bytedance.com/campus/position/7665173792972556597/detail
 
 - 字节跳动｜AIGC算法工程师 - Commercial AI
   地点：北京、上海、杭州
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7667124780703451397/detail
-
-- 字节跳动｜广告AIGC算法工程师 - 中国交易与广告
-  地点：北京、杭州、上海
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7665173792972556597/detail
 
 - 字节跳动｜AI Agent算法工程师 - TikTok Shop
   地点：上海、北京、杭州
@@ -6531,15 +6531,20 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7669691874189658421/detail
 
+- 字节跳动｜抖音多业务场景的大模型训练与应用-抖音直播（北京/上海/深圳/杭州）
+  地点：深圳
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7628080827906427189/detail
+
 - 字节跳动｜机器学习系统SRE工程师-Seed大模型人才校招
   地点：上海
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7625971361899890997/detail
 
-- 字节跳动｜抖音多业务场景的大模型训练与应用-抖音直播（北京/上海/深圳/杭州）
-  地点：深圳
+- 字节跳动｜语音算法评测工程师 - 语音
+  地点：北京
   官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7628080827906427189/detail
+  https://jobs.bytedance.com/campus/position/7667866107348945157/detail
 
 - 字节跳动｜AIGC前端开发工程师（小云雀Pippit） - 剪映CapCut
   地点：北京、深圳
@@ -6651,15 +6656,15 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7668288077781420341/detail
 
-- 字节跳动｜后端开发工程师（AI方向） - 豆包
-  地点：北京、杭州
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7668325031172802821/detail
-
 - 字节跳动｜网络工程师 - AI算力基础设施
   地点：北京
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7668527393919437061/detail
+
+- 字节跳动｜后端开发工程师（AI方向） - 豆包
+  地点：北京、杭州
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7668325031172802821/detail
 
 - 字节跳动｜IDC运维工程师 - AI算力基础设施
   地点：北京、上海
@@ -6696,16 +6701,6 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7673098669784566069/detail
 
-- 字节跳动｜Dev Agent后端开发工程师 - 开发者服务
-  地点：北京、上海、杭州
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7667095809582926085/detail
-
-- 字节跳动｜全栈开发/测试开发工程师 - TikTok直播
-  地点：北京
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7668574036125157685/detail
-
 - 字节跳动｜国际网络商务 - AI算力基础设施
   地点：北京
   官网届别文字：2027届
@@ -6721,11 +6716,6 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7668314365156378885/detail
 
-- 字节跳动｜AIGC算法工程师 - 国际化广告创意与品牌
-  地点：北京、杭州、上海、深圳
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7667108098062829829/detail
-
 - 字节跳动｜Agent客户端开发工程师（剪映PC） - 剪映CapCut
   地点：深圳、广州
   官网届别文字：2027届
@@ -6736,15 +6726,15 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7668318068746078517/detail
 
+- 字节跳动｜Dev Agent后端开发工程师 - 开发者服务
+  地点：北京、上海、杭州
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7667095809582926085/detail
+
 - 字节跳动｜后端开发工程师（国际化内容社区） - TikTok研发
   地点：上海
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7669704835700803893/detail
-
-- 字节跳动｜AI Agent全栈开发工程师 - 豆包
-  地点：北京
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7668324567166929205/detail
 
 - 字节跳动｜全栈开发/测试开发工程师 - TikTok直播
   地点：深圳
@@ -6756,6 +6746,11 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7673074052210690357/detail
 
+- 字节跳动｜AIGC算法工程师 - 国际化广告创意与品牌
+  地点：北京、杭州、上海、深圳
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7667108098062829829/detail
+
 - 字节跳动｜AI全栈开发工程师 - 抖音音乐
   地点：北京、上海
   官网届别文字：2027届
@@ -6765,6 +6760,11 @@ Wind万得：没有新增
   地点：北京、杭州
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7668282271810242821/detail
+
+- 字节跳动｜AI Agent全栈开发工程师 - 豆包
+  地点：北京
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7668324567166929205/detail
 
 - 字节跳动｜AI Agent开发工程师（安全与合规） - 剪映CapCut
   地点：深圳、广州
@@ -6780,6 +6780,11 @@ Wind万得：没有新增
   地点：北京
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7685594646511077637/detail
+
+- 字节跳动｜全栈开发/测试开发工程师 - TikTok直播
+  地点：北京
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7668574036125157685/detail
 
 - 字节跳动｜AI Agent开发工程师 - Gauth
   地点：北京
@@ -6871,10 +6876,10 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7695612878254311733/detail
 
-- 字节跳动｜Agent后端开发工程师 - Aime
+- 字节跳动｜算法研发工程师 - PICO
   地点：北京
   官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7698398285996738821/detail
+  https://jobs.bytedance.com/campus/position/7672338121601763589/detail
 
 - 字节跳动｜多模态搜索算法工程师 - 搜索
   地点：北京、杭州
@@ -6886,10 +6891,10 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7688927260711913733/detail
 
-- 字节跳动｜算法研发工程师 - PICO
+- 字节跳动｜Agent后端开发工程师 - Aime
   地点：北京
   官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7672338121601763589/detail
+  https://jobs.bytedance.com/campus/position/7698398285996738821/detail
 
 - 字节跳动｜AI OS音频系统工程师 - 豆包手机助手
   地点：北京
@@ -6900,11 +6905,6 @@ Wind万得：没有新增
   地点：北京
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7668254922715351301/detail
-
-- 字节跳动｜Camera效果开发工程师 - 移动OS
-  地点：深圳、北京
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7667150516916586805/detail
 
 - 字节跳动｜AI算法工程师 - 移动OS
   地点：北京
@@ -6931,6 +6931,11 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7669439289629247749/detail
 
+- 字节跳动｜Camera效果开发工程师 - 移动OS
+  地点：深圳、北京
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7667150516916586805/detail
+
 - 字节跳动｜AIG3D算法工程师 - 音视频技术
   地点：北京、上海、深圳、杭州
   官网届别文字：2027届
@@ -6941,15 +6946,15 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7678643185066477829/detail
 
-- 字节跳动｜空间计算图形引擎开发工程师 - 移动OS
-  地点：上海、广州
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7667864269756582197/detail
-
 - 字节跳动｜3D视觉算法工程师 - 音视频技术
   地点：北京、杭州、上海
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7665348886480554245/detail
+
+- 字节跳动｜空间计算图形引擎开发工程师 - 移动OS
+  地点：上海、广州
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7667864269756582197/detail
 
 - 字节跳动｜Wi-Fi软件工程师 - 移动OS
   地点：北京
@@ -7022,6 +7027,11 @@ Wind万得：没有新增
   https://job.xiaohongshu.com/campus/position?positionId=21868
 
 - 字节跳动｜Agent研发工程师 - 抖音
+  地点：上海
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7667534821039982853/detail
+
+- 字节跳动｜Agent研发工程师 - 抖音
   地点：北京
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7667174318011484469/detail
@@ -7036,6 +7046,11 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7686811043167324469/detail
 
+- 字节跳动｜后端开发工程师 - 中国交易与广告
+  地点：深圳
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7669684366838171957/detail
+
 - 字节跳动｜客户端开发工程师（AI全栈方向） - 抖音音乐
   地点：北京、上海
   官网届别文字：2027届
@@ -7045,11 +7060,6 @@ Wind万得：没有新增
   地点：北京、上海、杭州
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7667050005419428101/detail
-
-- 字节跳动｜后端开发工程师 - 中国交易与广告
-  地点：深圳
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7669684366838171957/detail
 
 - 字节跳动｜后端开发工程师 - 中国交易与广告
   地点：上海
@@ -7071,25 +7081,10 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7686449876511279413/detail
 
-- 字节跳动｜Agent研发工程师 - 抖音
-  地点：上海
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7667534821039982853/detail
-
 - 字节跳动｜多模态算法工程师 - 抖音
   地点：杭州、深圳、上海
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7667897821824551221/detail
-
-- 字节跳动｜Agent研发工程师 - 抖音
-  地点：杭州
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7667535843305130293/detail
-
-- 字节跳动｜大模型算法工程师 - 中国交易与广告
-  地点：北京、上海
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7667124898678900997/detail
 
 - 字节跳动｜后端开发工程师 - 中国交易与广告
   地点：北京
@@ -7101,15 +7096,20 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7668521542770723077/detail
 
+- 字节跳动｜后端开发工程师（增长） - 番茄小说/红果短剧/番茄畅听
+  地点：北京、上海、深圳
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7664522825797323061/detail
+
 - 字节跳动｜大前端开发工程师 - 番茄小说/红果短剧/番茄畅听
   地点：上海
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7667459984777300229/detail
 
-- 字节跳动｜后端开发工程师（增长） - 番茄小说/红果短剧/番茄畅听
-  地点：北京、上海、深圳
+- 字节跳动｜大模型算法工程师 - 中国交易与广告
+  地点：北京、上海
   官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7664522825797323061/detail
+  https://jobs.bytedance.com/campus/position/7667124898678900997/detail
 
 - 字节跳动｜AI全栈开发工程师 - 中国交易与广告
   地点：北京
@@ -7130,6 +7130,11 @@ Wind万得：没有新增
   地点：杭州、上海
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7669686942389881093/detail
+
+- 字节跳动｜Agent研发工程师 - 抖音
+  地点：杭州
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7667535843305130293/detail
 
 - 字节跳动｜大前端开发工程师 - 番茄小说/红果短剧/番茄畅听
   地点：北京
@@ -7191,15 +7196,15 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7670013868019009845/detail
 
-- 字节跳动｜算法大模型评测开发工程师（抖音搜索） - 抖音研发中台
-  地点：北京
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7664602088575584565/detail
-
 - 字节跳动｜Agent开发工程师 - 集团信息系统
   地点：深圳、上海
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7678589759266081077/detail
+
+- 字节跳动｜算法大模型评测开发工程师（抖音搜索） - 抖音研发中台
+  地点：北京
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7664602088575584565/detail
 
 - 字节跳动｜行业运营（互动娱乐） - 商业化
   地点：广州
@@ -7246,25 +7251,30 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7670465951632312629/detail
 
-- 字节跳动｜算法工程师 - 集团信息系统
+- 字节跳动｜AI算法工程师 - 集团信息系统
   地点：深圳、上海
   官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7669626764651694341/detail
+  https://jobs.bytedance.com/campus/position/7668149282316585221/detail
 
 - 字节跳动｜算法大模型评测工程师（抖音算法质量） - 抖音研发中台
   地点：北京、杭州、上海
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7664994821593483573/detail
 
+- 字节跳动｜算法工程师 - 集团信息系统
+  地点：深圳、上海
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7669626764651694341/detail
+
 - 字节跳动｜AI测试开发工程师 - 抖音研发中台
   地点：北京、深圳
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7664812227273066757/detail
 
-- 字节跳动｜AI算法工程师 - 集团信息系统
-  地点：深圳、上海
+- 字节跳动｜AI数据运营（生态方向） - TikTok
+  地点：上海
   官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7668149282316585221/detail
+  https://jobs.bytedance.com/campus/position/7670571088346433845/detail
 
 - 字节跳动｜AI测试开发工程师 - 数据平台
   地点：北京、上海
@@ -7285,11 +7295,6 @@ Wind万得：没有新增
   地点：北京
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7665593225248819461/detail
-
-- 字节跳动｜AI数据运营（生态方向） - TikTok
-  地点：上海
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7670571088346433845/detail
 
 - 字节跳动｜安全研发工程师（AI Agent安全方向） - 安全与风控
   地点：杭州
@@ -7331,30 +7336,30 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7670129595102071045/detail
 
-- 字节跳动｜AI Agent研发工程师 - 番茄小说/红果短剧/番茄畅听
-  地点：上海
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7667030890266380549/detail
-
 - 字节跳动｜创作者增长运营 - 体验与服务
   地点：北京
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7670127830298757429/detail
 
-- 字节跳动｜后端开发工程师 - 豆包
-  地点：北京、上海
+- 字节跳动｜AI Agent研发工程师 - 番茄小说/红果短剧/番茄畅听
+  地点：上海
   官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7669649007745075509/detail
+  https://jobs.bytedance.com/campus/position/7667030890266380549/detail
+
+- 字节跳动｜厂牌运营 - 红果短剧
+  地点：北京
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7669678327510698293/detail
 
 - 字节跳动｜多模态应用算法工程师（即梦AI） - 剪映CapCut
   地点：深圳、北京、广州
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7672774472748206389/detail
 
-- 字节跳动｜厂牌运营 - 红果短剧
-  地点：北京
+- 字节跳动｜后端开发工程师 - 豆包
+  地点：北京、上海
   官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7669678327510698293/detail
+  https://jobs.bytedance.com/campus/position/7669649007745075509/detail
 
 - 字节跳动｜AI数据运营（PGC方向） - TikTok
   地点：上海
@@ -7456,35 +7461,25 @@ Wind万得：没有新增
   官网届别文字：2027校招
   https://job.xiaohongshu.com/campus/position?positionId=22016
 
-- 字节跳动｜RTC网络后端开发工程师 - 音视频技术
-  地点：上海
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7664642260550322485/detail
-
 - 字节跳动｜后端开发工程师（PGC生态与平台） - TikTok研发
   地点：上海
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7669431982532086069/detail
+
+- 字节跳动｜RTC网络后端开发工程师 - 音视频技术
+  地点：上海
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7664642260550322485/detail
 
 - 字节跳动｜AI全栈开发工程师 - 火山引擎
   地点：北京、上海、深圳、杭州
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7668198999834364165/detail
 
-- 字节跳动｜算法工程师 - 今日头条
-  地点：北京、上海、杭州
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7667783602995005749/detail
-
 - 字节跳动｜前端开发工程师（用户增长） - TikTok研发
   地点：上海
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7667112329872804149/detail
-
-- 字节跳动｜系统固件验证工程师（存算与AI） - 芯片研发
-  地点：上海
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7694578111308171525/detail
 
 - 字节跳动｜后端开发工程师（隐私安全） - TikTok研发
   地点：上海、北京
@@ -7516,11 +7511,6 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7668623234049018117/detail
 
-- 字节跳动｜短剧内容安全策略 - 内容质量与数据服务平台
-  地点：北京
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7687455038013425973/detail
-
 - 字节跳动｜算法工程师（大模型应用防火墙方向） - 安全与风控
   地点：深圳
   官网届别文字：2027届
@@ -7530,6 +7520,11 @@ Wind万得：没有新增
   地点：上海、北京
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7670917348161767733/detail
+
+- 字节跳动｜短剧内容安全策略 - 内容质量与数据服务平台
+  地点：北京
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7687455038013425973/detail
 
 - 字节跳动｜企业文化与雇主品牌 - 人力与管理部
   地点：北京、上海
@@ -7561,6 +7556,11 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7665349882761693493/detail
 
+- 字节跳动｜系统固件验证工程师（存算与AI） - 芯片研发
+  地点：上海
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7694578111308171525/detail
+
 - 字节跳动｜算法工程师（数据湖基础设施与数据分析方向） - Seed MaaS
   地点：北京
   官网届别文字：2027届
@@ -7575,6 +7575,11 @@ Wind万得：没有新增
   地点：北京、上海
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7667844414942611717/detail
+
+- 字节跳动｜算法工程师 - 今日头条
+  地点：北京、上海、杭州
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7667783602995005749/detail
 
 - 字节跳动｜全栈开发工程师（泛架构） - TikTok研发
   地点：上海
@@ -7601,30 +7606,35 @@ Wind万得：没有新增
   官网届别文字：2027校招
   https://job.xiaohongshu.com/campus/position?positionId=22157
 
-- 字节跳动｜创新增长营销经理 - 抖音
-  地点：北京
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7667935633641441589/detail
-
 - 字节跳动｜直播推荐算法工程师 - 中国交易与广告
   地点：北京、上海、深圳
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7696053939258755381/detail
 
-- 字节跳动｜后端开发工程师 - 中国交易与广告
-  地点：北京、上海
+- 字节跳动｜创新增长营销经理 - 抖音
+  地点：北京
   官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7662727347221285173/detail
+  https://jobs.bytedance.com/campus/position/7667935633641441589/detail
 
 - 字节跳动｜客户端开发工程师 - 番茄小说/红果短剧/番茄畅听
   地点：深圳、广州
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7664527184216951093/detail
 
+- 字节跳动｜客户端开发工程师 - 番茄小说/红果短剧/番茄畅听
+  地点：北京、上海
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7664528817566615861/detail
+
 - 字节跳动｜后端开发工程师 - 中国交易与广告
   地点：杭州、上海
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7669684180821346613/detail
+
+- 字节跳动｜后端开发工程师 - 中国交易与广告
+  地点：北京、上海
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7662727347221285173/detail
 
 - 字节跳动｜后端开发工程师 - 中国交易与广告
   地点：北京、上海、杭州
@@ -7650,11 +7660,6 @@ Wind万得：没有新增
   地点：上海、北京
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7670573605801019701/detail
-
-- 字节跳动｜客户端开发工程师 - 番茄小说/红果短剧/番茄畅听
-  地点：北京、上海
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7664528817566615861/detail
 
 - 字节跳动｜后端开发工程师 - 中国交易与广告
   地点：北京
@@ -7711,15 +7716,15 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7670544380457584949/detail
 
-- 字节跳动｜广告模型算法工程师 - Commercial AI
-  地点：北京、上海、杭州
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7667090366638295349/detail
-
 - 字节跳动｜云网络SRE - AI算力基础设施
   地点：北京、杭州、上海
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7667096139565189381/detail
+
+- 字节跳动｜广告模型算法工程师 - Commercial AI
+  地点：北京、上海、杭州
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7667090366638295349/detail
 
 - 字节跳动｜企业服务BP - Corporate Services
   地点：北京
@@ -7811,20 +7816,20 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7667097616880404741/detail
 
-- 字节跳动｜Agent后端开发工程师 - 集团信息系统
-  地点：北京、上海、杭州
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7668351902195009845/detail
-
 - 字节跳动｜大客户销售（互动娱乐） - 商业化
   地点：上海、广州
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7669689412078405941/detail
 
-- 字节跳动｜AI Agent研发工程师（客服方向） - 火山引擎
-  地点：北京、上海、深圳
+- 字节跳动｜Agent后端开发工程师 - 集团信息系统
+  地点：北京、上海、杭州
   官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7668200707203303733/detail
+  https://jobs.bytedance.com/campus/position/7668351902195009845/detail
+
+- 字节跳动｜大模型算法工程师 - TikTok Shop
+  地点：北京、上海、杭州
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7667876761523489077/detail
 
 - 字节跳动｜智能对话大模型算法工程师 - TikTok Shop
   地点：上海、杭州、北京
@@ -7836,10 +7841,10 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7698666057804089653/detail
 
-- 字节跳动｜大模型算法工程师 - TikTok Shop
-  地点：北京、上海、杭州
+- 字节跳动｜AI Agent研发工程师（客服方向） - 火山引擎
+  地点：北京、上海、深圳
   官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7667876761523489077/detail
+  https://jobs.bytedance.com/campus/position/7668200707203303733/detail
 
 - 字节跳动｜广告场景下的生成式搜广推大模型技术研究-国际化搜索广告（北京/上海/杭州）
   地点：北京
@@ -7866,35 +7871,35 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7668281414239947013/detail
 
-- 字节跳动｜大模型工程师（AI4SE方向） - 抖音AI
-  地点：北京
+- 字节跳动｜推理优化工程师 - 抖音直播
+  地点：北京、深圳
   官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7665612044858558773/detail
-
-- 字节跳动｜大客户销售（时尚婴宠） - 商业化
-  地点：北京、上海、广州、杭州
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7669689677919504645/detail
-
-- 字节跳动｜全栈开发工程师 - 抖音AI
-  地点：北京
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7665614487081601285/detail
-
-- 字节跳动｜多模态理解生成算法工程师 - 剪映CapCut
-  地点：深圳、北京、杭州
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7668514037230995717/detail
+  https://jobs.bytedance.com/campus/position/7669705874123262213/detail
 
 - 字节跳动｜大模型算法工程师（AI4SE方向） - 抖音AI
   地点：北京
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7665609841746708789/detail
 
-- 字节跳动｜大客户销售（生活居家） - 商业化
-  地点：广州、上海
+- 字节跳动｜大模型工程师（AI4SE方向） - 抖音AI
+  地点：北京
   官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7669689543863748917/detail
+  https://jobs.bytedance.com/campus/position/7665612044858558773/detail
+
+- 字节跳动｜全栈开发工程师 - 抖音AI
+  地点：北京
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7665614487081601285/detail
+
+- 字节跳动｜大客户销售（时尚婴宠） - 商业化
+  地点：北京、上海、广州、杭州
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7669689677919504645/detail
+
+- 字节跳动｜多模态理解生成算法工程师 - 剪映CapCut
+  地点：深圳、北京、杭州
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7668514037230995717/detail
 
 - 字节跳动｜云与AI咨询销售（汽车行业线） - 火山引擎
   地点：北京、上海
@@ -7906,30 +7911,25 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7669691358501865733/detail
 
-- 字节跳动｜Agentic AI算法工程师（电商） - 风控
-  地点：杭州、北京、上海
+- 字节跳动｜云与AI咨询销售（汽车行业线） - 火山引擎
+  地点：北京、上海
   官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7668638472237238581/detail
+  https://jobs.bytedance.com/campus/position/7694611254162524469/detail
 
 - 字节跳动｜账号运营（虚拟演员角色） - 红果短剧
   地点：北京
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7670414313836906805/detail
 
-- 字节跳动｜云与AI咨询销售（汽车行业线） - 火山引擎
-  地点：北京、上海
+- 字节跳动｜Agentic AI算法工程师（电商） - 风控
+  地点：杭州、北京、上海
   官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7694611254162524469/detail
+  https://jobs.bytedance.com/campus/position/7668638472237238581/detail
 
 - 字节跳动｜测试开发工程师 - 中国交易与广告
   地点：上海、北京、成都、杭州
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7667559991893936437/detail
-
-- 字节跳动｜大客户销售（时尚婴宠） - 商业化
-  地点：上海、广州、杭州
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7669689830837684485/detail
 
 - 字节跳动｜面向大模型与AI Agent的AI云原生基础设施关键技术研究-数据库（北京/深圳/杭州/成都）
   地点：北京
@@ -7946,10 +7946,20 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7667917042193189173/detail
 
+- 字节跳动｜大客户销售（生活居家） - 商业化
+  地点：广州、上海
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7669689543863748917/detail
+
 - 字节跳动｜Agent开发工程师 - 小荷健康
   地点：北京
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7665597568441534773/detail
+
+- 字节跳动｜大客户销售（时尚婴宠） - 商业化
+  地点：上海、广州、杭州
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7669689830837684485/detail
 
 - 字节跳动｜多模态大模型算法工程师 - TikTok Shop
   地点：上海、北京
@@ -7961,20 +7971,15 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7664603957314226485/detail
 
-- 字节跳动｜测试工程师（评测方向） - 集团信息系统
-  地点：北京
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7669677571342354693/detail
-
 - 字节跳动｜Agent开发工程师 - 抖音AI
   地点：北京
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7665614511443560709/detail
 
-- 字节跳动｜推理优化工程师 - 抖音直播
-  地点：北京、深圳
+- 字节跳动｜测试工程师（评测方向） - 集团信息系统
+  地点：北京
   官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7669705874123262213/detail
+  https://jobs.bytedance.com/campus/position/7669677571342354693/detail
 
 - 字节跳动｜大模型数据策略与生产负责人 - AI数据与安全
   地点：北京
@@ -8086,25 +8091,25 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7669838697129314565/detail
 
-- 字节跳动｜创作者/公会运营（中亚） - TikTok直播
-  地点：北京
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7715313483537680693/detail
-
 - 字节跳动｜营收活动运营 - 抖音直播
   地点：深圳、北京
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7667938305854671157/detail
 
-- 字节跳动｜AI全栈开发工程师（供应链平台） - AI算力基础设施
-  地点：北京、杭州
+- 字节跳动｜创作者/公会运营（中亚） - TikTok直播
+  地点：北京
   官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7667825146228508933/detail
+  https://jobs.bytedance.com/campus/position/7715313483537680693/detail
 
 - 字节跳动｜存算研发工程师（算法方向/存算与AI） - 芯片研发
   地点：北京、上海、杭州
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7694628710827067653/detail
+
+- 字节跳动｜AI全栈开发工程师（供应链平台） - AI算力基础设施
+  地点：北京、杭州
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7667825146228508933/detail
 
 - 字节跳动｜稳定性Agent工程师 - 国际支付
   地点：深圳、杭州
@@ -8121,10 +8126,10 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7664986569519008053/detail
 
-- 字节跳动｜AI全栈开发工程师（直播营收） - 抖音直播
-  地点：北京、深圳、杭州
+- 字节跳动｜后端开发工程师（网络） - AI算力基础设施
+  地点：北京、深圳、杭州、上海、成都
   官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7668641333339719941/detail
+  https://jobs.bytedance.com/campus/position/7668515843219163445/detail
 
 - 字节跳动｜大模型安全训练 - 内容质量与数据服务平台
   地点：成都
@@ -8136,10 +8141,10 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7665695377073031429/detail
 
-- 字节跳动｜后端开发工程师（网络） - AI算力基础设施
-  地点：北京、深圳、杭州、上海、成都
+- 字节跳动｜AI全栈开发工程师（直播营收） - 抖音直播
+  地点：北京、深圳、杭州
   官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7668515843219163445/detail
+  https://jobs.bytedance.com/campus/position/7668641333339719941/detail
 
 - 字节跳动｜后端开发工程师 - 音视频技术
   地点：北京、上海
@@ -8202,24 +8207,24 @@ Wind万得：没有新增
   https://jobs.bytedance.com/campus/position/7667038612056197381/detail
 
 - 字节跳动｜AI全栈工程师（广告业务） - 中国交易与广告
-  地点：杭州
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7664850115949562165/detail
-
-- 字节跳动｜AI全栈工程师（广告业务） - 中国交易与广告
-  地点：北京
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7663331444258179333/detail
-
-- 字节跳动｜AI全栈工程师（广告业务） - 中国交易与广告
   地点：上海
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7664849986345568565/detail
+
+- 字节跳动｜AI全栈工程师（广告业务） - 中国交易与广告
+  地点：杭州
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7664850115949562165/detail
 
 - 字节跳动｜客户端开发工程师 - Cross Platform
   地点：深圳、上海、杭州
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7667967027332811013/detail
+
+- 字节跳动｜AI全栈工程师（广告业务） - 中国交易与广告
+  地点：北京
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7663331444258179333/detail
 
 - 字节跳动｜跨端开发工程师 - 番茄小说/红果短剧/番茄畅听
   地点：北京、上海
@@ -8271,15 +8276,15 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7671186667999103237/detail
 
-- 字节跳动｜生态内容研判运营 - TikTok
-  地点：上海
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7670575044343367941/detail
-
 - 字节跳动｜Linux开发工程师 - 移动OS
   地点：北京
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7667155077568841989/detail
+
+- 字节跳动｜生态内容研判运营 - TikTok
+  地点：上海
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7670575044343367941/detail
 
 - 字节跳动｜合规运营 - 国际支付
   地点：上海
@@ -8331,30 +8336,35 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7666763144032930053/detail
 
-- 字节跳动｜质量效能开发工程师 - AI算力基础设施
-  地点：成都、西安
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7668524368616540421/detail
-
 - 字节跳动｜公有云机器学习系统调度研发工程师 - 火山方舟
   地点：杭州、北京、上海
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7669709917540141317/detail
 
-- 字节跳动｜Agent开发工程师 - 集团信息系统
-  地点：深圳、上海、广州
+- 字节跳动｜质量效能开发工程师 - AI算力基础设施
+  地点：成都、西安
   官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7668147008355830069/detail
+  https://jobs.bytedance.com/campus/position/7668524368616540421/detail
 
 - 字节跳动｜大客户销售（交通工具与汽车服务） - 抖音生活服务
   地点：北京、上海、广州、成都、杭州、深圳
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7666759922750900533/detail
 
+- 字节跳动｜大客户销售（商业综合体） - 抖音生活服务
+  地点：上海、广州、杭州、北京、成都
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7666763735805561141/detail
+
 - 字节跳动｜运维开发工程师 - Data-抖音/直播/电商/剪映
   地点：北京、上海
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7665713568511314229/detail
+
+- 字节跳动｜Agent开发工程师 - 集团信息系统
+  地点：深圳、上海、广州
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7668147008355830069/detail
 
 - 字节跳动｜大客户销售（休闲娱乐） - 抖音生活服务
   地点：北京、上海、广州、成都、杭州
@@ -8366,10 +8376,10 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7703468775636502789/detail
 
-- 字节跳动｜大客户销售（商业综合体） - 抖音生活服务
-  地点：上海、广州、杭州、北京、成都
+- 字节跳动｜ESOP后端开发工程师 - 集团信息系统
+  地点：北京
   官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7666763735805561141/detail
+  https://jobs.bytedance.com/campus/position/7668240577201473845/detail
 
 - 字节跳动｜大客户销售（游玩行业） - 抖音生活服务
   地点：太原
@@ -8386,16 +8396,6 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7687461679454947637/detail
 
-- 字节跳动｜大客户销售（游玩行业-酒店集团） - 抖音生活服务
-  地点：上海、北京
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7668226002470258949/detail
-
-- 字节跳动｜ESOP后端开发工程师 - 集团信息系统
-  地点：北京
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7668240577201473845/detail
-
 - 字节跳动｜大客户销售（游玩行业） - 抖音生活服务
   地点：郑州
   官网届别文字：2027届
@@ -8406,25 +8406,35 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7698996408926931205/detail
 
-- 字节跳动｜财报核算后端开发工程师 - 集团信息系统
-  地点：杭州
+- 字节跳动｜大客户销售（游玩行业-酒店集团） - 抖音生活服务
+  地点：上海、北京
   官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7668164424736213253/detail
-
-- 字节跳动｜大客户销售（游玩行业） - 抖音生活服务
-  地点：西安
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7687460003879487797/detail
+  https://jobs.bytedance.com/campus/position/7668226002470258949/detail
 
 - 字节跳动｜后端开发工程师（数据引擎） - 集团信息系统
   地点：深圳
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7671137275039713541/detail
 
+- 字节跳动｜财报核算后端开发工程师 - 集团信息系统
+  地点：杭州
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7668164424736213253/detail
+
 - 字节跳动｜大客户销售（丽人） - 抖音生活服务
   地点：北京、上海、广州、成都、杭州
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7666765797079157045/detail
+
+- 字节跳动｜大客户销售（游玩行业） - 抖音生活服务
+  地点：西安
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7687460003879487797/detail
+
+- 字节跳动｜后端开发工程师（CoreHR方向） - 集团信息系统
+  地点：北京、广州、成都、杭州
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7668233279846730037/detail
 
 - 字节跳动｜内容理解多模态大模型算法工程师 - TikTok Shop
   地点：上海、北京
@@ -8441,20 +8451,15 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7668225795955788037/detail
 
-- 字节跳动｜后端开发工程师（CoreHR方向） - 集团信息系统
-  地点：北京、广州、成都、杭州
+- 字节跳动｜后端开发工程师（结算方向） - 集团信息系统
+  地点：上海
   官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7668233279846730037/detail
+  https://jobs.bytedance.com/campus/position/7672341950179739957/detail
 
 - 字节跳动｜策略运营 - 抖音生活服务
   地点：上海、北京
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7668574691846031669/detail
-
-- 字节跳动｜后端开发工程师（结算方向） - 集团信息系统
-  地点：上海
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7672341950179739957/detail
 
 - 字节跳动｜大客户销售（旅行社及交通） - 抖音生活服务
   地点：北京、广州、成都
@@ -8471,6 +8476,11 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7665719291404126469/detail
 
+- 字节跳动｜推荐大模型算法工程师 - TikTok Shop
+  地点：上海、北京、杭州
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7667817009817159941/detail
+
 - 字节跳动｜AI/大模型网络研发工程师 - AI算力基础设施
   地点：北京、杭州
   官网届别文字：2027届
@@ -8481,20 +8491,15 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7667579581055043893/detail
 
-- 字节跳动｜推荐大模型算法工程师 - TikTok Shop
-  地点：上海、北京、杭州
+- 字节跳动｜用户运营（粉丝运营） - 红果短剧
+  地点：北京
   官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7667817009817159941/detail
+  https://jobs.bytedance.com/campus/position/7669678684211169589/detail
 
 - 字节跳动｜后端开发工程师（People） - 集团信息系统
   地点：成都、北京、上海、杭州
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7680226382991001909/detail
-
-- 字节跳动｜用户运营（粉丝运营） - 红果短剧
-  地点：北京
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7669678684211169589/detail
 
 - 字节跳动｜Agent开发工程师（AI-基础能力） - 集团信息系统
   地点：深圳
@@ -8511,20 +8516,30 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7668332388620454149/detail
 
-- 字节跳动｜大模型训练与推理优化工程师 - TikTok内容安全平台
-  地点：北京、上海
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7669269578582624517/detail
-
 - 字节跳动｜算法工程师 - 国际化内容与服务广告
   地点：北京、上海
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7667088263216105781/detail
 
+- 字节跳动｜大模型训练与推理优化工程师 - TikTok内容安全平台
+  地点：北京、上海
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7669269578582624517/detail
+
+- 字节跳动｜AI全栈开发工程师 - 抖音研发
+  地点：北京、杭州、上海
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7670480058276137269/detail
+
 - 字节跳动｜Workflow后端开发工程师 - 集团信息系统
   地点：北京、成都
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7668235602924931333/detail
+
+- 字节跳动｜LLM Infra工程师 - Data-抖音/直播/电商/剪映
+  地点：北京、上海、杭州、深圳
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7678911812435544373/detail
 
 - 字节跳动｜AI搜索算法工程师 - TikTok Shop
   地点：上海、杭州
@@ -8536,30 +8551,20 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7668241780035242293/detail
 
-- 字节跳动｜AI全栈开发工程师 - 抖音研发
-  地点：北京、杭州、上海
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7670480058276137269/detail
-
-- 字节跳动｜LLM Infra工程师 - Data-抖音/直播/电商/剪映
-  地点：北京、上海、杭州、深圳
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7678911812435544373/detail
-
 - 字节跳动｜后端开发工程师（财务系统） - 集团信息系统
   地点：杭州、上海、深圳、北京、成都、广州
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7669674046561437957/detail
 
-- 字节跳动｜后端开发工程师 - 集团信息系统
-  地点：杭州
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7669625622654077237/detail
-
 - 字节跳动｜前端开发工程师（AI方向） - Cross Platform
   地点：杭州
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7667968435116919045/detail
+
+- 字节跳动｜后端开发工程师 - 集团信息系统
+  地点：杭州
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7669625622654077237/detail
 
 - 字节跳动｜C&B后端开发工程师 - 集团信息系统
   地点：杭州、广州
@@ -8802,6 +8807,11 @@ Wind万得：没有新增
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4531538373
 
 - 字节跳动｜AI搜索Agent算法工程师-Seed大模型人才校招
+  地点：北京
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7622891592143096117/detail
+
+- 字节跳动｜AI搜索Agent算法工程师-Seed大模型人才校招
   地点：上海
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7622891560695793973/detail
@@ -8810,11 +8820,6 @@ Wind万得：没有新增
   地点：北京
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7665612933640374581/detail
-
-- 字节跳动｜AI搜索Agent算法工程师-Seed大模型人才校招
-  地点：北京
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7622891592143096117/detail
 
 - 字节跳动｜UIUX设计师 - PICO
   地点：北京
@@ -8826,15 +8831,15 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7690848761963874565/detail
 
-- 字节跳动｜国际直播大模型算法工程师（基础业务） - TikTok研发
-  地点：北京
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7666012400843950389/detail
-
 - 字节跳动｜安卓工程师 - 国际支付
   地点：上海、北京
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7670143600987261237/detail
+
+- 字节跳动｜国际直播大模型算法工程师（基础业务） - TikTok研发
+  地点：北京
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7666012400843950389/detail
 
 - 字节跳动｜国际直播前端开发工程师（消费方向） - TikTok研发
   地点：北京
@@ -8887,6 +8892,11 @@ Wind万得：没有新增
   https://jobs.bytedance.com/campus/position/7664908981027244341/detail
 
 - 字节跳动｜AI全栈开发工程师（电商/前后端） - 中国交易与广告
+  地点：北京
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7665964918622308661/detail
+
+- 字节跳动｜AI全栈开发工程师（电商/前后端） - 中国交易与广告
   地点：杭州
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7665967242873784629/detail
@@ -8895,11 +8905,6 @@ Wind万得：没有新增
   地点：成都
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7665971096596072709/detail
-
-- 字节跳动｜AI全栈开发工程师（电商/前后端） - 中国交易与广告
-  地点：北京
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7665964918622308661/detail
 
 - 字节跳动｜全栈开发工程师（生活服务商业平台） - 中国交易与广告
   地点：杭州、北京、上海
@@ -9031,15 +9036,15 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7670915245922208053/detail
 
-- 字节跳动｜云安全SRE工程师 - 安全与风控
-  地点：北京、深圳
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7667526996566280501/detail
-
 - 字节跳动｜智能体安全攻防工程师 - 安全与风控
   地点：北京、深圳
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7668599371989010693/detail
+
+- 字节跳动｜云安全SRE工程师 - 安全与风控
+  地点：北京、深圳
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7667526996566280501/detail
 
 - 字节跳动｜AI助手&输入法安卓开发工程师 - 移动OS
   地点：上海
@@ -9111,15 +9116,15 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7668261983750752565/detail
 
-- 字节跳动｜交换机软件开发工程师 - AI算力基础设施
-  地点：北京、深圳、杭州
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7668528921190091013/detail
-
 - 字节跳动｜搜索大模型训练/推理工程师 - 搜索架构
   地点：北京、杭州、上海
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7664518280353138949/detail
+
+- 字节跳动｜交换机软件开发工程师 - AI算力基础设施
+  地点：北京、深圳、杭州
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7668528921190091013/detail
 
 - 字节跳动｜多模态大模型算法工程师 - TikTok内容安全算法
   地点：北京
@@ -9131,15 +9136,15 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7664541459256903941/detail
 
-- 字节跳动｜系统软件工程师 - AI算力基础设施
-  地点：上海、北京、深圳、杭州
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7662965849647089925/detail
-
 - 字节跳动｜云网络开发工程师 - AI算力基础设施
   地点：北京、深圳、杭州、上海、成都
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7669623224632838405/detail
+
+- 字节跳动｜系统软件工程师 - AI算力基础设施
+  地点：上海、北京、深圳、杭州
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7662965849647089925/detail
 
 - 字节跳动｜图像评测工程师 - 抖音
   地点：深圳
@@ -9236,15 +9241,15 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7628565829302765877/detail
 
-- 字节跳动｜文化策略与机制 - 人力与管理部
-  地点：北京
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7700962728300693765/detail
-
 - 字节跳动｜房产规划PMO - Corporate Services
   地点：北京、上海
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7698218421880850741/detail
+
+- 字节跳动｜文化策略与机制 - 人力与管理部
+  地点：北京
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7700962728300693765/detail
 
 - 字节跳动｜大模型算法研究员 - Seed MaaS
   地点：北京、深圳
@@ -9336,6 +9341,11 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7670820522356427013/detail
 
+- 字节跳动｜基础技术AI原生后端开发工程师 - AI算力基础设施
+  地点：杭州
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7665329177879103749/detail
+
 - 字节跳动｜AI Agent研发工程师 - 火山引擎
   地点：北京、上海
   官网届别文字：2027届
@@ -9346,20 +9356,15 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7667098583514024245/detail
 
-- 字节跳动｜AI工程师（智能安全） - 安全与风控
-  地点：北京、杭州
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7668317241358174469/detail
-
 - 字节跳动｜安全研发工程师（AI for代码分析） - 安全与风控
   地点：杭州、深圳
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7668301513408841989/detail
 
-- 字节跳动｜基础技术AI原生后端开发工程师 - AI算力基础设施
-  地点：杭州
+- 字节跳动｜后端研发工程师 - AI算力基础设施
+  地点：北京、杭州、成都
   官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7665329177879103749/detail
+  https://jobs.bytedance.com/campus/position/7668238560618678533/detail
 
 - 字节跳动｜大模型训练推理平台开发工程师 - 智能创作
   地点：北京、上海、深圳、广州
@@ -9371,11 +9376,6 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7694136306792548613/detail
 
-- 字节跳动｜后端研发工程师 - AI算力基础设施
-  地点：北京、杭州、成都
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7668238560618678533/detail
-
 - 字节跳动｜供应链商务管理专员 - AI算力基础设施
   地点：北京
   官网届别文字：2027届
@@ -9385,11 +9385,6 @@ Wind万得：没有新增
   地点：深圳
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7628626095052687621/detail
-
-- 字节跳动｜算法开发工程师（AI面试方向） - 集团信息系统
-  地点：北京
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7669685493646657845/detail
 
 - 字节跳动｜算法工程师（Hiring Agent方向） - 集团信息系统
   地点：北京
@@ -9401,65 +9396,70 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7667860951622158597/detail
 
-- 字节跳动｜漏洞运营工程师 - 安全与风控
-  地点：杭州、北京
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7673073981364111669/detail
-
 - 字节跳动｜内容设计师 - TikTok设计
   地点：上海、北京
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7667499307406608693/detail
-
-- 字节跳动｜语音与音频大模型算法工程师 - 抖音
-  地点：上海、深圳、北京、杭州
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7667575829174405429/detail
-
-- 字节跳动｜大模型应用算法研究员 - 小荷健康
-  地点：北京
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7665627604036552965/detail
-
-- 字节跳动｜Agent基础系统研发工程师 - 火山方舟
-  地点：上海、北京、杭州、深圳
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7669725958044518661/detail
 
 - 字节跳动｜多模态大模型算法工程师 - 抖音
   地点：上海、深圳、北京、杭州
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7667144079176157493/detail
 
+- 字节跳动｜语音与音频大模型算法工程师 - 抖音
+  地点：上海、深圳、北京、杭州
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7667575829174405429/detail
+
+- 字节跳动｜AI工程师（智能安全） - 安全与风控
+  地点：北京、杭州
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7668317241358174469/detail
+
+- 字节跳动｜Agent基础系统研发工程师 - 火山方舟
+  地点：上海、北京、杭州、深圳
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7669725958044518661/detail
+
 - 字节跳动｜前端全栈开发工程师 - Data AML
   地点：北京、杭州、上海
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7667942779210369285/detail
+
+- 字节跳动｜漏洞运营工程师 - 安全与风控
+  地点：杭州、北京
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7673073981364111669/detail
+
+- 字节跳动｜大模型应用算法研究员 - 小荷健康
+  地点：北京
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7665627604036552965/detail
 
 - 字节跳动｜品牌创意设计 - 国际支付
   地点：上海
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7665614193257367813/detail
 
-- 字节跳动｜安全研发工程师（AI for客户端安全） - 安全与风控
-  地点：北京、杭州
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7668310479979301173/detail
-
 - 字节跳动｜Agent Harness工程师 - 国际化广告质量效能
   地点：北京、上海、深圳
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7675314464131959045/detail
+
+- 字节跳动｜AI Agent研发工程师 - 国际化广告质量效能
+  地点：北京、上海、深圳
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7667124448756091189/detail
 
 - 字节跳动｜用户运营经理 - 抖音UGC
   地点：北京、上海
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7667946642422843701/detail
 
-- 字节跳动｜AI Agent研发工程师 - 国际化广告质量效能
-  地点：北京、上海、深圳
+- 字节跳动｜安全研发工程师（AI for客户端安全） - 安全与风控
+  地点：北京、杭州
   官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7667124448756091189/detail
+  https://jobs.bytedance.com/campus/position/7668310479979301173/detail
 
 - 字节跳动｜模型运维工程 - 内容质量与数据服务平台
   地点：北京
@@ -9490,6 +9490,11 @@ Wind万得：没有新增
   地点：杭州、北京、上海
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7670458147907209525/detail
+
+- 字节跳动｜算法开发工程师（AI面试方向） - 集团信息系统
+  地点：北京
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7669685493646657845/detail
 
 - 字节跳动｜后端开发工程师（国际化内容社区） - TikTok研发
   地点：上海、北京
@@ -9591,20 +9596,30 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7666349170153277749/detail
 
-- 字节跳动｜Android开发工程师 - 移动OS
-  地点：北京、上海、深圳
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7667784740231874821/detail
-
 - 字节跳动｜品牌策划（校园招聘方向） - 人力与管理部
   地点：北京
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7698944724426098997/detail
 
+- 字节跳动｜国际化广告算法工程师（推荐大模型） - Commercial AI
+  地点：北京、上海、杭州
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7667090841039948085/detail
+
+- 字节跳动｜Android开发工程师 - 移动OS
+  地点：北京、上海、深圳
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7667784740231874821/detail
+
 - 字节跳动｜行业运营（互动影视） - 商业化
   地点：杭州
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7666349152151128325/detail
+
+- 字节跳动｜行业运营（金融与互动应用） - 商业化
+  地点：上海
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7666350237758064901/detail
 
 - 字节跳动｜行业运营（美妆日化） - 商业化
   地点：上海、广州、杭州
@@ -9621,50 +9636,40 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7667107369742829877/detail
 
-- 字节跳动｜后端开发工程师（供应链平台） - AI算力基础设施
-  地点：北京、杭州、深圳、成都
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7667787360140708101/detail
-
-- 字节跳动｜行业运营（金融与互动应用） - 商业化
-  地点：上海
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7666350237758064901/detail
-
 - 字节跳动｜3D生成算法研究员-Seed大模型人才校招
   地点：北京
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7622230869990951221/detail
-
-- 字节跳动｜AI综合研发工程师（支付网络&资金方向） - 国际支付
-  地点：上海、杭州、深圳
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7664903455752849717/detail
-
-- 字节跳动｜国际化广告算法工程师（推荐大模型） - Commercial AI
-  地点：北京、上海、杭州
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7667090841039948085/detail
 
 - 字节跳动｜3D生成算法研究员-Seed大模型人才校招
   地点：上海
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7622227955152767237/detail
 
+- 字节跳动｜后端开发工程师（供应链平台） - AI算力基础设施
+  地点：北京、杭州、深圳、成都
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7667787360140708101/detail
+
+- 字节跳动｜AI综合研发工程师（支付网络&资金方向） - 国际支付
+  地点：上海、杭州、深圳
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7664903455752849717/detail
+
 - 字节跳动｜算法工程师 - 国际化搜索广告
   地点：北京、上海、深圳、杭州
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7670013456951380277/detail
 
-- 字节跳动｜行业人才研究 - 人力与管理部
-  地点：北京、上海
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7673359574436628741/detail
-
 - 字节跳动｜安卓开发工程师 - 移动OS
   地点：北京、上海
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7667865302541076741/detail
+
+- 字节跳动｜行业人才研究 - 人力与管理部
+  地点：北京、上海
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7673359574436628741/detail
 
 - 字节跳动｜Edge通用智能模型研究员 - Seed大模型人才校招
   地点：北京
@@ -9716,30 +9721,40 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7667154812605499653/detail
 
+- 字节跳动｜云与AI咨询销售 - 火山引擎
+  地点：深圳
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7667544823326509365/detail
+
 - 字节跳动｜多模态交互算法工程师 - Seed大模型人才校招
   地点：北京
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7685665306794969397/detail
 
 - 字节跳动｜云与AI咨询销售 - 火山引擎
-  地点：深圳
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7667544823326509365/detail
-
-- 字节跳动｜云与AI咨询销售 - 火山引擎
   地点：北京、上海、成都、武汉、深圳、杭州
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7667154545639246085/detail
+
+- 字节跳动｜AIGC模型应用算法工程师-Seed大模型人才校招
+  地点：上海
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7622246709557856517/detail
+
+- 字节跳动｜前端开发工程师 - 番茄小说/红果短剧/番茄畅听
+  地点：北京
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7664530690914814261/detail
 
 - 字节跳动｜全栈开发工程师（财务系统方向） - 集团信息系统
   地点：北京、上海、杭州
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7678227017668086021/detail
 
-- 字节跳动｜前端开发工程师 - 番茄小说/红果短剧/番茄畅听
+- 字节跳动｜大语言模型Agent算法工程师-Seed大模型人才校招
   地点：北京
   官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7664530690914814261/detail
+  https://jobs.bytedance.com/campus/position/7622493697326582069/detail
 
 - 字节跳动｜大语言模型Agent算法工程师-Seed大模型人才校招
   地点：上海
@@ -9751,30 +9766,15 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7667474829412944133/detail
 
-- 字节跳动｜AIGC模型应用算法工程师-Seed大模型人才校招
-  地点：上海
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7622246709557856517/detail
-
 - 字节跳动｜大模型安全与对齐算法工程师 - Seed大模型人才校招
   地点：北京、上海
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7696058395585415477/detail
 
-- 字节跳动｜前端开发工程师 - 今日头条
-  地点：北京、深圳
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7664538233856313605/detail
-
 - 字节跳动｜后端开发工程师（欧洲业务） - TikTok Shop
   地点：北京、珠海
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7667038818521549061/detail
-
-- 字节跳动｜大语言模型Agent算法工程师-Seed大模型人才校招
-  地点：北京
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7622493697326582069/detail
 
 - 字节跳动｜后端开发工程师（治理风控） - TikTok Shop
   地点：北京、上海
@@ -9796,11 +9796,6 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7667965645803620613/detail
 
-- 字节跳动｜AIGC模型应用算法工程师 - Seed大模型人才校招
-  地点：北京、上海、深圳
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7622246709273807109/detail
-
 - 字节跳动｜AIGC模型应用算法工程师-Seed大模型人才校招
   地点：深圳
   官网届别文字：2027届
@@ -9810,6 +9805,16 @@ Wind万得：没有新增
   地点：北京
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7676101529533679877/detail
+
+- 字节跳动｜AIGC模型应用算法工程师 - Seed大模型人才校招
+  地点：北京、上海、深圳
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7622246709273807109/detail
+
+- 字节跳动｜前端开发工程师 - 今日头条
+  地点：北京、深圳
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7664538233856313605/detail
 
 - 字节跳动｜AIGC模型应用算法工程师-Seed大模型人才校招
   地点：杭州
@@ -9821,6 +9826,11 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7667146341714970885/detail
 
+- 字节跳动｜AI全栈开发工程师 - 今日头条
+  地点：深圳、广州、北京
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7672654026278816053/detail
+
 - 字节跳动｜后端开发工程师（抖音服务架构） - 抖音研发
   地点：北京、深圳、广州
   官网届别文字：2027届
@@ -9830,11 +9840,6 @@ Wind万得：没有新增
   地点：深圳、北京
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7670019292289976581/detail
-
-- 字节跳动｜AI全栈开发工程师 - 今日头条
-  地点：深圳、广州、北京
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7672654026278816053/detail
 
 - 字节跳动｜全栈开发工程师（财务系统方向） - 集团信息系统
   地点：上海
@@ -9921,15 +9926,15 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7675348782494189877/detail
 
-- 字节跳动｜AI智能化后端开发工程师 - AI Platform
-  地点：上海
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7667956428617058565/detail
-
 - 字节跳动｜Agent开发工程师 - 数据平台
   地点：北京、上海、杭州、南京、深圳
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7667086494969530629/detail
+
+- 字节跳动｜AI智能化后端开发工程师 - AI Platform
+  地点：上海
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7667956428617058565/detail
 
 - 字节跳动｜AI Agent开发工程师（国际化方向） - 数据BP
   地点：北京、上海
@@ -10001,25 +10006,20 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7667831174642878773/detail
 
-- 字节跳动｜综合行业运营 - 抖音生活服务
-  地点：北京、上海
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7668621511051380997/detail
-
 - 字节跳动｜KA营销活动运营 - 抖音生活服务
   地点：上海、杭州、北京、成都
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7668630764718000389/detail
 
-- 字节跳动｜国际直播后端研发工程师（游戏方向） - TikTok研发
-  地点：深圳
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7666002065484138757/detail
-
 - 字节跳动｜基于大系统大算力的超大规模推荐模型建模（算法）-Data AML（北京/杭州）
   地点：杭州
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7652305502831593733/detail
+
+- 字节跳动｜综合行业运营 - 抖音生活服务
+  地点：北京、上海
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7668621511051380997/detail
 
 - 字节跳动｜客户端开发工程师（AI应用框架方向） - Cross Platform
   地点：深圳
@@ -10041,10 +10041,10 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7696451098462783797/detail
 
-- 字节跳动｜算法工程师（视觉生成与多模态评测方向） - Seed MaaS
-  地点：北京
+- 字节跳动｜国际直播后端开发工程师（基础架构方向） - TikTok研发
+  地点：深圳
   官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7674912466664655109/detail
+  https://jobs.bytedance.com/campus/position/7665293565169895685/detail
 
 - 字节跳动｜中小商家规模化运营 - 抖音生活服务
   地点：上海、北京
@@ -10061,30 +10061,30 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7668634222367312133/detail
 
-- 字节跳动｜国际直播后端开发工程师（基础架构方向） - TikTok研发
-  地点：深圳
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7665293565169895685/detail
-
 - 字节跳动｜供给运营 - 抖音生活服务
   地点：北京
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7676397758312499509/detail
+
+- 字节跳动｜基于大系统大算力的超大规模推荐模型建模（AI Infra） - Data AML
+  地点：北京、上海、杭州
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7629333144656693509/detail
 
 - 字节跳动｜后端研发工程师 - 国际化电商广告
   地点：北京
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7667082648126490885/detail
 
+- 字节跳动｜算法工程师（视觉生成与多模态评测方向） - Seed MaaS
+  地点：北京
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7674912466664655109/detail
+
 - 字节跳动｜大模型训推性能优化工程师 - AI算力基础设施
   地点：北京、杭州、西安
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7664443138685667637/detail
-
-- 字节跳动｜芯片软件研发工程师（存算与AI） - 芯片研发
-  地点：北京、上海、杭州、西安
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7694628352997689653/detail
 
 - 字节跳动｜国际直播后端开发工程师（营收增长方向） - TikTok研发
   地点：北京
@@ -10096,15 +10096,10 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7668228900427090229/detail
 
-- 字节跳动｜大模型安全研发工程师 - Seed MaaS
-  地点：杭州、北京、上海
+- 字节跳动｜芯片软件研发工程师（存算与AI） - 芯片研发
+  地点：北京、上海、杭州、西安
   官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7672302920520927541/detail
-
-- 字节跳动｜基于大系统大算力的超大规模推荐模型建模（AI Infra） - Data AML
-  地点：北京、上海、杭州
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7629333144656693509/detail
+  https://jobs.bytedance.com/campus/position/7694628352997689653/detail
 
 - 字节跳动｜国际直播后端研发工程师（社交互动方向） - TikTok研发
   地点：深圳
@@ -10116,20 +10111,30 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7680144862659922181/detail
 
-- 字节跳动｜后端研发工程师 - 国际化广告数据平台
-  地点：杭州、上海、北京
+- 字节跳动｜国际直播后端研发工程师（游戏方向） - TikTok研发
+  地点：深圳
   官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7667122671344240949/detail
+  https://jobs.bytedance.com/campus/position/7666002065484138757/detail
 
 - 字节跳动｜AI通信库研发工程师 - AI算力基础设施
   地点：北京、杭州
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7668537102275938565/detail
 
+- 字节跳动｜后端研发工程师 - 国际化广告数据平台
+  地点：杭州、上海、北京
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7667122671344240949/detail
+
 - 字节跳动｜国际直播后端开发工程师（主播方向） - TikTok研发
   地点：北京
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7666013593671928069/detail
+
+- 字节跳动｜大模型安全研发工程师 - Seed MaaS
+  地点：杭州、北京、上海
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7672302920520927541/detail
 
 - 字节跳动｜Agent安全后端开发工程师 - Seed 安全研发
   地点：上海、杭州
@@ -10326,11 +10331,6 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7667493338343737653/detail
 
-- 字节跳动｜大模型算法工程师 - 国际电商
-  地点：北京、上海、杭州
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7667568479647287557/detail
-
 - 字节跳动｜广告架构工程师 - 中国交易与广告
   地点：北京、上海、杭州、深圳
   官网届别文字：2027届
@@ -10341,10 +10341,10 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7669690054541150517/detail
 
-- 字节跳动｜渠道销售（全域经营） - 商业化
-  地点：北京、上海、广州、杭州
+- 字节跳动｜大模型算法工程师 - 国际电商
+  地点：北京、上海、杭州
   官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7669690089723889973/detail
+  https://jobs.bytedance.com/campus/position/7667568479647287557/detail
 
 - 字节跳动｜大语言模型算法工程师（抖音/电商/生活服务） - Commercial AI
   地点：北京、上海
@@ -10361,30 +10361,35 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7666353809203530037/detail
 
+- 字节跳动｜AIGC算法工程师（AI达人/数字人方向） - 国际化搜索广告
+  地点：上海、北京
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7670013404652980533/detail
+
+- 字节跳动｜渠道销售（全域经营） - 商业化
+  地点：北京、上海、广州、杭州
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7669690089723889973/detail
+
 - 字节跳动｜大客户销售（教育与平台服务） - 商业化
   地点：北京、上海、深圳
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7669689472541968645/detail
 
-- 字节跳动｜渠道销售（创意经营） - 商业化
-  地点：北京、上海
+- 字节跳动｜视频生成算法研究员-Seed大模型人才校招
+  地点：上海
   官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7669688971358357813/detail
+  https://jobs.bytedance.com/campus/position/7622227879311493381/detail
 
 - 字节跳动｜机器人硬件工程师-Seed大模型人才校招
   地点：北京
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7623631342393936133/detail
 
-- 字节跳动｜AIGC算法工程师（AI达人/数字人方向） - 国际化搜索广告
-  地点：上海、北京
+- 字节跳动｜渠道销售（创意经营） - 商业化
+  地点：北京、上海
   官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7670013404652980533/detail
-
-- 字节跳动｜视频生成算法研究员-Seed大模型人才校招
-  地点：上海
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7622227879311493381/detail
+  https://jobs.bytedance.com/campus/position/7669688971358357813/detail
 
 - 字节跳动｜云与AI咨询销售 - 火山引擎
   地点：北京
@@ -10426,16 +10431,6 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7665574114471954693/detail
 
-- 字节跳动｜图片生成算法研究员-Seed大模型人才校招
-  地点：杭州
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7622226848630737205/detail
-
-- 字节跳动｜大模型算法工程师（社交互动方向） - 抖音直播
-  地点：北京、深圳、上海
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7667868656646654261/detail
-
 - 字节跳动｜具身智能数据开发工程师 - Seed大模型人才校招
   地点：北京、上海
   官网届别文字：2027届
@@ -10446,6 +10441,11 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7622225876367706373/detail
 
+- 字节跳动｜图片生成算法研究员-Seed大模型人才校招
+  地点：杭州
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7622226848630737205/detail
+
 - 字节跳动｜具身智能Infra研究员 - Seed大模型人才校招
   地点：北京
   官网届别文字：2027届
@@ -10455,6 +10455,11 @@ Wind万得：没有新增
   地点：深圳
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7622227192430610693/detail
+
+- 字节跳动｜大模型算法工程师（社交互动方向） - 抖音直播
+  地点：北京、深圳、上海
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7667868656646654261/detail
 
 - 字节跳动｜AI短剧内容评估 - 番茄小说
   地点：北京
@@ -10511,15 +10516,20 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7664541921172719925/detail
 
+- 字节跳动｜AIGC图像生成算法工程师 - Data AML
+  地点：上海、北京、深圳、杭州
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7668634491095009541/detail
+
 - 字节跳动｜数据库SRE - AI算力基础设施
   地点：北京、杭州、深圳、上海
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7665979123818891525/detail
 
-- 字节跳动｜AIGC图像生成算法工程师 - Data AML
-  地点：上海、北京、深圳、杭州
+- 字节跳动｜云存储后端开发工程师 - AI算力基础设施
+  地点：北京、上海、杭州、深圳、成都
   官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7668634491095009541/detail
+  https://jobs.bytedance.com/campus/position/7663061770804463877/detail
 
 - 字节跳动｜AIGC效果设计师 - 抖音效果与创作
   地点：深圳、上海
@@ -10535,11 +10545,6 @@ Wind万得：没有新增
   地点：北京、深圳、杭州、上海、成都
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7667193024355092789/detail
-
-- 字节跳动｜云存储后端开发工程师 - AI算力基础设施
-  地点：北京、上海、杭州、深圳、成都
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7663061770804463877/detail
 
 - 字节跳动｜系统软件工程师（AI芯片） - 芯片研发
   地点：北京、深圳、上海、杭州
@@ -10606,25 +10611,25 @@ Wind万得：没有新增
   官网届别文字：2027校招
   https://job.xiaohongshu.com/campus/position?positionId=22040
 
+- 字节跳动｜大模型数据算法工程师 - 模型数据工程
+  地点：上海、杭州
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7669717683562678533/detail
+
 - 字节跳动｜大模型算法工程师 - 模型数据工程
   地点：北京、深圳
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7669709897868871989/detail
 
 - 字节跳动｜大模型数据算法工程师 - 模型数据工程
-  地点：上海、杭州
+  地点：北京
   官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7669717683562678533/detail
+  https://jobs.bytedance.com/campus/position/7669717024889800965/detail
 
 - 字节跳动｜豆包大模型Agent Harness算法工程师 - Seed MaaS
   地点：上海、北京、深圳、杭州
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7668636414620141877/detail
-
-- 字节跳动｜大模型数据算法工程师 - 模型数据工程
-  地点：北京
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7669717024889800965/detail
 
 - 字节跳动｜豆包大模型Agent Harness算法工程师 - Data AML
   地点：上海、北京、深圳、杭州
@@ -10721,6 +10726,11 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7699367036212365573/detail
 
+- 字节跳动｜大客户销售（餐饮行业） - 抖音生活服务
+  地点：郑州
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7687448320140970245/detail
+
 - 字节跳动｜大客户销售（商家发展运营） - 抖音生活服务
   地点：成都、武汉
   官网届别文字：2027届
@@ -10731,15 +10741,20 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7699364990890281269/detail
 
-- 字节跳动｜大客户销售（餐饮行业） - 抖音生活服务
-  地点：郑州
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7687448320140970245/detail
-
 - 字节跳动｜大客户销售（餐饮） - 抖音生活服务
   地点：南京
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7699366474255763765/detail
+
+- 字节跳动｜大客户销售（餐饮） - 抖音生活服务
+  地点：深圳
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7699370952490649861/detail
+
+- 字节跳动｜大客户销售（餐饮行业） - 抖音生活服务
+  地点：北京、上海、广州、成都、杭州、郑州、深圳、南京、武汉、青岛、重庆
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7667037562906970373/detail
 
 - 字节跳动｜大客户销售（餐饮） - 抖音生活服务
   地点：上海
@@ -10747,19 +10762,9 @@ Wind万得：没有新增
   https://jobs.bytedance.com/campus/position/7699368308965083397/detail
 
 - 字节跳动｜大客户销售（餐饮） - 抖音生活服务
-  地点：深圳
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7699370952490649861/detail
-
-- 字节跳动｜大客户销售（餐饮） - 抖音生活服务
   地点：杭州
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7699369587863243061/detail
-
-- 字节跳动｜大客户销售（餐饮行业） - 抖音生活服务
-  地点：北京、上海、广州、成都、杭州、郑州、深圳、南京、武汉、青岛、重庆
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7667037562906970373/detail
 
 - 字节跳动｜大客户销售（餐饮行业） - 抖音生活服务
   地点：青岛
@@ -10926,6 +10931,11 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7669716980568049973/detail
 
+- 字节跳动｜通用基础模型研究员 - AI for Science
+  地点：深圳、上海、北京
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7672666057522235701/detail
+
 - 字节跳动｜AIGC视频生成算法工程师 - Seed MaaS
   地点：上海、北京、深圳、杭州
   官网届别文字：2027届
@@ -10935,11 +10945,6 @@ Wind万得：没有新增
   地点：深圳
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7667537338419611957/detail
-
-- 字节跳动｜通用基础模型研究员 - AI for Science
-  地点：深圳、上海、北京
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7672666057522235701/detail
 
 - 字节跳动｜大模型训练推理工程师 - Commercial AI
   地点：北京、上海
@@ -11086,10 +11091,10 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7622999075503671605/detail
 
-- 字节跳动｜具身智能算法研究员-Seed大模型人才校招
+- 字节跳动｜大语言模型算法工程师-Seed大模型人才校招
   地点：北京
   官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7623060013187123509/detail
+  https://jobs.bytedance.com/campus/position/7622485584813279541/detail
 
 - 字节跳动｜音频多模态算法工程师-Seed大模型人才校招
   地点：北京
@@ -11101,25 +11106,25 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7622996256818071861/detail
 
+- 字节跳动｜具身智能算法研究员-Seed大模型人才校招
+  地点：北京
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7623060013187123509/detail
+
 - 字节跳动｜音频多模态算法工程师-Seed大模型人才校招
   地点：上海
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7622995836151007541/detail
 
-- 字节跳动｜大语言模型算法工程师-Seed大模型人才校招
-  地点：北京
+- 字节跳动｜音频多模态推理工程师-Seed大模型人才校招
+  地点：深圳
   官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7622485584813279541/detail
+  https://jobs.bytedance.com/campus/position/7622999835922745653/detail
 
 - 字节跳动｜音频多模态推理工程师-Seed大模型人才校招
   地点：上海
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7622999457064388917/detail
-
-- 字节跳动｜大语言模型算法工程师-Seed大模型人才校招
-  地点：上海
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7622488785499277621/detail
 
 - 字节跳动｜机器人模型评测工程师 - Seed大模型人才校招
   地点：北京
@@ -11130,6 +11135,11 @@ Wind万得：没有新增
   地点：杭州
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7622996923042072885/detail
+
+- 字节跳动｜大语言模型算法工程师-Seed大模型人才校招
+  地点：上海
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7622488785499277621/detail
 
 - 字节跳动｜音频多模态算法工程师-Seed大模型人才校招
   地点：深圳
@@ -11155,11 +11165,6 @@ Wind万得：没有新增
   地点：上海
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7623000005080959237/detail
-
-- 字节跳动｜音频多模态推理工程师-Seed大模型人才校招
-  地点：深圳
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7622999835922745653/detail
 
 - 字节跳动｜音频多模态推理工程师-Seed大模型人才校招
   地点：北京
@@ -11261,40 +11266,35 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7694629373414803717/detail
 
-- 字节跳动｜AIGC视频生成算法工程师 - Data AML
-  地点：上海、北京、深圳、杭州
+- 字节跳动｜国际直播AI客户端全栈开发工程师（消费方向） - TikTok研发
+  地点：北京
   官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7668632630972762373/detail
+  https://jobs.bytedance.com/campus/position/7665638774156839173/detail
 
 - 字节跳动｜国际直播AI客户端全栈开发工程师（社交互动方向） - TikTok研发
   地点：广州
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7665280068625221941/detail
 
-- 字节跳动｜国际直播AI客户端全栈开发工程师（消费方向） - TikTok研发
-  地点：北京
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7665638774156839173/detail
-
 - 字节跳动｜国际直播AI客户端全栈开发工程师（游戏方向） - TikTok研发
   地点：深圳
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7667112464285124869/detail
-
-- 字节跳动｜机器学习计算材料学研究员 - AI for Science
-  地点：深圳
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7665621320987019573/detail
 
 - 字节跳动｜物质发现算法研究员 - AI for Science
   地点：深圳、上海、北京
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7665622272039815429/detail
 
-- 字节跳动｜客户端开发工程师（国际化内容社区） - TikTok研发
-  地点：上海、北京
+- 字节跳动｜AIGC视频生成算法工程师 - Data AML
+  地点：上海、北京、深圳、杭州
   官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7669416126304700725/detail
+  https://jobs.bytedance.com/campus/position/7668632630972762373/detail
+
+- 字节跳动｜机器学习计算材料学研究员 - AI for Science
+  地点：深圳
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7665621320987019573/detail
 
 - 字节跳动｜AI工具链软件工程师（AI芯片） - 芯片研发
   地点：北京、深圳、上海、杭州
@@ -11310,6 +11310,11 @@ Wind万得：没有新增
   地点：深圳
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7668245129376925957/detail
+
+- 字节跳动｜客户端开发工程师（国际化内容社区） - TikTok研发
+  地点：上海、北京
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7669416126304700725/detail
 
 - 字节跳动｜系统优化工程师 - 移动OS
   地点：北京
@@ -11356,15 +11361,15 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7669266142535502133/detail
 
-- 字节跳动｜数字人生成算法工程师 - 抖音直播
-  地点：北京、深圳
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7669704622474938677/detail
-
 - 字节跳动｜客户端开发工程师 - 中国交易与广告
   地点：上海
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7665568090606913797/detail
+
+- 字节跳动｜数字人生成算法工程师 - 抖音直播
+  地点：北京、深圳
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7669704622474938677/detail
 
 - 字节跳动｜游戏客户端开发工程师 - 绿洲工作室
   地点：北京
@@ -11406,11 +11411,6 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7668193298212735285/detail
 
-- 字节跳动｜数据科学（社交&互动游戏方向） - 抖音社交与互动
-  地点：北京、深圳
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7667544823964256517/detail
-
 - 字节跳动｜服饰KA行业运营（女装） - 抖音电商
   地点：上海
   官网届别文字：2027届
@@ -11425,6 +11425,11 @@ Wind万得：没有新增
   地点：北京
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7669710776109730101/detail
+
+- 字节跳动｜数据科学（社交&互动游戏方向） - 抖音社交与互动
+  地点：北京、深圳
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7667544823964256517/detail
 
 - 京东｜无人机研发工程师
   地点：广东省-深圳市
@@ -11602,7 +11607,7 @@ Wind万得：没有新增
   https://jobs.bytedance.com/campus/position/7667877341592373509/detail
 
 - 京东｜采销（电商运营）
-  地点：北京市-北京市、日本、广东省-深圳市、上海市-上海市、河南省-郑州市、甘肃省-兰州市、新疆维吾尔自治区-乌鲁木齐市-头屯河区、北京市-北京市-房山区、江苏省-苏州市、广东省-广州市、四川省-成都市、湖北省-武汉市、陕西省-西安市、福建省-厦门市、浙江省-宁波市、中国-香港特别行政区、江苏省-南京市-建邺区
+  地点：北京市-北京市、日本、广东省-深圳市、上海市-上海市、河南省-郑州市、甘肃省-兰州市、新疆维吾尔自治区-乌鲁木齐市-头屯河区、北京市-北京市-房山区、江苏省-苏州市、广东省-广州市、四川省-成都市、湖北省-武汉市、陕西省-西安市、中国-香港特别行政区、江苏省-南京市-建邺区、福建省-厦门市
   官网毕业时间范围：2026年10月1日至2027年9月30日
   https://campus.jd.com/#/jobs?reqId=2341
 
@@ -11686,15 +11691,15 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7622926628482959669/detail
 
-- 字节跳动｜大模型训练/推理优化工程师-Seed大模型人才校招
-  地点：杭州
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7622926879775770933/detail
-
 - 字节跳动｜多模态理解生成强化学习研究员-Seed大模型人才校招
   地点：上海
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7622202605502581045/detail
+
+- 字节跳动｜大模型训练/推理优化工程师-Seed大模型人才校招
+  地点：杭州
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7622926879775770933/detail
 
 - 字节跳动｜大模型训练/推理优化工程师-Seed大模型人才校招
   地点：北京
@@ -11926,15 +11931,15 @@ Wind万得：没有新增
   官网届别文字：2027校招
   https://job.xiaohongshu.com/campus/position?positionId=22013
 
-- 字节跳动｜EHS运营管理 - Corporate Services
-  地点：北京
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7704680453274585397/detail
-
 - 字节跳动｜芯片物理实现与系统集成工程师（芯片平台） - 芯片研发
   地点：上海、北京、深圳、西安
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7669793479326189877/detail
+
+- 字节跳动｜EHS运营管理 - Corporate Services
+  地点：北京
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7704680453274585397/detail
 
 - 字节跳动｜存算研发工程师（设计方向/存算与AI） - 芯片研发
   地点：北京、上海、杭州
@@ -11992,14 +11997,14 @@ Wind万得：没有新增
   https://jobs.bytedance.com/campus/position/7669687364375316741/detail
 
 - 字节跳动｜后端开发工程师 - 中国交易与广告
-  地点：北京
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7664883707393100037/detail
-
-- 字节跳动｜后端开发工程师 - 中国交易与广告
   地点：成都
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7665561732840016181/detail
+
+- 字节跳动｜后端开发工程师 - 中国交易与广告
+  地点：北京
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7664883707393100037/detail
 
 - 字节跳动｜系统稳定性工程师 - 中国交易与广告
   地点：上海、北京、成都、杭州
@@ -12337,7 +12342,7 @@ Wind万得：没有新增
   https://campus.jd.com/#/jobs?reqId=2467
 
 - 京东｜电话销售
-  地点：江苏省-宿迁市、四川省-成都市
+  地点：四川省-成都市、江苏省-宿迁市
   官网毕业时间范围：2026年10月1日至2027年9月30日
   https://campus.jd.com/#/jobs?reqId=2469
 
@@ -12395,11 +12400,6 @@ Wind万得：没有新增
   地点：深圳、广州
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7668335125199259909/detail
-
-- 字节跳动｜招商运营经理 - 抖音品牌营销与星图达人
-  地点：北京
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7668288833993591093/detail
 
 - 字节跳动｜AI应用客户端开发工程师（多轨剪辑） - 剪映CapCut
   地点：深圳、广州
@@ -12566,15 +12566,15 @@ Wind万得：没有新增
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7717193261458901301/detail
 
-- 字节跳动｜游戏UI设计师 - ZERO36工作室
-  地点：上海
-  官网届别文字：2027届
-  https://jobs.bytedance.com/campus/position/7669718995377719605/detail
-
 - 字节跳动｜游戏编导分镜设计师 - ZERO36工作室
   地点：上海
   官网届别文字：2027届
   https://jobs.bytedance.com/campus/position/7669719447934716213/detail
+
+- 字节跳动｜游戏UI设计师 - ZERO36工作室
+  地点：上海
+  官网届别文字：2027届
+  https://jobs.bytedance.com/campus/position/7669718995377719605/detail
 
 - 字节跳动｜游戏角色原画设计师 - Glow Studio
   地点：广州
@@ -12610,6 +12610,11 @@ Wind万得：没有新增
   地点：北京市-北京市、广东省-深圳市
   官网毕业时间范围：2026年10月1日至2027年9月30日
   https://campus.jd.com/#/jobs?reqId=2367
+
+- 京东｜法务支持
+  地点：北京市-北京市
+  官网毕业时间范围：2026年10月1日至2027年9月30日
+  https://campus.jd.com/#/jobs?reqId=2496
 
 - 京东｜店长储备
   地点：河北省-保定市、安徽省-宿州市、北京市-北京市、安徽省-淮南市、江苏省-宿迁市、江苏省-盐城市、江苏省-徐州市、河北省-廊坊市、上海市-上海市、天津市-天津市、广东省-广州市、广东省-深圳市、湖南省-长沙市、广西壮族自治区-南宁市、福建省-福州市、江西省-南昌市、山西省-太原市、四川省-成都市、河北省-石家庄市、四川省-成都市-新都区、山东省-青岛市-李沧区、陕西省-西安市、云南省-昆明市、辽宁省-沈阳市、重庆市-重庆市、吉林省-长春市-朝阳区、山东省-济南市-历下区、山东省-济南市-历城区、浙江省-杭州市、江苏省-苏州市、江苏省-南通市、江苏省-无锡市、浙江省-宁波市、江苏省-扬州市、安徽省-合肥市、安徽省-滁州市、安徽省-芜湖市、安徽省-合肥市-包河区、安徽省-蚌埠市、安徽省-阜阳市、江苏省-南京市、江苏省-淮安市、河南省-郑州市-金水区、湖北省-武汉市
@@ -12666,7 +12671,7 @@ Wind万得：没有新增
   官网毕业年份字段：2027
   https://careers.pddglobalhr.com/campus/grad/position/detail?id=5ee17eb4-3ed4-45d4-88d3-471c614af16f
 
-## 届别待确认（不推送） · 3501 条
+## 届别待确认（不推送） · 3507 条
 
 - ⭐ 产品重点｜美团｜AI产品增长产品经理
   地点：北京市
@@ -12733,15 +12738,15 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4832009818
 
-- ⭐ 产品重点｜美团｜AI搜索产品经理
-  地点：北京市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4958065569
-
 - ⭐ 产品重点｜美团｜AI产品经理
   地点：北京市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=5015913906
+
+- ⭐ 产品重点｜美团｜AI搜索产品经理
+  地点：北京市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4958065569
 
 - ⭐ 产品重点｜美团｜Keeta技术- 数据智能产品经理
   地点：北京市、深圳市
@@ -12963,11 +12968,6 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4559112695
 
-- ⭐ 产品重点｜美团｜酒店用户C端产品经理
-  地点：北京市、上海市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4972301500
-
 - ⭐ 产品重点｜美团｜AI产品经理（B端、C端多方向）
   地点：北京市、上海市、深圳市
   官网信息未明确适用于2027届，待确认
@@ -12982,6 +12982,11 @@ Wind万得：没有新增
   地点：北京市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4808035273
+
+- ⭐ 产品重点｜美团｜酒店用户C端产品经理
+  地点：北京市、上海市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4972301500
 
 - ⭐ 产品重点｜美团｜Longcat-MaaS产品经理
   地点：北京市、上海市、深圳市
@@ -13028,6 +13033,16 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://xiaomi.jobs.f.mioffice.cn/campus/position/7670924160045992246/detail
 
+- ⭐ 产品重点｜美团｜DataAgent产品负责人
+  地点：北京市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=5019666209
+
+- ⭐ 产品重点｜美团｜AI产品经理
+  地点：北京市、成都市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=5022340175
+
 - ⭐ 产品重点｜美团｜客服大模型评测产品
   地点：北京市、上海市
   官网信息未明确适用于2027届，待确认
@@ -13072,11 +13087,6 @@ Wind万得：没有新增
   地点：北京市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4970732745
-
-- 美团｜中保计划
-  地点：北京市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4847974529
 
 - 美团｜越库标品即食计划
   地点：北京市
@@ -13138,6 +13148,11 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=2888718308
 
+- ⭐ 产品重点｜美团｜站外产品运营（微信生态方向）
+  地点：北京市、广州市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4659765027
+
 - ⭐ 产品重点｜美团｜用户产品经理-小美Agent方向
   地点：北京市
   官网信息未明确适用于2027届，待确认
@@ -13157,11 +13172,6 @@ Wind万得：没有新增
   地点：北京市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4457054728
-
-- ⭐ 产品重点｜美团｜站外产品运营（微信生态方向）
-  地点：北京市、广州市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4659765027
 
 - ⭐ 产品重点｜美团｜履约平台-运营系统AI产品
   地点：北京市
@@ -13198,15 +13208,15 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4564894591
 
-- ⭐ 产品重点｜美团｜智能硬件产品经理
-  地点：深圳市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4980985195
-
 - ⭐ 产品重点｜美团｜下沉市场-Agent产品运营
   地点：北京市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4929885455
+
+- ⭐ 产品重点｜美团｜智能硬件产品经理
+  地点：深圳市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4980985195
 
 - ⭐ 产品重点｜美团｜大模型策略产品经理-语音方向
   地点：北京市
@@ -13257,6 +13267,11 @@ Wind万得：没有新增
   地点：北京市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4863677520
+
+- ⭐ 产品重点｜美团｜火车票商业化产品经理
+  地点：北京市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=5022457123
 
 - ⭐ 产品重点｜美团｜小团平台数据产品负责人
   地点：北京市
@@ -13367,6 +13382,11 @@ Wind万得：没有新增
   地点：北京市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=3240078902
+
+- ⭐ 产品重点｜美团｜履约服务治理高级产品经理
+  地点：北京市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=5019730517
 
 - 美团｜小象超市-供应链计划专家（杭南）
   地点：北京市
@@ -13498,6 +13518,11 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4695038327
 
+- ⭐ 产品重点｜美团｜火车票出行方案产品经理
+  地点：北京市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=5022360945
+
 - ⭐ 产品重点｜美团｜AI Agent 产品架构师
   地点：北京市、上海市
   官网信息未明确适用于2027届，待确认
@@ -13573,6 +13598,16 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4701960271
 
+- ⭐ 产品重点｜小米｜大模型产品运营
+  地点：官网未注明
+  官网信息未明确适用于2027届，待确认
+  https://xiaomi.jobs.f.mioffice.cn/campus/position/7697203277666765099/detail
+
+- ⭐ 产品重点｜美团｜产品运营-合作中心平台及商家运营
+  地点：北京市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4643609316
+
 - ⭐ 产品重点｜美团｜AI 数据产品工程师（智能分析方向）
   地点：北京市
   官网信息未明确适用于2027届，待确认
@@ -13632,11 +13667,6 @@ Wind万得：没有新增
   地点：北京市、广州市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4694862636
-
-- ⭐ 产品重点｜美团｜产品运营-合作中心平台及商家运营
-  地点：北京市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4643609316
 
 - ⭐ 产品重点｜小米｜软件产品经理-安全隐私方向
   地点：官网未注明
@@ -13718,6 +13748,16 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4454239585
 
+- ⭐ 产品重点｜美团｜火车票用户产品经理
+  地点：北京市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=5022414751
+
+- ⭐ 产品重点｜美团｜平台产品规范负责人
+  地点：北京市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4679592149
+
 - ⭐ 产品重点｜美团｜Keeta-用户增长产品经理（老客提频）
   地点：北京市、深圳市
   官网信息未明确适用于2027届，待确认
@@ -13737,11 +13777,6 @@ Wind万得：没有新增
   地点：北京市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4781164009
-
-- ⭐ 产品重点｜美团｜平台产品规范负责人
-  地点：北京市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4679592149
 
 - ⭐ 产品重点｜美团｜美团闪购导购产品经理
   地点：北京市
@@ -13818,15 +13853,15 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4988864601
 
-- ⭐ 产品重点｜美团｜零售SaaS高级产品经理（商品方向）
-  地点：北京市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4877489699
-
 - ⭐ 产品重点｜美团｜AI搜索产品经理
   地点：北京市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4549274171
+
+- ⭐ 产品重点｜美团｜零售SaaS高级产品经理（商品方向）
+  地点：北京市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4877489699
 
 - ⭐ 产品重点｜美团｜AI评测产品经理
   地点：北京市
@@ -13868,15 +13903,15 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=2669092038
 
-- ⭐ 产品重点｜美团｜酒店流量策略和供需匹配机制产品经理
-  地点：北京市、上海市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=5021186396
-
 - 美团｜C端体验策略
   地点：北京市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4969020657
+
+- ⭐ 产品重点｜美团｜酒店流量策略和供需匹配机制产品经理
+  地点：北京市、上海市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=5021186396
 
 - ⭐ 产品重点｜美团｜用户增长策略产品经理
   地点：北京市
@@ -13912,11 +13947,6 @@ Wind万得：没有新增
   地点：北京市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4994665593
-
-- 美团｜大模型服务安全策略
-  地点：北京市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4467904991
 
 - 美团｜大模型服务风险防控运营
   地点：北京市
@@ -13993,6 +14023,11 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://xiaomi.jobs.f.mioffice.cn/campus/position/7670923461255497990/detail
 
+- ⭐ 产品重点｜小米｜软件产品经理-互联互通方向
+  地点：官网未注明
+  官网信息未明确适用于2027届，待确认
+  https://xiaomi.jobs.f.mioffice.cn/campus/position/7670892040776108297/detail
+
 - ⭐ 产品重点｜美团｜AI 硬件产品经理
   地点：北京市
   官网信息未明确适用于2027届，待确认
@@ -14023,20 +14058,15 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://soulapp.jobs.feishu.cn/index/position/7686456162812709156/detail
 
-- ⭐ 产品重点｜美团｜用户分析-产品方向
-  地点：北京市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=5002872367
-
-- ⭐ 产品重点｜美团｜用户分析-产品方向
-  地点：北京市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=5002825623
-
 - 美团｜AI组织转型专家
   地点：北京市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=3958847494
+
+- 美团｜美团平台-用户增长与运营财务BP
+  地点：北京市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=5009607297
 
 - 美团｜商业分析师（搜索方向）
   地点：北京市
@@ -14047,6 +14077,16 @@ Wind万得：没有新增
   地点：北京市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4850756710
+
+- ⭐ 产品重点｜美团｜用户分析-产品方向
+  地点：北京市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=5002872367
+
+- ⭐ 产品重点｜美团｜用户分析-产品方向
+  地点：北京市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=5002825623
 
 - 美团｜Partner Strategy & Operations（合作商策略运营）
   地点：利雅得
@@ -14128,11 +14168,6 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://xiaomi.jobs.f.mioffice.cn/campus/position/7670885782849407275/detail
 
-- ⭐ 产品重点｜美团｜闪购SaaS供应链产品经理
-  地点：北京市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4909017865
-
 - ⭐ 产品重点｜美团｜流量产品运营—机火流量增长操盘（产运融合）
   地点：北京市
   官网信息未明确适用于2027届，待确认
@@ -14142,6 +14177,11 @@ Wind万得：没有新增
   地点：北京市、上海市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4734808868
+
+- ⭐ 产品重点｜美团｜闪购SaaS供应链产品经理
+  地点：北京市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4909017865
 
 - 美团｜小象超市-商品类目属性运营
   地点：北京市
@@ -14228,16 +14268,6 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4521646117
 
-- ⭐ 产品重点｜美团｜酒店民宿-商家信息产品
-  地点：北京市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=3285667674
-
-- ⭐ 产品重点｜美团｜后台产品经理-自营业务方向
-  地点：北京市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4848398295
-
 - 美团｜大模型运营
   地点：北京市
   官网信息未明确适用于2027届，待确认
@@ -14247,6 +14277,16 @@ Wind万得：没有新增
   地点：北京市、上海市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4968264462
+
+- ⭐ 产品重点｜美团｜酒店民宿-商家信息产品
+  地点：北京市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=3285667674
+
+- ⭐ 产品重点｜美团｜后台产品经理-自营业务方向
+  地点：北京市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4848398295
 
 - ⭐ 产品重点｜美团｜增长产品Leader
   地点：北京市、深圳市
@@ -14327,6 +14367,11 @@ Wind万得：没有新增
   地点：北京市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4539599872
+
+- ⭐ 产品重点｜小米｜相机软件产品经理-手机
+  地点：官网未注明
+  官网信息未明确适用于2027届，待确认
+  https://xiaomi.jobs.f.mioffice.cn/campus/position/7671295351282321674/detail
 
 - ⭐ 产品重点｜美团｜Longcat-大模型产品运营
   地点：北京市
@@ -14473,15 +14518,15 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=2939515504
 
-- 美团｜美团联盟行业运营（到店方向）
-  地点：北京市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4701989120
-
 - ⭐ 产品重点｜美团｜国际支付解决方案产品经理
   地点：北京市、上海市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4904768476
+
+- 美团｜美团联盟行业运营（到店方向）
+  地点：北京市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4701989120
 
 - 美团｜高级数据分析师（用户画像方向）
   地点：北京市
@@ -14563,6 +14608,11 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://job.xiaohongshu.com/campus/position?positionId=20886
 
+- 美团｜Key Account Team Lead
+  地点：利雅得
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4773392460
+
 - 美团｜大模型应用与训练算法工程师
   地点：北京市
   官网信息未明确适用于2027届，待确认
@@ -14583,6 +14633,11 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4729974269
 
+- 美团｜商业分析师
+  地点：北京市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4617969042
+
 - 美团｜医药健康-即时零售-药品行业运营
   地点：北京市
   官网信息未明确适用于2027届，待确认
@@ -14597,11 +14652,6 @@ Wind万得：没有新增
   地点：北京市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4892186953
-
-- 美团｜商业分析师
-  地点：北京市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4617969042
 
 - 美团｜歪马商业分析师（商品经营分析方向）
   地点：北京市
@@ -14793,6 +14843,11 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://xiaomi.jobs.f.mioffice.cn/campus/position/7670884337122576650/detail
 
+- ⭐ 产品重点｜小米｜保险产品经理
+  地点：官网未注明
+  官网信息未明确适用于2027届，待确认
+  https://xiaomi.jobs.f.mioffice.cn/campus/position/7670930676523321619/detail
+
 - 小红书｜【REDstar】Agent/大模型算法工程师 - rednote
   地点：北京市，杭州市，新加坡，上海市
   官网信息未明确适用于2027届，待确认
@@ -14858,15 +14913,20 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4224993663
 
-- ⭐ 产品重点｜美团｜Keeta Ads预算策略产品
-  地点：北京市、深圳市
+- 美团｜LongCat - 基础模型预训练数据
+  地点：北京市、上海市
   官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4893957728
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4517224406
 
 - ⭐ 产品重点｜美团｜美团骑行体验产品
   地点：北京市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4994628327
+
+- ⭐ 产品重点｜美团｜Keeta Ads预算策略产品
+  地点：北京市、深圳市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4893957728
 
 - ⭐ 产品重点｜美团｜用户增长产品经理 - 提频/活动玩法方向
   地点：北京市、深圳市
@@ -14983,11 +15043,6 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4635099004
 
-- 美团｜Keemart-新客策略运营
-  地点：北京市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=3172945872
-
 - 美团｜加工中心劳动力运营
   地点：北京市
   官网信息未明确适用于2027届，待确认
@@ -15092,6 +15147,11 @@ Wind万得：没有新增
   地点：北京市、上海市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4830597609
+
+- ⭐ 产品重点｜小米｜产品经理（开发者服务）
+  地点：官网未注明
+  官网信息未明确适用于2027届，待确认
+  https://xiaomi.jobs.f.mioffice.cn/campus/position/7670923940260301075/detail
 
 - ⭐ 产品重点｜美团｜品牌分销产品运营
   地点：北京市
@@ -15242,6 +15302,11 @@ Wind万得：没有新增
   地点：北京市、深圳市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4494984395
+
+- ⭐ 产品重点｜小米｜远程诊断产品运营-汽车
+  地点：官网未注明
+  官网信息未明确适用于2027届，待确认
+  https://xiaomi.jobs.f.mioffice.cn/campus/position/7670918797348178222/detail
 
 - 美团｜美团外卖-供给策略分析
   地点：北京市
@@ -15498,16 +15563,6 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=3970603311
 
-- 美团｜高级投放运营专家
-  地点：北京市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4705906085
-
-- 美团｜用户研究运营
-  地点：北京市、上海市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=5010485280
-
 - 美团｜SaaS技术部-AI Agent开发工程师
   地点：成都市
   官网信息未明确适用于2027届，待确认
@@ -15517,6 +15572,16 @@ Wind万得：没有新增
   地点：北京市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4288775056
+
+- 美团｜高级投放运营专家
+  地点：北京市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4705906085
+
+- 美团｜用户研究运营
+  地点：北京市、上海市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=5010485280
 
 - 美团｜Keeta技术-调度算法负责人
   地点：北京市
@@ -15583,20 +15648,15 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://job.xiaohongshu.com/campus/position?positionId=20889
 
-- ⭐ 产品重点｜收钱吧｜餐饮SaaS高级产品经理(J11246)
-  地点：官网未注明
+- 美团｜Keeta Ads数据分析
+  地点：北京市
   官网信息未明确适用于2027届，待确认
-  https://shouqianba.zhiye.com/social/detail?jobAdId=86e765d2-c534-4f90-b94f-d04d27e4170f
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4893942944
 
 - 美团｜（美团骑行）业务风控
   地点：北京市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4976725076
-
-- 美团｜Keeta Ads数据分析
-  地点：北京市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4893942944
 
 - 美团｜战略规划
   地点：北京市
@@ -15642,6 +15702,11 @@ Wind万得：没有新增
   地点：北京市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4727162964
+
+- ⭐ 产品重点｜收钱吧｜餐饮SaaS高级产品经理(J11246)
+  地点：官网未注明
+  官网信息未明确适用于2027届，待确认
+  https://shouqianba.zhiye.com/social/detail?jobAdId=86e765d2-c534-4f90-b94f-d04d27e4170f
 
 - 小红书｜【REDstar】智能流媒体传输算法工程师
   地点：北京市，上海市
@@ -15813,11 +15878,6 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4754858709
 
-- 美团｜商业分析专家
-  地点：北京市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4753925835
-
 - 美团｜净菜运营专家
   地点：北京市
   官网信息未明确适用于2027届，待确认
@@ -15843,15 +15903,15 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4697320043
 
-- 美团｜外卖自取-用户运营
-  地点：北京市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4943024183
-
 - 美团｜人群运营专家
   地点：北京市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4882605463
+
+- ⭐ 产品重点｜美团｜火车票供应链产品经理
+  地点：北京市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=5022396949
 
 - ⭐ 产品重点｜美团｜创新项目产品负责人
   地点：北京市
@@ -15862,6 +15922,11 @@ Wind万得：没有新增
   地点：北京市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4549616172
+
+- 美团｜外卖自取-用户运营
+  地点：北京市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4943024183
 
 - ⭐ 产品重点｜美团｜Keeta-营销平台产品经理
   地点：北京市、深圳市
@@ -15973,60 +16038,55 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://xiaomi.jobs.f.mioffice.cn/campus/position/7670930653174008127/detail
 
-- ⭐ 产品重点｜小米｜产品操盘专员-local
+- ⭐ 产品重点｜小米｜产品操盘专员-手机
   地点：官网未注明
   官网信息未明确适用于2027届，待确认
-  https://xiaomi.jobs.f.mioffice.cn/campus/position/7670934698793404681/detail
-
-- ⭐ 产品重点｜小米｜产品操盘专员-手机-西语
-  地点：官网未注明
-  官网信息未明确适用于2027届，待确认
-  https://xiaomi.jobs.f.mioffice.cn/campus/position/7671129972946290986/detail
-
-- ⭐ 产品重点｜小米｜产品操盘专员-手机-法语
-  地点：官网未注明
-  官网信息未明确适用于2027届，待确认
-  https://xiaomi.jobs.f.mioffice.cn/campus/position/7670884568408557851/detail
-
-- ⭐ 产品重点｜小米｜产品操盘专员-手机-阿拉伯语
-  地点：官网未注明
-  官网信息未明确适用于2027届，待确认
-  https://xiaomi.jobs.f.mioffice.cn/campus/position/7670884383143250202/detail
-
-- ⭐ 产品重点｜小米｜产品操盘专员-AIoT-波兰语-外派
-  地点：官网未注明
-  官网信息未明确适用于2027届，待确认
-  https://xiaomi.jobs.f.mioffice.cn/campus/position/7670884718744766770/detail
-
-- ⭐ 产品重点｜小米｜产品操盘专员-AIoT-土耳其语-外派
-  地点：官网未注明
-  官网信息未明确适用于2027届，待确认
-  https://xiaomi.jobs.f.mioffice.cn/campus/position/7670884938706585894/detail
+  https://xiaomi.jobs.f.mioffice.cn/campus/position/7670884567754901806/detail
 
 - ⭐ 产品重点｜小米｜产品操盘专员-local
   地点：官网未注明
   官网信息未明确适用于2027届，待确认
   https://xiaomi.jobs.f.mioffice.cn/campus/position/7694594747994097962/detail
 
-- ⭐ 产品重点｜小米｜产品操盘专员-手机
+- ⭐ 产品重点｜小米｜产品操盘专员-local
   地点：官网未注明
   官网信息未明确适用于2027届，待确认
-  https://xiaomi.jobs.f.mioffice.cn/campus/position/7670884567754901806/detail
+  https://xiaomi.jobs.f.mioffice.cn/campus/position/7670934698793404681/detail
 
 - ⭐ 产品重点｜小米｜产品操盘专员-手机-俄语
   地点：官网未注明
   官网信息未明确适用于2027届，待确认
   https://xiaomi.jobs.f.mioffice.cn/campus/position/7670884590122699054/detail
 
+- ⭐ 产品重点｜小米｜产品操盘专员-手机-西语
+  地点：官网未注明
+  官网信息未明确适用于2027届，待确认
+  https://xiaomi.jobs.f.mioffice.cn/campus/position/7671129972946290986/detail
+
+- ⭐ 产品重点｜小米｜产品操盘专员-手机-阿拉伯语
+  地点：官网未注明
+  官网信息未明确适用于2027届，待确认
+  https://xiaomi.jobs.f.mioffice.cn/campus/position/7670884383143250202/detail
+
+- ⭐ 产品重点｜小米｜产品操盘专员-AIoT-土耳其语-外派
+  地点：官网未注明
+  官网信息未明确适用于2027届，待确认
+  https://xiaomi.jobs.f.mioffice.cn/campus/position/7670884938706585894/detail
+
+- ⭐ 产品重点｜小米｜产品操盘专员-AIoT-波兰语-外派
+  地点：官网未注明
+  官网信息未明确适用于2027届，待确认
+  https://xiaomi.jobs.f.mioffice.cn/campus/position/7670884718744766770/detail
+
+- ⭐ 产品重点｜小米｜产品操盘专员-手机-法语
+  地点：官网未注明
+  官网信息未明确适用于2027届，待确认
+  https://xiaomi.jobs.f.mioffice.cn/campus/position/7670884568408557851/detail
+
 - 小红书｜【REDstar】基础模型算法工程师
   地点：北京市，上海市
   官网信息未明确适用于2027届，待确认
   https://job.xiaohongshu.com/campus/position?positionId=23041
-
-- 美团｜美团会员-权益运营
-  地点：北京市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4737441487
 
 - 美团｜外卖-商业分析师（补贴算法策略）
   地点：北京市
@@ -16042,6 +16102,11 @@ Wind万得：没有新增
   地点：北京市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4796305368
+
+- 美团｜美团会员-权益运营
+  地点：北京市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4737441487
 
 - 美团｜AI组织转型
   地点：上海市
@@ -16073,20 +16138,15 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://soulapp.jobs.feishu.cn/index/position/7686459906308737323/detail
 
-- ⭐ 产品重点｜美团｜业务Agent分析师（AI&数据产品方向）
-  地点：北京市
+- ⭐ 产品重点｜科大讯飞｜产品经理(J13399)
+  地点：官网未注明
   官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=5018946236
+  https://iflytek.zhiye.com/campus/detail?jobAdId=ed343410-6036-4902-b8cf-3b11b8416142
 
-- ⭐ 产品重点｜美团｜闪购-IT赋能业务-产品运营
-  地点：北京市
+- 美团｜消费医疗 AI2B - AI全栈工程师
+  地点：上海市
   官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4580434257
-
-- 美团｜外卖-增长策略分析（代运营业务）
-  地点：北京市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4676424382
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=5016635925
 
 - ⭐ 产品重点｜美团｜百货PB产品经理
   地点：北京市、上海市、杭州市、广州市、深圳市
@@ -16108,10 +16168,25 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4721163866
 
+- 美团｜商品包装设计师
+  地点：北京市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4531631496
+
 - 美团｜下沉零售履约策略运营专家
   地点：北京市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4449760254
+
+- ⭐ 产品重点｜美团｜业务Agent分析师（AI&数据产品方向）
+  地点：北京市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=5018946236
+
+- ⭐ 产品重点｜美团｜闪购-IT赋能业务-产品运营
+  地点：北京市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4580434257
 
 - ⭐ 产品重点｜美团｜产业研究与投资-消费、酒旅和AI产品方向
   地点：北京市
@@ -16223,11 +16298,6 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4687345552
 
-- 美团｜商品包装设计师
-  地点：北京市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4531631496
-
 - 美团｜【北斗】AI Agent工程师（大模型方向）
   地点：北京市、上海市
   官网信息未明确适用于2027届，待确认
@@ -16253,16 +16323,6 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=2936400656
 
-- ⭐ 产品重点｜科大讯飞｜产品经理(J13399)
-  地点：官网未注明
-  官网信息未明确适用于2027届，待确认
-  https://iflytek.zhiye.com/campus/detail?jobAdId=ed343410-6036-4902-b8cf-3b11b8416142
-
-- 美团｜酒店流量策略和供需匹配机制负责人
-  地点：北京市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4643165130
-
 - ⭐ 产品重点｜美团｜高级C端产品运营-到餐预约订座
   地点：北京市
   官网信息未明确适用于2027届，待确认
@@ -16272,6 +16332,11 @@ Wind万得：没有新增
   地点：北京市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4923084899
+
+- 美团｜酒店流量策略和供需匹配机制负责人
+  地点：北京市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4643165130
 
 - 美团｜用户运营专家-服务零售
   地点：上海市
@@ -16478,11 +16543,6 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4707496370
 
-- 美团｜美团骑行-大区策略运营
-  地点：北京市、成都市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4956053782
-
 - 美团｜美团外卖-策略分析专家
   地点：北京市
   官网信息未明确适用于2027届，待确认
@@ -16517,6 +16577,11 @@ Wind万得：没有新增
   地点：北京市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4215723792
+
+- 美团｜美团骑行-大区策略运营
+  地点：北京市、成都市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4956053782
 
 - 美团｜生鲜商品运营专家
   地点：北京市
@@ -16908,6 +16973,11 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=3758011281
 
+- 美团｜渠道销售策略（AI方向）
+  地点：北京市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4939787704
+
 - ⭐ 产品重点｜美团｜用户产品运营（POI信息内容方向）
   地点：北京市
   官网信息未明确适用于2027届，待确认
@@ -16917,11 +16987,6 @@ Wind万得：没有新增
   地点：北京市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=3880052114
-
-- 美团｜渠道销售策略（AI方向）
-  地点：北京市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4939787704
 
 - 美团｜生成式搜索召回算法工程师
   地点：北京市
@@ -16968,6 +17033,11 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4656318067
 
+- 美团｜小象超市-城市运营-广州
+  地点：广州市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=5018886218
+
 - 美团｜小象超市-策略运营专家（效能）
   地点：北京市
   官网信息未明确适用于2027届，待确认
@@ -16992,11 +17062,6 @@ Wind万得：没有新增
   地点：多哈
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4902979076
-
-- 美团｜市场洞察研究
-  地点：北京市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4672284177
 
 - 美团｜歪马商业分析师
   地点：北京市
@@ -17163,16 +17228,6 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://job.xiaohongshu.com/campus/position?positionId=20873
 
-- ⭐ 产品重点｜美团｜闪购SaaS仓储物流产品经理
-  地点：北京市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4909037391
-
-- 美团｜AI评测工程师
-  地点：北京市、上海市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4786797684
-
 - 美团｜用户补贴策略专家
   地点：北京市
   官网信息未明确适用于2027届，待确认
@@ -17192,6 +17247,16 @@ Wind万得：没有新增
   地点：北京市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4563930748
+
+- ⭐ 产品重点｜美团｜闪购SaaS仓储物流产品经理
+  地点：北京市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4909037391
+
+- 美团｜AI评测工程师
+  地点：北京市、上海市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4786797684
 
 - 美团｜AI搜&Agent开发算法工程师
   地点：北京市
@@ -17343,11 +17408,6 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4977227808
 
-- 美团｜充电宝中小客策略运营专家
-  地点：北京市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4392154632
-
 - 美团｜外卖-商业分析师（大盘经营方向）
   地点：北京市
   官网信息未明确适用于2027届，待确认
@@ -17408,16 +17468,6 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://job.xiaohongshu.com/campus/position?positionId=20870
 
-- 美团｜项目运营
-  地点：北京市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4934481848
-
-- 美团｜核心本地商业酒店旅行事业部内控BP
-  地点：北京市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=5020581226
-
 - 美团｜品牌运营专家
   地点：北京市
   官网信息未明确适用于2027届，待确认
@@ -17427,6 +17477,16 @@ Wind万得：没有新增
   地点：北京市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=3008237497
+
+- 美团｜核心本地商业酒店旅行事业部内控BP
+  地点：北京市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=5020581226
+
+- 美团｜项目运营
+  地点：北京市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4934481848
 
 - 美团｜自有品牌Private Label商品运营
   地点：北京市、上海市
@@ -17676,6 +17736,26 @@ Wind万得：没有新增
 - 美团｜闪购-歪马-库存管理专家
   地点：北京市
   官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4937286244
+
+- 美团｜进向运输主管-快驴重庆
+  地点：重庆市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=5011460971
+
+- 美团｜门店经营策略专家-西北
+  地点：西安市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4863127838
+
+- 美团｜用户研究专家（骑手生态）
+  地点：北京市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4663364114
+
+- 美团｜闪购-歪马-库存管理专家
+  地点：北京市
+  官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4968982524
 
 - 美团｜供应商质量管理与选商标准
@@ -17683,25 +17763,10 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4892350716
 
-- 美团｜闪购-歪马-库存管理专家
-  地点：北京市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4937286244
-
-- 美团｜门店经营策略专家-西北
-  地点：西安市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4863127838
-
 - 美团｜AI开发工程师
   地点：北京市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4407900887
-
-- 美团｜用户研究专家（骑手生态）
-  地点：北京市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4663364114
 
 - 美团｜Keeta技术-后台工程师（调度系统方向）
   地点：北京市
@@ -17863,25 +17928,25 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=3376492114
 
-- 美团｜美团骑行-大区策略运营
-  地点：成都市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4898376085
-
 - 美团｜Keeta-商业分析师（经营分析）
   地点：香港特别行政区
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4976125679
 
-- 美团｜西南安全经理
-  地点：昆明市、贵阳市、南宁市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4680777278
-
 - 美团｜数据科学家（实验平台方向）
   地点：北京市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4645330127
+
+- 美团｜美团骑行-大区策略运营
+  地点：成都市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4898376085
+
+- 美团｜西南安全经理
+  地点：昆明市、贵阳市、南宁市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4680777278
 
 - ⭐ 产品重点｜美团｜下沉市场-属地化广告产品运营（线下广告方向）
   地点：北京市
@@ -17948,11 +18013,6 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4419842142
 
-- ⭐ 产品重点｜小米｜产品操盘专员-AIoT-俄语-外派
-  地点：官网未注明
-  官网信息未明确适用于2027届，待确认
-  https://xiaomi.jobs.f.mioffice.cn/campus/position/7670884403308054830/detail
-
 - ⭐ 产品重点｜小米｜产品操盘专员-AIoT-日语-外派
   地点：官网未注明
   官网信息未明确适用于2027届，待确认
@@ -17973,25 +18033,40 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://xiaomi.jobs.f.mioffice.cn/campus/position/7670884499672762650/detail
 
-- ⭐ 产品重点｜小米｜产品操盘专员-AIoT-阿拉伯语-外派
+- ⭐ 产品重点｜小米｜产品操盘专员-AIoT-俄语-外派
   地点：官网未注明
   官网信息未明确适用于2027届，待确认
-  https://xiaomi.jobs.f.mioffice.cn/campus/position/7670884718745487666/detail
+  https://xiaomi.jobs.f.mioffice.cn/campus/position/7670884403308054830/detail
+
+- ⭐ 产品重点｜小米｜产品操盘专员-AIoT-葡语-外派
+  地点：官网未注明
+  官网信息未明确适用于2027届，待确认
+  https://xiaomi.jobs.f.mioffice.cn/campus/position/7670935581257713958/detail
 
 - ⭐ 产品重点｜小米｜产品操盘专员-AIoT-意大利语-外派
   地点：官网未注明
   官网信息未明确适用于2027届，待确认
   https://xiaomi.jobs.f.mioffice.cn/campus/position/7670884372401637641/detail
 
+- ⭐ 产品重点｜小米｜产品操盘专员-AIoT-阿拉伯语-外派
+  地点：官网未注明
+  官网信息未明确适用于2027届，待确认
+  https://xiaomi.jobs.f.mioffice.cn/campus/position/7670884718745487666/detail
+
 - ⭐ 产品重点｜Soul｜产品经理
   地点：官网未注明
   官网信息未明确适用于2027届，待确认
   https://soulapp.jobs.feishu.cn/index/position/7321559832367991050/detail
 
-- 美团｜小象超市-线下店服务体验运营-成都
-  地点：成都市
+- ⭐ 产品重点｜科大讯飞｜产品运营(J13401)
+  地点：官网未注明
   官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4704954573
+  https://iflytek.zhiye.com/campus/detail?jobAdId=8dc3e06b-c960-4031-81c2-ee498604e611
+
+- 美团｜市场洞察研究
+  地点：北京市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4672284177
 
 - 美团｜物流仓网规划
   地点：北京市
@@ -18002,6 +18077,11 @@ Wind万得：没有新增
   地点：北京市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4895507018
+
+- 美团｜小象超市-线下店服务体验运营-成都
+  地点：成都市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4704954573
 
 - 美团｜生鲜&3R计划管理岗
   地点：北京市、广州市
@@ -18133,11 +18213,6 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4534241363
 
-- 美团｜LongCat - 数据策略与数据科学算法研究员
-  地点：北京市、上海市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4517224406
-
 - 美团｜大模型解决方案专家
   地点：北京市、上海市
   官网信息未明确适用于2027届，待确认
@@ -18147,11 +18222,6 @@ Wind万得：没有新增
   地点：北京市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=3300336612
-
-- ⭐ 产品重点｜科大讯飞｜产品运营(J13401)
-  地点：官网未注明
-  官网信息未明确适用于2027届，待确认
-  https://iflytek.zhiye.com/campus/detail?jobAdId=8dc3e06b-c960-4031-81c2-ee498604e611
 
 - 小红书｜【REDstar】AI Agent工程师-社区工程
   地点：北京市，上海市
@@ -18168,11 +18238,6 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://job.xiaohongshu.com/campus/position?positionId=20875
 
-- 美团｜美团会员-商家生态权益运营
-  地点：北京市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4829485577
-
 - 美团｜沙特SMB销售运营
   地点：利雅得
   官网信息未明确适用于2027届，待确认
@@ -18187,6 +18252,11 @@ Wind万得：没有新增
   地点：北京市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4999073374
+
+- 美团｜美团会员-商家生态权益运营
+  地点：北京市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4829485577
 
 - 美团｜AI应用PDE
   地点：北京市
@@ -18323,6 +18393,11 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=3802835253
 
+- 美团｜校园外卖投标经理
+  地点：北京市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4966726656
+
 - 美团｜闪购歪马财务BP（FPA方向）
   地点：北京市
   官网信息未明确适用于2027届，待确认
@@ -18332,11 +18407,6 @@ Wind万得：没有新增
   地点：北京市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4611108262
-
-- 美团｜校园外卖投标经理
-  地点：北京市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4966726656
 
 - 美团｜高级战略专家
   地点：北京市
@@ -18357,6 +18427,11 @@ Wind万得：没有新增
   地点：北京市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4293712339
+
+- ⭐ 产品重点｜科大讯飞｜PMO经理-产品管理方向(J13554)
+  地点：官网未注明
+  官网信息未明确适用于2027届，待确认
+  https://iflytek.zhiye.com/campus/detail?jobAdId=7438c192-246b-4619-bec9-666e757808dc
 
 - ⭐ 产品重点｜腾讯｜产品策划
   地点：深圳总部 北京 上海 广州 成都 杭州 
@@ -18458,10 +18533,10 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4529954465
 
-- ⭐ 产品重点｜科大讯飞｜PMO经理-产品管理方向(J13554)
-  地点：官网未注明
+- 美团｜获客及消费资产商业分析
+  地点：上海市
   官网信息未明确适用于2027届，待确认
-  https://iflytek.zhiye.com/campus/detail?jobAdId=7438c192-246b-4619-bec9-666e757808dc
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4934393496
 
 - 美团｜到餐-商业分析师（供给策略方向）
   地点：北京市
@@ -18472,11 +18547,6 @@ Wind万得：没有新增
   地点：深圳市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4850542784
-
-- 美团｜获客及消费资产商业分析
-  地点：上海市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4934393496
 
 - 美团｜Keeta财务总部FPA
   地点：北京市
@@ -18618,15 +18688,15 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=2034698307
 
-- ⭐ 产品重点｜小米｜产品操盘专员-西语-local
-  地点：官网未注明
-  官网信息未明确适用于2027届，待确认
-  https://xiaomi.jobs.f.mioffice.cn/campus/position/7670934555872348470/detail
-
 - ⭐ 产品重点｜小米｜产品操盘专员-法语-local
   地点：官网未注明
   官网信息未明确适用于2027届，待确认
   https://xiaomi.jobs.f.mioffice.cn/campus/position/7670933400378804534/detail
+
+- ⭐ 产品重点｜小米｜产品操盘专员-西语-local
+  地点：官网未注明
+  官网信息未明确适用于2027届，待确认
+  https://xiaomi.jobs.f.mioffice.cn/campus/position/7670934555872348470/detail
 
 - ⭐ 产品重点｜小米｜产品操盘专员-手机-外派
   地点：官网未注明
@@ -18648,15 +18718,15 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://job.xiaohongshu.com/campus/position?positionId=20622
 
-- 美团｜企业客户运营
-  地点：北京市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4990011419
-
 - 美团｜核心本地商业-商家治理算法工程师
   地点：北京市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4643283834
+
+- 美团｜企业客户运营
+  地点：北京市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4990011419
 
 - 美团｜下沉市场 - 场景增长运营
   地点：北京市
@@ -18868,25 +18938,25 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4723520156
 
-- 美团｜区域应急处置负责人
-  地点：南京市、苏州市、杭州市、广州市、深圳市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4830053359
-
 - 美团｜闪购营销财务BP
   地点：北京市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4937906697
 
-- 美团｜到餐-营销财务BP（策略分析方向）
-  地点：北京市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4866703263
-
 - 美团｜财务报告专家
   地点：北京市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4724789001
+
+- 美团｜区域应急处置负责人
+  地点：南京市、苏州市、杭州市、广州市、深圳市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4830053359
+
+- 美团｜到餐-营销财务BP（策略分析方向）
+  地点：北京市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4866703263
 
 - 美团｜店推佣金资源策略（费效优化方向）
   地点：北京市
@@ -19208,15 +19278,15 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://xiaomi.jobs.f.mioffice.cn/campus/position/7671292513986988298/detail
 
-- 美团｜到餐商业化策略分析师
-  地点：北京市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4591676000
-
 - 美团｜研发财务BP
   地点：北京市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4990012950
+
+- 美团｜到餐商业化策略分析师
+  地点：北京市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4591676000
 
 - 美团｜AI builder 组织发展专家
   地点：北京市、上海市
@@ -19273,25 +19343,10 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://job.xiaohongshu.com/campus/position?positionId=16670
 
-- 美团｜干调PB集采专家
-  地点：北京市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=3934765291
-
-- 美团｜美团外卖-AI赋能运营专家
-  地点：北京市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=5021223357
-
 - 美团｜美团名酒行品类运营
   地点：北京市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4971297039
-
-- 美团｜LongCat-基座大模型评测算法研究员（多模态、具身方向）
-  地点：北京市、上海市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=3848257556
 
 - 美团｜到餐-策略运营（物料策略及运营方向）
   地点：北京市
@@ -19317,6 +19372,21 @@ Wind万得：没有新增
   地点：北京市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4566579169
+
+- 美团｜美团外卖-AI赋能运营专家
+  地点：北京市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=5021223357
+
+- 美团｜干调PB集采专家
+  地点：北京市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=3934765291
+
+- 美团｜LongCat-基座大模型评测算法研究员（多模态、具身方向）
+  地点：北京市、上海市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=3848257556
 
 - 美团｜安全算法工程师
   地点：北京市、上海市、杭州市
@@ -19468,15 +19538,15 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4473665927
 
-- 美团｜财务科技-全栈开发工程师（员工报销方向）
-  地点：成都市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4990092485
-
 - 美团｜国际信贷研发工程师
   地点：北京市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4939260332
+
+- 美团｜财务科技-全栈开发工程师（员工报销方向）
+  地点：成都市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4990092485
 
 - 美团｜AI Builder（智能学习方向）
   地点：北京市
@@ -19528,6 +19598,26 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=3629309975
 
+- ⭐ 产品重点｜科大讯飞｜产品运营经理-2B2C市场方向(J13402)
+  地点：官网未注明
+  官网信息未明确适用于2027届，待确认
+  https://iflytek.zhiye.com/campus/detail?jobAdId=583b9eb2-5164-439d-b1c6-5d6e976bd2cb
+
+- 美团｜无人机-商家运营负责人
+  地点：深圳市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=5008631928
+
+- 美团｜酒店运营督导
+  地点：天津市、哈尔滨市、济南市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4842587410
+
+- 美团｜外卖-KA品类经理
+  地点：北京市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4762821890
+
 - 美团｜Keeta COE 高阶岗
   地点：北京市、上海市、深圳市
   官网信息未明确适用于2027届，待确认
@@ -19543,25 +19633,10 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4957238008
 
-- 美团｜无人机-商家运营负责人
-  地点：深圳市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=5008631928
-
 - 美团｜快乐猴-生鲜品质管理专家
   地点：北京市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=5015621741
-
-- 美团｜酒店运营督导
-  地点：天津市、哈尔滨市、济南市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4842587410
-
-- 美团｜外卖-KA品类经理
-  地点：北京市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4762821890
 
 - 美团｜小象超市-深圳前置仓运维主管
   地点：深圳市
@@ -19703,11 +19778,6 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=2195843141
 
-- ⭐ 产品重点｜科大讯飞｜产品运营经理-2B2C市场方向(J13402)
-  地点：官网未注明
-  官网信息未明确适用于2027届，待确认
-  https://iflytek.zhiye.com/campus/detail?jobAdId=583b9eb2-5164-439d-b1c6-5d6e976bd2cb
-
 - 小红书｜【REDstar】大模型算法工程师-内容理解方向
   地点：北京市，上海市
   官网信息未明确适用于2027届，待确认
@@ -19723,16 +19793,6 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://job.xiaohongshu.com/campus/position?positionId=20867
 
-- 美团｜LongCat-基座Agent评测分析算法研究员
-  地点：北京市、上海市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4977027378
-
-- 美团｜美团酒旅目的地城市营销
-  地点：北京市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4854228168
-
 - 美团｜商家经营策略专家
   地点：北京市
   官网信息未明确适用于2027届，待确认
@@ -19747,6 +19807,16 @@ Wind万得：没有新增
   地点：北京市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4862920719
+
+- 美团｜LongCat-基座Agent评测分析算法研究员
+  地点：北京市、上海市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4977027378
+
+- 美团｜美团酒旅目的地城市营销
+  地点：北京市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4854228168
 
 - 美团｜交易系统平台部-商品供给-AI Agent开发工程师
   地点：北京市
@@ -19898,11 +19968,6 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=3524445451
 
-- 美团｜战略项目管理专家
-  地点：北京市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4971551963
-
 - 美团｜境外KA运营
   地点：上海市
   官网信息未明确适用于2027届，待确认
@@ -19928,6 +19993,11 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4737735477
 
+- 美团｜BPO运营支持（采集&大模型标注方向）
+  地点：北京市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4966780723
+
 - 美团｜Logistics Operations Analysis & Enablement Expert  履约经营分析与赋能专家
   地点：利雅得
   官网信息未明确适用于2027届，待确认
@@ -19937,11 +20007,6 @@ Wind万得：没有新增
   地点：北京市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4942401011
-
-- 美团｜BPO运营支持（采集&大模型标注方向）
-  地点：北京市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4966780723
 
 - 美团｜下沉学习发展
   地点：北京市
@@ -20123,11 +20188,6 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4531741395
 
-- ⭐ 产品重点｜小米｜产品认证工程师
-  地点：官网未注明
-  官网信息未明确适用于2027届，待确认
-  https://xiaomi.jobs.f.mioffice.cn/campus/position/7671287965008431406/detail
-
 - ⭐ 产品重点｜小米｜海外产品合规工程师-汽车
   地点：官网未注明
   官网信息未明确适用于2027届，待确认
@@ -20138,15 +20198,15 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://careers.tencent.com/jobdesc.html?postId=1274481034578500625
 
-- 美团｜骑手体验治理策略运营
-  地点：北京市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4621428660
-
 - 美团｜外卖-商家出餐体验运营
   地点：北京市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=5006801238
+
+- 美团｜骑手体验治理策略运营
+  地点：北京市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4621428660
 
 - 美团｜交易系统平台部-营销优惠促销-高级Java工程师
   地点：北京市
@@ -20228,6 +20288,16 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://job.xiaohongshu.com/campus/position?positionId=16673
 
+- 美团｜美团企业版-大客户销售经理（全国区域KA）
+  地点：上海市、杭州市、北京市、深圳市、广州市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4896663486
+
+- 美团｜闪购-品牌-品牌商务（酒水）
+  地点：北京市、上海市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4595108511
+
 - 美团｜零部件质量管理负责人
   地点：北京市、上海市、深圳市
   官网信息未明确适用于2027届，待确认
@@ -20238,20 +20308,15 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4826626023
 
-- 美团｜闪购-品牌-品牌商务（酒水）
-  地点：北京市、上海市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4595108511
-
-- 美团｜美团企业版-大客户销售经理（全国区域KA）
-  地点：上海市、杭州市、北京市、深圳市、广州市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4896663486
-
 - 美团｜便利店闪电仓商家运营专家
   地点：北京市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4527520235
+
+- 美团｜消费医疗 - AI全栈工程师
+  地点：上海市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=5003885623
 
 - 美团｜服务体验优化专家
   地点：北京市
@@ -20282,11 +20347,6 @@ Wind万得：没有新增
   地点：广州市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4730813232
-
-- 美团｜美团外卖商家拓展运营专员
-  地点：珠海市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4806606602
 
 - 美团｜乐生活- KA大客户销售-休闲行业
   地点：上海市、杭州市
@@ -20398,11 +20458,6 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=3424768905
 
-- 美团｜大客户销售（线索和新行业）
-  地点：北京市、上海市、深圳市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4708709770
-
 - 美团｜运维开发工程师
   地点：北京市
   官网信息未明确适用于2027届，待确认
@@ -20468,35 +20523,35 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://job.xiaohongshu.com/campus/position?positionId=20888
 
-- 美团｜销运分析专家
+- 美团｜经营分析（财务方向）- 到餐业务
   地点：北京市
   官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4739222752
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4932206678
 
 - 美团｜Keeta-商业分析师（经营分析方向）
   地点：香港特别行政区
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=5019819736
 
-- 美团｜经营分析（财务方向）- 到餐业务
-  地点：北京市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4932206678
-
 - 美团｜CLC综合分析FPA
   地点：北京市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4929933570
 
-- 美团｜配送安全经理
-  地点：天津市、石家庄市、唐山市、秦皇岛市、邯郸市、保定市、廊坊市、太原市、西安市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4713288261
-
 - 美团｜美团外卖-策略分析专家（区域KA）
   地点：北京市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4992668744
+
+- 美团｜销运分析专家
+  地点：北京市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4739222752
+
+- 美团｜配送安全经理
+  地点：天津市、石家庄市、唐山市、秦皇岛市、邯郸市、保定市、廊坊市、太原市、西安市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4713288261
 
 - 美团｜快乐猴-厦门门店区域中台-效率标准
   地点：厦门市
@@ -20828,15 +20883,15 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://job.xiaohongshu.com/campus/position?positionId=21827
 
-- 美团｜美团骑行-运营经理（西安）
-  地点：西安市
+- 美团｜充电宝区域经理-全国
+  地点：北京市、天津市、济南市、上海市、杭州市、深圳市、福州市、南京市、苏州市、合肥市、石家庄市、泉州市、广州市、南昌市、呼和浩特市、沈阳市、长春市、吉林市、大连市、成都市、长沙市、武汉市、西安市、昆明市、太原市、兰州市、南宁市、乌鲁木齐市、郑州市
   官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4372941403
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=5019615892
 
-- 美团｜高级安全运营工程师
-  地点：北京市、成都市
+- 美团｜充电宝KA公共服务组战区长-政企方向
+  地点：北京市、上海市、广州市、深圳市、杭州市、成都市、西安市、武汉市
   官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4791236953
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4875438946
 
 - 美团｜美团骑行-运营主管（上海）
   地点：上海市
@@ -20852,6 +20907,16 @@ Wind万得：没有新增
   地点：北京市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4863302334
+
+- 美团｜美团骑行-运营经理（西安）
+  地点：西安市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4372941403
+
+- 美团｜高级安全运营工程师
+  地点：北京市、成都市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4791236953
 
 - 美团｜美团骑行-运营主管（东莞）
   地点：东莞市
@@ -20947,11 +21012,6 @@ Wind万得：没有新增
   地点：西安市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4901244337
-
-- 美团｜充电宝KA公共服务组战区长-政企方向
-  地点：北京市、上海市、广州市、深圳市、杭州市、成都市、西安市、武汉市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4875438946
 
 - 美团｜美团骑行-运营主管（成都）
   地点：成都市
@@ -21073,11 +21133,6 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=3464484946
 
-- 美团｜闪购-酒饮官旗闪电仓-供应链计划专家
-  地点：北京市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4954548218
-
 - 美团｜财务科技（ERP方向）- 全栈开发工程师
   地点：北京市
   官网信息未明确适用于2027届，待确认
@@ -21087,6 +21142,11 @@ Wind万得：没有新增
   地点：北京市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=2407942805
+
+- 美团｜闪购-酒饮官旗闪电仓-供应链计划专家
+  地点：北京市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4954548218
 
 - 美团｜骑行营销Java工程师
   地点：北京市
@@ -21223,25 +21283,30 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://careers.tencent.com/jobdesc.html?postId=1283126469811577856
 
-- 美团｜重庆PC—三方烘培加工主管
-  地点：重庆市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=5007128629
-
 - 美团｜小象超市-配送渠道经理（苏州）
   地点：苏州市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4965552636
 
-- 美团｜龙珠-消费投资人
-  地点：北京市、上海市、深圳市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4887003752
-
 - 美团｜餐饮系统-商业分析专家（单店市场方向）
   地点：北京市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4776911919
+
+- 美团｜运营督导TL
+  地点：广州市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=5023328594
+
+- 美团｜成都PC—三方烘培加工主管
+  地点：成都市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=5007189249
+
+- 美团｜CKA上海履约中心-白班运营主管
+  地点：上海市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=5021723879
 
 - 美团｜闪电仓商分BP
   地点：北京市
@@ -21257,6 +21322,16 @@ Wind万得：没有新增
   地点：武汉市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4806751327
+
+- 美团｜重庆PC—三方烘培加工主管
+  地点：重庆市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=5007128629
+
+- 美团｜龙珠-消费投资人
+  地点：北京市、上海市、深圳市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4887003752
 
 - 美团｜酒店旅行财务-综合分析
   地点：北京市
@@ -21357,11 +21432,6 @@ Wind万得：没有新增
   地点：长沙市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4848672423
-
-- 美团｜运营督导
-  地点：广州市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4881735333
 
 - 美团｜小象超市-配送渠道经理（无锡）
   地点：无锡市
@@ -21473,16 +21543,6 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://job.xiaohongshu.com/campus/position?positionId=20960
 
-- 美团｜销售运营
-  地点：北京市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4802436115
-
-- 美团｜无人车业务部-区域运维前线主管
-  地点：佛山市、东莞市、中山市、珠海市、济南市、临沂市、潍坊市、青岛市、烟台市、淄博市、南通市、苏州市、南京市、温州市、杭州市、宁波市、深圳市、广州市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4605195784
-
 - 美团｜小象超市-商品陈列
   地点：北京市
   官网信息未明确适用于2027届，待确认
@@ -21492,6 +21552,21 @@ Wind万得：没有新增
   地点：深圳市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4689154884
+
+- 美团｜包装/品牌设计师（对接海外业务）
+  地点：北京市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=3936516577
+
+- 美团｜销售运营
+  地点：北京市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4802436115
+
+- 美团｜无人车业务部-区域运维前线主管
+  地点：佛山市、东莞市、中山市、珠海市、济南市、临沂市、潍坊市、青岛市、烟台市、淄博市、南通市、苏州市、南京市、温州市、杭州市、宁波市、深圳市、广州市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4605195784
 
 - 美团｜供应链管理专家
   地点：深圳市
@@ -21617,11 +21692,6 @@ Wind万得：没有新增
   地点：北京市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4757843759
-
-- 美团｜包装/品牌设计师（对接海外业务）
-  地点：北京市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=3936516577
 
 - 美团｜公共关系岗（公益方向）
   地点：北京市
@@ -21758,21 +21828,6 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=3046093166
 
-- 美团｜合作商管理专家
-  地点：北京市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4885647446
-
-- 美团｜快乐猴-招聘运营专家
-  地点：北京市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=5017665323
-
-- 美团｜具身智能业务财务BP
-  地点：深圳市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=5006835617
-
 - 美团｜品牌广告KA
   地点：北京市、上海市
   官网信息未明确适用于2027届，待确认
@@ -21802,6 +21857,21 @@ Wind万得：没有新增
   地点：上海市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4863671217
+
+- 美团｜合作商管理专家
+  地点：北京市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4885647446
+
+- 美团｜快乐猴-招聘运营专家
+  地点：北京市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=5017665323
+
+- 美团｜具身智能业务财务BP
+  地点：深圳市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=5006835617
 
 - 美团｜无人车HR AI Builder
   地点：北京市
@@ -21898,11 +21968,6 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4940780557
 
-- 美团｜消费医疗 - AI全栈工程师
-  地点：上海市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=5003885623
-
 - 美团｜自动驾驶仿真平台负责人
   地点：北京市
   官网信息未明确适用于2027届，待确认
@@ -21953,15 +22018,15 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://xiaomi.jobs.f.mioffice.cn/campus/position/7670914878768597274/detail
 
-- ⭐ 产品重点｜收钱吧｜产品运营（营销方向）(J11411)
-  地点：官网未注明
-  官网信息未明确适用于2027届，待确认
-  https://shouqianba.zhiye.com/social/detail?jobAdId=59b92795-9508-4be7-993d-341da6d86aa8
-
 - 美团｜partnership management manager
   地点：利雅得、达曼
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4751448395
+
+- ⭐ 产品重点｜收钱吧｜产品运营（营销方向）(J11411)
+  地点：官网未注明
+  官网信息未明确适用于2027届，待确认
+  https://shouqianba.zhiye.com/social/detail?jobAdId=59b92795-9508-4be7-993d-341da6d86aa8
 
 - 小红书｜【REDstar】流式视频生成算法工程师
   地点：北京市，上海市
@@ -21983,21 +22048,6 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://careers.tencent.com/jobdesc.html?postId=1296891644968402945
 
-- 美团｜自动驾驶云控平台 服务端技术专家
-  地点：北京市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4797791967
-
-- 美团｜品类采控TL
-  地点：北京市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4419209700
-
-- 美团｜小象超市-线下店门店培训运营-北京
-  地点：北京市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4454016473
-
 - 美团｜大模型算法工程师（网络安全方向）
   地点：北京市、上海市
   官网信息未明确适用于2027届，待确认
@@ -22017,6 +22067,21 @@ Wind万得：没有新增
   地点：北京市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4855796333
+
+- 美团｜自动驾驶云控平台 服务端技术专家
+  地点：北京市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4797791967
+
+- 美团｜品类采控TL
+  地点：北京市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4419209700
+
+- 美团｜小象超市-线下店门店培训运营-北京
+  地点：北京市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4454016473
 
 - 美团｜运营支持
   地点：北京市
@@ -22057,11 +22122,6 @@ Wind万得：没有新增
   地点：长春市、哈尔滨市、济南市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4402809516
-
-- 美团｜仓配经理
-  地点：长春市、福州市、临沂市、洛阳市、武汉市、昆明市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4288774190
 
 - 美团｜租车BD经理
   地点：上海市
@@ -22168,11 +22228,6 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4902435699
 
-- 美团｜充电宝 CKA销售（杭州/金华/义乌）
-  地点：杭州市、金华市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4496600534
-
 - 美团｜闪购-松鼠自有品牌质量管理
   地点：北京市、上海市
   官网信息未明确适用于2027届，待确认
@@ -22277,11 +22332,6 @@ Wind万得：没有新增
   地点：杭州市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4622163230
-
-- 美团｜充电宝CKA销售（太原）
-  地点：太原市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4617791554
 
 - 美团｜歪马送酒直营主管【昆明】
   地点：昆明市
@@ -22868,6 +22918,11 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4846533660
 
+- 美团｜快驴-西安调度主管
+  地点：西安市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=5016386196
+
 - 美团｜华东配送经理
   地点：无锡市、常州市、泰州市、南通市、芜湖市
   官网信息未明确适用于2027届，待确认
@@ -23013,6 +23068,11 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4566481225
 
+- 美团｜美团平台HR BPL
+  地点：北京市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=5007652727
+
 - 美团｜非商旅分销运营
   地点：北京市
   官网信息未明确适用于2027届，待确认
@@ -23022,11 +23082,6 @@ Wind万得：没有新增
   地点：北京市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4004545019
-
-- 美团｜美团平台HR BPL
-  地点：北京市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=5007652727
 
 - 美团｜区域安全管理专家
   地点：南京市、苏州市、杭州市、广州市、深圳市
@@ -23093,21 +23148,6 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=3583256658
 
-- 美团｜特价团-郑州销售bd
-  地点：郑州市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4965291807
-
-- 美团｜广告销售-易生活-南部大区
-  地点：上海市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=3006639857
-
-- 美团｜销售运营（酒店餐饮策略）
-  地点：北京市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4957376480
-
 - 美团｜闪购-松鼠-供应链计划(华南)
   地点：深圳市
   官网信息未明确适用于2027届，待确认
@@ -23127,6 +23167,21 @@ Wind万得：没有新增
   地点：北京市、成都市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4921099985
+
+- 美团｜特价团-郑州销售bd
+  地点：郑州市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4965291807
+
+- 美团｜广告销售-易生活-南部大区
+  地点：上海市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=3006639857
+
+- 美团｜销售运营（酒店餐饮策略）
+  地点：北京市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4957376480
 
 - 美团｜供应链计划运营（S&OP方向）
   地点：北京市
@@ -23343,15 +23398,15 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=3043132559
 
-- 美团｜零售财务BP-物流财务BP
-  地点：北京市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4692070491
-
 - 美团｜交易系统平台部-券平台-高级Java开发工程师
   地点：北京市、上海市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4104208400
+
+- 美团｜零售财务BP-物流财务BP
+  地点：北京市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4692070491
 
 - 美团｜闪购战略专家
   地点：北京市
@@ -23422,11 +23477,6 @@ Wind万得：没有新增
   地点：利雅得
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4966877468
-
-- 美团｜信贷政府事务专家-消保方向（AI工具驱动）
-  地点：北京市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4592399602
 
 - 美团｜核心本地商业财务运营-酒旅财务方案
   地点：北京市
@@ -23703,11 +23753,6 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://careers.tencent.com/jobdesc.html?postId=1331293544987829248
 
-- 美团｜餐饮系统-解决方案负责人
-  地点：北京市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4892757114
-
 - 美团｜餐饮系统-项目经理（华北）
   地点：北京市
   官网信息未明确适用于2027届，待确认
@@ -23722,6 +23767,11 @@ Wind万得：没有新增
   地点：北京市、深圳市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4671749857
+
+- 美团｜餐饮系统-解决方案负责人
+  地点：北京市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4892757114
 
 - 美团｜政府处置高投（活水）
   地点：石家庄市、武汉市
@@ -23853,16 +23903,6 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://careers.tencent.com/jobdesc.html?postId=1284528300198503424
 
-- 美团｜小象超市-分区经理(沈阳)
-  地点：沈阳市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4992601640
-
-- 美团｜小象超市-分区经理（东莞）
-  地点：东莞市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4987938603
-
 - 美团｜小象超市-分区经理(惠州)
   地点：惠州市
   官网信息未明确适用于2027届，待确认
@@ -23917,6 +23957,16 @@ Wind万得：没有新增
   地点：临沂市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=3980404007
+
+- 美团｜小象超市-分区经理(沈阳)
+  地点：沈阳市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4992601640
+
+- 美团｜小象超市-分区经理（东莞）
+  地点：东莞市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4987938603
 
 - 美团｜小象超市-分区经理(汕头)
   地点：汕头市
@@ -24243,11 +24293,6 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4808072201
 
-- 美团｜快乐猴-仓储运营专家
-  地点：北京市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4807366560
-
 - 美团｜闪购-店铺运营专家-华东
   地点：上海市、杭州市、合肥市
   官网信息未明确适用于2027届，待确认
@@ -24378,6 +24423,11 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4936141458
 
+- 美团｜美团骑行-运营经理（上海）
+  地点：上海市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4896340055
+
 - 美团｜拼好饭-供应链负责人
   地点：北京市
   官网信息未明确适用于2027届，待确认
@@ -24402,11 +24452,6 @@ Wind万得：没有新增
   地点：北京市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4694656289
-
-- 美团｜美团骑行-运营经理（上海）
-  地点：上海市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4896340055
 
 - 美团｜物流运营专家
   地点：北京市
@@ -24473,21 +24518,6 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4407236844
 
-- 美团｜快乐猴-西南城市用工招聘负责人
-  地点：成都市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=5017715398
-
-- 美团｜内控-内控专家（客商治理CoE）
-  地点：北京市、上海市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4369858164
-
-- 美团｜小象超市-门店活动营销
-  地点：北京市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4771907136
-
 - 美团｜小象超市-线下店整合营销
   地点：北京市、上海市
   官网信息未明确适用于2027届，待确认
@@ -24502,6 +24532,21 @@ Wind万得：没有新增
   地点：迪拜
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4982582667
+
+- 美团｜快乐猴-西南城市用工招聘负责人
+  地点：成都市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=5017715398
+
+- 美团｜内控-内控专家（客商治理CoE）
+  地点：北京市、上海市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4369858164
+
+- 美团｜小象超市-门店活动营销
+  地点：北京市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4771907136
 
 - 美团｜快乐猴-标品品质管理专家
   地点：北京市、杭州市
@@ -24613,11 +24658,6 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://campus.jd.com/#/jobs?reqId=2511
 
-- 美团｜广告销售-易生活-北部大区
-  地点：北京市、西安市、重庆市、济南市、兰州市、乌鲁木齐市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=2577675049
-
 - 美团｜美团酒旅目的地城市营销-供给运营方向
   地点：北京市
   官网信息未明确适用于2027届，待确认
@@ -24627,6 +24667,11 @@ Wind万得：没有新增
   地点：北京市、深圳市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4931964778
+
+- 美团｜广告销售-易生活-北部大区
+  地点：北京市、西安市、重庆市、济南市、兰州市、乌鲁木齐市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=2577675049
 
 - 美团｜品类运营（快消食品方向）
   地点：北京市
@@ -24743,21 +24788,6 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://careers.tencent.com/jobdesc.html?postId=1279259082272121868
 
-- 美团｜小象超市-配送主管（深圳）
-  地点：深圳市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4986213935
-
-- 美团｜餐饮系统-餐饮营运专家
-  地点：北京市、上海市、成都市、广州市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4994596398
-
-- 美团｜自有品牌成本优化专家
-  地点：北京市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4933516229
-
 - 美团｜小象超市-配送主管（东莞）
   地点：东莞市
   官网信息未明确适用于2027届，待确认
@@ -24767,16 +24797,6 @@ Wind万得：没有新增
   地点：常州市、无锡市、苏州市、南通市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4950283751
-
-- 美团｜医美SKA丽格组-大客户销售
-  地点：上海市、北京市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4892699621
-
-- 美团｜小象超市-配送主管(重庆)
-  地点：重庆市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4973355095
 
 - 美团｜小象超市—配送主管(惠州)
   地点：惠州市
@@ -24802,11 +24822,6 @@ Wind万得：没有新增
   地点：长沙市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4848764835
-
-- 美团｜小象超市-配送主管(苏锡常)
-  地点：苏州市、常州市、无锡市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4817085464
 
 - 美团｜小象超市-配送主管(上海)
   地点：上海市
@@ -24838,10 +24853,10 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4851020491
 
-- 美团｜小象超市-工厂驻厂品控
-  地点：北京市、上海市、武汉市、深圳市
+- 美团｜上海宝山仓——晚班调度主管
+  地点：上海市
   官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=5010513751
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4976949085
 
 - 美团｜小象超市-配送主管（沈阳）
   地点：沈阳市
@@ -24887,6 +24902,41 @@ Wind万得：没有新增
   地点：北京市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4626207865
+
+- 美团｜小象超市-配送主管（深圳）
+  地点：深圳市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4986213935
+
+- 美团｜餐饮系统-餐饮营运专家
+  地点：北京市、上海市、成都市、广州市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4994596398
+
+- 美团｜自有品牌成本优化专家
+  地点：北京市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4933516229
+
+- 美团｜医美SKA丽格组-大客户销售
+  地点：上海市、北京市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4892699621
+
+- 美团｜小象超市-配送主管(重庆)
+  地点：重庆市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4973355095
+
+- 美团｜小象超市-配送主管(苏锡常)
+  地点：苏州市、常州市、无锡市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4817085464
+
+- 美团｜小象超市-工厂驻厂品控
+  地点：北京市、上海市、武汉市、深圳市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=5010513751
 
 - 美团｜美团外卖商家拓展运营专员
   地点：广州市
@@ -25208,11 +25258,6 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4738136461
 
-- 美团｜医疗服务业务部/口腔全国销售中心/口腔CBD区域
-  地点：郑州市、武汉市、深圳市、北京市、上海市、杭州市、广州市、成都市、西安市、厦门市、济南市、石家庄市、重庆市、天津市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4604203093
-
 - 美团｜小象超市-工厂品控专员
   地点：北京市、深圳市
   官网信息未明确适用于2027届，待确认
@@ -25322,11 +25367,6 @@ Wind万得：没有新增
   地点：北京市、上海市、广州市、深圳市、武汉市、成都市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=3930181446
-
-- 美团｜美团酒店SaaS销售（广州优先）
-  地点：广州市、南宁市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4095015424
 
 - 美团｜美团骑行-渠道经理（辽宁）
   地点：沈阳市、大连市
@@ -25858,10 +25898,10 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://careers.tencent.com/jobdesc.html?postId=1323269414631726080
 
-- 美团｜部门助理/业务助理
-  地点：上海市
+- 美团｜供应链数据分析
+  地点：北京市
   官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4880299760
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=5021791664
 
 - 美团｜交易系统平台-结算财务方向-高级研发工程师
   地点：北京市
@@ -25872,6 +25912,11 @@ Wind万得：没有新增
   地点：北京市、上海市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=5001718132
+
+- 美团｜部门助理/业务助理
+  地点：上海市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4880299760
 
 - 美团｜物流运营
   地点：北京市
@@ -26028,15 +26073,15 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=2227465898
 
-- 美团｜美团企业版-客户成功经理（华东）
-  地点：上海市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4899194470
-
 - 美团｜餐饮系统-高级客户成功（西安）
   地点：西安市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4839429720
+
+- 美团｜美团企业版-客户成功经理（华东）
+  地点：上海市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4899194470
 
 - 美团｜药品供应链岗
   地点：北京市
@@ -26439,7 +26484,7 @@ Wind万得：没有新增
   https://careers.tencent.com/jobdesc.html?postId=1284512614101361665
 
 - 腾讯｜专利
-  地点：深圳总部 北京 
+  地点：深圳总部 
   官网信息未明确适用于2027届，待确认
   https://careers.tencent.com/jobdesc.html?postId=1284512614101361666
 
@@ -26798,11 +26843,6 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://campus.jd.com/#/jobs?reqId=2512
 
-- 美团｜小象超市-分区经理（佛山）
-  地点：佛山市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4991763887
-
 - 美团｜小象超市-分区经理(北京)
   地点：北京市、青岛市
   官网信息未明确适用于2027届，待确认
@@ -26833,6 +26873,11 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4799480664
 
+- 美团｜配送经理
+  地点：广州市、佛山市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=5020846072
+
 - 美团｜小象超市-分区经理（上海）
   地点：上海市
   官网信息未明确适用于2027届，待确认
@@ -26843,16 +26888,6 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4965865492
 
-- 美团｜美团骑行-资管城市经理-重庆
-  地点：重庆市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4919368294
-
-- 美团｜政府事务经理-陕西片区
-  地点：西安市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4754069268
-
 - 美团｜闪购-官旗-城市运营-前置仓方向
   地点：北京市、天津市、上海市、徐州市、苏州市、合肥市、厦门市、济南市、东莞市、昆明市
   官网信息未明确适用于2027届，待确认
@@ -26862,6 +26897,21 @@ Wind万得：没有新增
   地点：北京市、上海市、成都市、广州市、深圳市、杭州市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4915798320
+
+- 美团｜小象超市-分区经理（佛山）
+  地点：佛山市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4991763887
+
+- 美团｜美团骑行-资管城市经理-重庆
+  地点：重庆市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4919368294
+
+- 美团｜政府事务经理-陕西片区
+  地点：西安市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4754069268
 
 - 美团｜小象超市-分区经理（中山）
   地点：中山市
@@ -26942,11 +26992,6 @@ Wind万得：没有新增
   地点：上海市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=5004633756
-
-- 美团｜Key Accounts Business Partner
-  地点：利雅得
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4912651987
 
 - 美团｜专家及评论员媒介
   地点：北京市
@@ -27353,11 +27398,6 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4242615232
 
-- 美团｜新店筹建TL
-  地点：广州市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4881309763
-
 - 美团｜小象超市-大连仓生鲜生产主管（储备）
   地点：大连市
   官网信息未明确适用于2027届，待确认
@@ -27698,15 +27738,15 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4934140073
 
-- 美团｜小象超市-售后系统平台工具运营
-  地点：北京市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4847908466
-
 - 美团｜闪购-售后体验运营专家
   地点：北京市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4957261046
+
+- 美团｜小象超市-售后系统平台工具运营
+  地点：北京市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4847908466
 
 - 腾讯｜微信游戏-用户数据驱动的交互式内容生成研究
   地点：深圳总部 
@@ -28003,11 +28043,6 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4880995060
 
-- 美团｜丽人行业专家（美发方向）
-  地点：上海市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4687058259
-
 - 美团｜导购与流量平台技术负责人
   地点：北京市
   官网信息未明确适用于2027届，待确认
@@ -28098,6 +28133,11 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://careers.tencent.com/jobdesc.html?postId=1279259082272121866
 
+- 美团｜销售支持
+  地点：北京市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=5020696083
+
 - 美团｜闪购-歪马-实验室技术专员
   地点：北京市
   官网信息未明确适用于2027届，待确认
@@ -28157,11 +28197,6 @@ Wind万得：没有新增
   地点：广州市、上海市、杭州市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4833642246
-
-- 美团｜美团骑行-校园渠道经理-河北片区
-  地点：石家庄市、保定市、唐山市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4721873844
 
 - 美团｜服务零售中小发渠道区域经理-华西
   地点：成都市
@@ -28869,7 +28904,7 @@ Wind万得：没有新增
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4764096295
 
 - 美团｜小象HRBP-配送BP
-  地点：北京市、上海市、杭州市、武汉市、长沙市、广州市、深圳市
+  地点：北京市、广州市、深圳市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4164640691
 
@@ -29068,26 +29103,6 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://careers.tencent.com/jobdesc.html?postId=1307787912720646144
 
-- 美团｜半熟调研发采购
-  地点：北京市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4844317584
-
-- 美团｜快乐猴-福州副店长
-  地点：福州市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=5002514180
-
-- 美团｜税务 BP（投资方向）
-  地点：北京市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=5019475851
-
-- 美团｜食品三组采购
-  地点：北京市、广州市、深圳市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4120043058
-
 - 美团｜大客户经理
   地点：北京市
   官网信息未明确适用于2027届，待确认
@@ -29108,11 +29123,6 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4753521397
 
-- 美团｜门店HRBP
-  地点：深圳市、东莞市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=5019730687
-
 - 美团｜运营审计专家
   地点：北京市
   官网信息未明确适用于2027届，待确认
@@ -29127,11 +29137,6 @@ Wind万得：没有新增
   地点：北京市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4650477966
-
-- 美团｜牛羊自营采购
-  地点：广州市、深圳市、杭州市、上海市、北京市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4924698742
 
 - 美团｜闪购-招商经理
   地点：北京市、广州市、深圳市、上海市、杭州市、成都市、重庆市
@@ -29174,11 +29179,6 @@ Wind万得：没有新增
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4901710909
 
 - 美团｜美团外卖-KA大客户经理
-  地点：上海市
-  官网信息未明确适用于2027届，待确认
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4787541576
-
-- 美团｜美团外卖-KA大客户经理
   地点：上海市、北京市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4731272937
@@ -29192,6 +29192,41 @@ Wind万得：没有新增
   地点：上海市
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4362472617
+
+- 美团｜半熟调研发采购
+  地点：北京市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4844317584
+
+- 美团｜快乐猴-福州副店长
+  地点：福州市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=5002514180
+
+- 美团｜税务 BP（投资方向）
+  地点：北京市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=5019475851
+
+- 美团｜食品三组采购
+  地点：北京市、广州市、深圳市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4120043058
+
+- 美团｜门店HRBP
+  地点：深圳市、东莞市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=5019730687
+
+- 美团｜牛羊自营采购
+  地点：广州市、深圳市、杭州市、上海市、北京市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4924698742
+
+- 美团｜美团外卖-KA大客户经理
+  地点：上海市
+  官网信息未明确适用于2027届，待确认
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4787541576
 
 - 美团｜泰州蔬菜招商采购专家（base南京）
   地点：南京市
@@ -30173,7 +30208,7 @@ Wind万得：没有新增
   官网信息未明确适用于2027届，待确认
   https://zhaopin.meituan.com/jobdetail?jobUnionId=1553972946
 
-## 实习参考（不推送） · 833 条
+## 实习参考（不推送） · 837 条
 
 - ⭐ 产品重点｜美团｜AI 产品经理实习生（营销补贴提效方向）
   地点：北京市
@@ -30229,6 +30264,11 @@ Wind万得：没有新增
   地点：北京市
   实习单列，不发正式校招提醒
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4992629040
+
+- ⭐ 产品重点｜美团｜AI产品内容运营实习生
+  地点：北京市
+  实习单列，不发正式校招提醒
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=5021947902
 
 - ⭐ 产品重点｜美团｜自动驾驶软件-产品实习生
   地点：北京市
@@ -30414,11 +30454,6 @@ Wind万得：没有新增
   地点：上海市
   实习单列，不发正式校招提醒
   https://zhaopin.meituan.com/jobdetail?jobUnionId=3258846670
-
-- 美团｜实习-商业分析
-  地点：北京市
-  实习单列，不发正式校招提醒
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4215844403
 
 - 美团｜【北斗实习】大模型应用算法研究员-多模态技术/空间智能Agent
   地点：北京市
@@ -30970,6 +31005,11 @@ Wind万得：没有新增
   实习单列，不发正式校招提醒
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4346299240
 
+- 美团｜【基座大模型北斗实习】大模型架构研究
+  地点：北京市、上海市
+  实习单列，不发正式校招提醒
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4348820765
+
 - ⭐ 产品重点｜美团｜餐饮系统-CRM系统产品运营实习生
   地点：成都市
   实习单列，不发正式校招提醒
@@ -31310,15 +31350,15 @@ Wind万得：没有新增
   实习单列，不发正式校招提醒
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4348813830
 
-- 美团｜【北斗实习】广告大模型训练推理工程师-【生成式广告大模型】
-  地点：北京市
-  实习单列，不发正式校招提醒
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4177281953
-
 - 美团｜【北斗实习】广告大模型应用算法工程师-【广告预估基座模型】
   地点：上海市
   实习单列，不发正式校招提醒
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4177311305
+
+- 美团｜【北斗实习】广告大模型训练推理工程师-【生成式广告大模型】
+  地点：北京市
+  实习单列，不发正式校招提醒
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4177281953
 
 - 美团｜【北斗实习】大模型应用算法工程师-【推荐大模型】
   地点：北京市
@@ -31439,6 +31479,11 @@ Wind万得：没有新增
   地点：北京市、上海市
   实习单列，不发正式校招提醒
   https://zhaopin.meituan.com/jobdetail?jobUnionId=3153937173
+
+- 美团｜【大模型北斗实习】代码大模型
+  地点：北京市、上海市
+  实习单列，不发正式校招提醒
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=3153761434
 
 - 腾讯｜混元-面向大模型后训练Agent能力的数据策略研究
   地点：深圳总部 
@@ -31690,15 +31735,15 @@ Wind万得：没有新增
   实习单列，不发正式校招提醒
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4570930537
 
-- 美团｜【LongCat实习】原生多模态大模型研究
-  地点：北京市、上海市
-  实习单列，不发正式校招提醒
-  https://zhaopin.meituan.com/jobdetail?jobUnionId=4600051151
-
 - 美团｜【LongCat实习】Longcat 大模型研究员-Interpretability
   地点：北京市、上海市
   实习单列，不发正式校招提醒
   https://zhaopin.meituan.com/jobdetail?jobUnionId=4600025247
+
+- 美团｜【LongCat实习】原生多模态大模型研究
+  地点：北京市、上海市
+  实习单列，不发正式校招提醒
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=4600051151
 
 - 美团｜具身智能前沿研究实习
   地点：上海市、北京市
@@ -32730,6 +32775,11 @@ Wind万得：没有新增
   实习单列，不发正式校招提醒
   https://careers.tencent.com/jobdesc.html?postId=1330596264387371016
 
+- 美团｜雇主品牌&企业文化实习生
+  地点：北京市
+  实习单列，不发正式校招提醒
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=5021079844
+
 - 美团｜招聘实习生
   地点：北京市
   实习单列，不发正式校招提醒
@@ -32759,6 +32809,11 @@ Wind万得：没有新增
   地点：北京市、成都市
   实习单列，不发正式校招提醒
   https://zhaopin.meituan.com/jobdetail?jobUnionId=3392128388
+
+- 美团｜餐饮媒介（PR）助理实习生
+  地点：成都市
+  实习单列，不发正式校招提醒
+  https://zhaopin.meituan.com/jobdetail?jobUnionId=5021887457
 
 - 腾讯｜腾讯金融科技-基于知识图谱和大模型的异常特征模式挖掘
   地点：深圳总部 
@@ -33751,7 +33806,7 @@ Wind万得：没有新增
   https://careers.tencent.com/jobdesc.html?postId=1226875613710029824
 
 - 腾讯｜解决方案-技术咨询方向
-  地点：西安 深圳总部 北京 上海 重庆 
+  地点：西安 深圳总部 北京 重庆 上海 
   实习单列，不发正式校招提醒
   https://careers.tencent.com/jobdesc.html?postId=1226979621736977408
 
@@ -34344,8 +34399,8 @@ Wind万得：没有新增
 
 - watch-tencent：抓取 863 条
 - watch-byte：抓取 2020 条
-- watch-jd：抓取 133 条
-- watch-meituan：抓取 3417 条
+- watch-jd：抓取 134 条
+- watch-meituan：抓取 3421 条
 - watch-xhs：URLError: <urlopen error _ssl.c:994: The handshake operation timed out>
 - watch-pdd：抓取 35 条
 - watch-sheet-005：抓取 7 条
@@ -34358,22 +34413,28 @@ Wind万得：没有新增
 - watch-sheet-018：抓取 0 条
 - watch-sheet-019：抓取 24 条
 - watch-sheet-020：RuntimeError: RuntimeError: 未验证到可读职位列表；HTTP 405
-- watch-sheet-021：抓取 65 条
-- watch-sheet-022：抓取 0 条
+- watch-sheet-021：抓取 71 条
+- watch-sheet-022：RuntimeError: RuntimeError: 未验证到可读职位列表；TimeoutError: Locator.wait_for: Timeout 18000ms exceeded.
+Call log:
+  - waiting for locator("[class*=\"JobTitle\"]").first to be visible
+
 - watch-sheet-023：抓取 14 条
-- watch-sheet-029：抓取 5 条
+- watch-sheet-029：RuntimeError: RuntimeError: 未验证到可读职位列表；
 - watch-sheet-030：抓取 1 条
 - watch-sheet-036：RuntimeError: RuntimeError: 未验证到可读职位列表；HTTP 405
 - watch-sheet-038：抓取 2 条
 - watch-sheet-040：RuntimeError: RuntimeError: 未验证到可读职位列表；HTTP 405; HTTP 405
-- watch-sheet-046：抓取 0 条
-- watch-sheet-062：RuntimeError: RuntimeError: 未验证到可读职位列表；HTTP 405; HTTP 405
-- watch-sheet-079：RuntimeError: RuntimeError: 产品标题尚未取得可验证岗位详情：【2027校园招聘】产品管理工程师、【2027校园招聘】产品质量工程师、【2027校园招聘】新产品导入工程师、【2027校园招聘】海外产品售前工程师、【2027校园招聘】海外产品市场专员
+- watch-sheet-046：RuntimeError: RuntimeError: 未验证到可读职位列表；
+- watch-sheet-062：RuntimeError: RuntimeError: 未验证到可读职位列表；TimeoutError: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to "https://hr.xunlei.com/", waiting until "domcontentloaded"
+
+- watch-sheet-079：RuntimeError: TimeoutError: 
 - watch-sheet-089：抓取 7 条
 - watch-sheet-094：RuntimeError: RuntimeError: 未验证到可读职位列表；HTTP 405; HTTP 405
 - watch-sheet-099：RuntimeError: RuntimeError: 浏览器站点安全策略拒绝访问该招聘域名；暂停自动读取，保留原数据，等待用户处理
 - watch-sheet-108：抓取量跌为 0（历史峰值 6，疑似改版/失效）
-- watch-sheet-111：RuntimeError: RuntimeError: 未验证到可读职位列表；
+- watch-sheet-111：抓取 2 条
 - watch-sheet-113：抓取量跌为 0（历史峰值 7，疑似改版/失效）
 - watch-sheet-116：抓取 5 条
 - watch-sheet-126：抓取 4 条
@@ -34381,11 +34442,11 @@ Wind万得：没有新增
 - watch-sheet-128：抓取 12 条
 - watch-sheet-131：RuntimeError: RuntimeError: 未验证到可读职位列表；HTTP 403
 - watch-sheet-137：抓取 0 条
-- watch-sheet-138：RuntimeError: RuntimeError: 未验证到可读职位列表；
-- watch-sheet-139：RuntimeError: RuntimeError: 未验证到可读职位列表；
+- watch-sheet-138：抓取 3 条
+- watch-sheet-139：抓取量跌为 0（历史峰值 5，疑似改版/失效）
 - watch-sheet-153：RuntimeError: RuntimeError: 未验证到可读职位列表；HTTP 405
 - watch-sheet-157：抓取 0 条
 
-监控清单 43 家；本轮尝试 43 个信源；正常 26，异常/待适配 17。
+监控清单 43 家；本轮尝试 43 个信源；正常 25，异常/待适配 18。
 
 异常不等于没有新增。首次成功读取的新公司仅建立现有岗位基线，后续出现的新职位再提醒。
