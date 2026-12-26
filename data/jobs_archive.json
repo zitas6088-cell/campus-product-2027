@@ -1,5 +1,41 @@
 [
   {
+    "dedup_key": "adad9687d6bf8aad",
+    "source_id": "watch-sheet-021",
+    "company_name": "小米",
+    "title": "产品操盘专员-AIoT-俄语-外派",
+    "location": "",
+    "official_url": "https://xiaomi.jobs.f.mioffice.cn/campus/position/7670884403308054830/detail",
+    "first_seen": "2026-12-25T14:40:24.428508+00:00",
+    "last_seen": "2026-12-26T07:07:03.483773+00:00",
+    "archived_at": "2026-12-26T14:02:43.752668+00:00",
+    "match_score": 131
+  },
+  {
+    "dedup_key": "f71ced47c3b7f755",
+    "source_id": "watch-meituan",
+    "company_name": "美团",
+    "title": "【基座大模型北斗实习】大模型推理前沿研究",
+    "location": "北京市、上海市",
+    "official_url": "https://zhaopin.meituan.com/jobdetail?jobUnionId=4348813830",
+    "first_seen": "2026-12-12T22:59:41.545203+00:00",
+    "last_seen": "2026-12-26T07:07:03.483773+00:00",
+    "archived_at": "2026-12-26T14:02:43.752668+00:00",
+    "match_score": 107
+  },
+  {
+    "dedup_key": "2124767ea352e366",
+    "source_id": "watch-meituan",
+    "company_name": "美团",
+    "title": "【无人车北斗实习】端到端模型实习生",
+    "location": "北京市、深圳市",
+    "official_url": "https://zhaopin.meituan.com/jobdetail?jobUnionId=4500420647",
+    "first_seen": "2026-10-31T03:48:09.969659+00:00",
+    "last_seen": "2026-12-26T07:07:03.483773+00:00",
+    "archived_at": "2026-12-26T14:02:43.752668+00:00",
+    "match_score": 108
+  },
+  {
     "dedup_key": "869063fa57864583",
     "source_id": "watch-sheet-019",
     "company_name": "得物App",
@@ -982,18 +1018,6 @@
     "last_seen": "2026-12-24T07:15:14.521539+00:00",
     "archived_at": "2026-12-24T14:44:36.842797+00:00",
     "match_score": 146
-  },
-  {
-    "dedup_key": "adad9687d6bf8aad",
-    "source_id": "watch-sheet-021",
-    "company_name": "小米",
-    "title": "产品操盘专员-AIoT-俄语-外派",
-    "location": "",
-    "official_url": "https://xiaomi.jobs.f.mioffice.cn/campus/position/7670884403308054830/detail",
-    "first_seen": "2026-12-21T07:03:26.747957+00:00",
-    "last_seen": "2026-12-24T07:15:14.521539+00:00",
-    "archived_at": "2026-12-24T14:44:36.842797+00:00",
-    "match_score": 131
   },
   {
     "dedup_key": "a850961d987114e6",
@@ -7762,18 +7786,6 @@
     "last_seen": "2026-12-12T00:20:26.850629+00:00",
     "archived_at": "2026-12-12T15:30:26.448582+00:00",
     "match_score": 110
-  },
-  {
-    "dedup_key": "f71ced47c3b7f755",
-    "source_id": "watch-meituan",
-    "company_name": "美团",
-    "title": "【基座大模型北斗实习】大模型推理前沿研究",
-    "location": "北京市、上海市",
-    "official_url": "https://zhaopin.meituan.com/jobdetail?jobUnionId=4348813830",
-    "first_seen": "2026-10-31T03:48:09.969659+00:00",
-    "last_seen": "2026-12-12T00:20:26.850629+00:00",
-    "archived_at": "2026-12-12T15:30:26.448582+00:00",
-    "match_score": 107
   },
   {
     "dedup_key": "706e03d5c86c2cb3",
