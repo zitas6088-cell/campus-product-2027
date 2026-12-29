@@ -1,6 +1,6 @@
 {
-  "slot": "2026-12-28T15:00+08:00",
-  "generated_at": "2026-12-29 01:43",
+  "slot": "2026-12-29T09:00+08:00",
+  "generated_at": "2026-12-29 16:07",
   "companies": [
     {
       "company": "360集团",
@@ -68,8 +68,8 @@
     {
       "company": "度小满",
       "source_id": "watch-sheet-113",
-      "status": "异常",
-      "detail": "抓取量跌为 0（历史峰值 7，疑似改版/失效）",
+      "status": "没有新增",
+      "detail": "",
       "jobs": []
     },
     {
@@ -83,7 +83,7 @@
       "company": "海康威视",
       "source_id": "watch-sheet-079",
       "status": "异常",
-      "detail": "未验证到可读职位列表；TimeoutError: Locator.click: Timeout 3500ms exceeded. Call log: - waiting for get_by_role(\"button\", name=re.compile(r\"^(搜\\s*索|查\\s*询|搜索职位|搜索岗位|搜索职位|百度",
+      "detail": "TimeoutError:",
       "jobs": []
     },
     {

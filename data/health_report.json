@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-28T17:37:14.263828+00:00",
+  "generated_at": "2026-12-29T08:01:27.040132+00:00",
   "sources_total": 43,
   "sources_catalog_total": 165,
   "preserve_unselected": true,
-  "jobs_raw": 6736,
-  "snapshot_after_dedup": 6736,
+  "jobs_raw": 6702,
+  "snapshot_after_dedup": 6702,
   "duplicates_removed": 0,
-  "store_total": 7276,
-  "new_this_run": 27,
-  "gone_total": 47,
-  "archived_total": 2656,
-  "active_total": 7276,
+  "store_total": 7241,
+  "new_this_run": 17,
+  "gone_total": 52,
+  "archived_total": 2687,
+  "active_total": 7241,
   "unhealthy": [
     {
       "source_id": "watch-sheet-014",
       "adapter": "watch_official",
-      "consecutive_failures": 104,
+      "consecutive_failures": 105,
       "status": "blocked",
       "last_success_at": "2026-11-04T15:24:23.507808+00:00",
       "last_error": "RuntimeError: RuntimeError: 产品标题尚未取得可验证岗位详情：2023届｜机票事业群｜产品经理",
@@ -26,7 +26,7 @@
     {
       "source_id": "watch-sheet-015",
       "adapter": "watch_official",
-      "consecutive_failures": 14,
+      "consecutive_failures": 15,
       "status": "blocked",
       "last_success_at": "2026-12-21T16:51:40.081219+00:00",
       "last_error": "RuntimeError: RuntimeError: 未验证到可读职位列表；HTTP 405; HTTP 405",
@@ -37,7 +37,7 @@
     {
       "source_id": "watch-sheet-020",
       "adapter": "watch_official",
-      "consecutive_failures": 14,
+      "consecutive_failures": 15,
       "status": "blocked",
       "last_success_at": "2026-12-21T16:51:40.082304+00:00",
       "last_error": "RuntimeError: RuntimeError: 未验证到可读职位列表；HTTP 405",
@@ -48,7 +48,7 @@
     {
       "source_id": "watch-sheet-036",
       "adapter": "watch_official",
-      "consecutive_failures": 14,
+      "consecutive_failures": 15,
       "status": "blocked",
       "last_error": "RuntimeError: RuntimeError: 未验证到可读职位列表；HTTP 405",
       "last_success_at": "2026-12-21T16:51:40.085249+00:00",
@@ -59,7 +59,7 @@
     {
       "source_id": "watch-sheet-040",
       "adapter": "watch_official",
-      "consecutive_failures": 14,
+      "consecutive_failures": 15,
       "status": "blocked",
       "last_success_at": "2026-12-21T16:51:40.085349+00:00",
       "last_error": "RuntimeError: RuntimeError: 未验证到可读职位列表；HTTP 405; HTTP 405",
@@ -70,7 +70,7 @@
     {
       "source_id": "watch-sheet-062",
       "adapter": "watch_official",
-      "consecutive_failures": 14,
+      "consecutive_failures": 15,
       "status": "blocked",
       "last_error": "RuntimeError: RuntimeError: 未验证到可读职位列表；HTTP 405; HTTP 405",
       "last_success_at": "2026-12-21T16:51:40.085446+00:00",
@@ -81,9 +81,9 @@
     {
       "source_id": "watch-sheet-079",
       "adapter": "watch_official",
-      "consecutive_failures": 43,
+      "consecutive_failures": 44,
       "status": "blocked",
-      "last_error": "RuntimeError: RuntimeError: 未验证到可读职位列表；TimeoutError: Locator.click: Timeout 3500ms exceeded.\nCall log:\n  - waiting for get_by_role(\"button\", name=re.compile(r\"^(搜\\s*索|查\\s*询|搜索职位|搜索岗位|搜索职位|百度一下|Search|Search jobs)$",
+      "last_error": "RuntimeError: TimeoutError: ",
       "last_success_at": "2026-12-07T09:47:17.139743+00:00",
       "last_count": 6,
       "peak_count": 6,
@@ -92,7 +92,7 @@
     {
       "source_id": "watch-sheet-094",
       "adapter": "watch_official",
-      "consecutive_failures": 14,
+      "consecutive_failures": 15,
       "status": "blocked",
       "last_success_at": "2026-12-21T16:51:40.085727+00:00",
       "last_error": "RuntimeError: RuntimeError: 未验证到可读职位列表；HTTP 405; HTTP 405",
@@ -103,14 +103,14 @@
     {
       "source_id": "watch-sheet-099",
       "adapter": "watch_official",
-      "consecutive_failures": 119,
+      "consecutive_failures": 120,
       "status": "blocked",
       "last_error": "RuntimeError: RuntimeError: 浏览器站点安全策略拒绝访问该招聘域名；暂停自动读取，保留原数据，等待用户处理"
     },
     {
       "source_id": "watch-sheet-131",
       "adapter": "watch_official",
-      "consecutive_failures": 70,
+      "consecutive_failures": 71,
       "status": "blocked",
       "last_error": "RuntimeError: RuntimeError: 未验证到可读职位列表；HTTP 403",
       "last_success_at": "2026-11-22T15:17:25.911855+00:00",
@@ -121,7 +121,7 @@
     {
       "source_id": "watch-sheet-153",
       "adapter": "watch_official",
-      "consecutive_failures": 14,
+      "consecutive_failures": 15,
       "status": "blocked",
       "last_success_at": "2026-12-21T16:51:40.087420+00:00",
       "last_error": "RuntimeError: RuntimeError: 未验证到可读职位列表；HTTP 405",
@@ -520,10 +520,6 @@
       "alert": "抓取量跌为 0（历史峰值 6，疑似改版/失效）"
     },
     {
-      "source_id": "watch-sheet-113",
-      "alert": "抓取量跌为 0（历史峰值 7，疑似改版/失效）"
-    },
-    {
       "source_id": "watch-sheet-139",
       "alert": "抓取量跌为 0（历史峰值 5，疑似改版/失效）"
     },
@@ -550,7 +546,7 @@
       "adapter": "watch_tencent",
       "consecutive_failures": 0,
       "status": "active",
-      "last_success_at": "2026-12-28T17:40:25.380248+00:00",
+      "last_success_at": "2026-12-29T08:05:24.005616+00:00",
       "last_error": "",
       "last_count": 840,
       "peak_count": 890,
@@ -561,9 +557,9 @@
       "adapter": "watch_byte",
       "consecutive_failures": 0,
       "status": "active",
-      "last_success_at": "2026-12-28T17:41:24.437486+00:00",
+      "last_success_at": "2026-12-29T08:06:30.041218+00:00",
       "last_error": "",
-      "last_count": 2025,
+      "last_count": 2023,
       "peak_count": 2298,
       "alert": ""
     },
@@ -572,9 +568,9 @@
       "adapter": "watch_jd",
       "consecutive_failures": 0,
       "status": "active",
-      "last_success_at": "2026-12-28T17:41:26.646466+00:00",
+      "last_success_at": "2026-12-29T08:06:31.469654+00:00",
       "last_error": "",
-      "last_count": 91,
+      "last_count": 88,
       "peak_count": 134,
       "alert": ""
     },
@@ -583,9 +579,9 @@
       "adapter": "watch_meituan",
       "consecutive_failures": 0,
       "status": "active",
-      "last_success_at": "2026-12-28T17:42:31.622276+00:00",
+      "last_success_at": "2026-12-29T08:07:07.985139+00:00",
       "last_error": "",
-      "last_count": 3378,
+      "last_count": 3374,
       "peak_count": 3462,
       "alert": ""
     },
@@ -594,9 +590,9 @@
       "adapter": "watch_xhs",
       "consecutive_failures": 0,
       "status": "active",
-      "last_success_at": "2026-12-28T17:43:15.125072+00:00",
+      "last_success_at": "2026-12-29T08:07:10.550249+00:00",
       "last_error": "",
-      "last_count": 169,
+      "last_count": 161,
       "peak_count": 210,
       "alert": ""
     },
@@ -605,9 +601,9 @@
       "adapter": "watch_pdd",
       "consecutive_failures": 0,
       "status": "active",
-      "last_success_at": "2026-12-28T17:43:19.294611+00:00",
+      "last_success_at": "2026-12-29T08:07:14.144638+00:00",
       "last_error": "",
-      "last_count": 36,
+      "last_count": 34,
       "peak_count": 37,
       "alert": ""
     },
@@ -617,7 +613,7 @@
       "consecutive_failures": 0,
       "status": "active",
       "last_error": "",
-      "last_success_at": "2026-12-28T17:43:19.294729+00:00",
+      "last_success_at": "2026-12-29T08:07:14.144755+00:00",
       "last_count": 7,
       "peak_count": 9,
       "alert": ""
@@ -628,7 +624,7 @@
       "consecutive_failures": 0,
       "status": "active",
       "last_error": "",
-      "last_success_at": "2026-12-28T17:43:19.295116+00:00",
+      "last_success_at": "2026-12-29T08:07:14.145155+00:00",
       "last_count": 16,
       "peak_count": 16,
       "alert": ""
@@ -639,7 +635,7 @@
       "consecutive_failures": 0,
       "status": "active",
       "last_error": "",
-      "last_success_at": "2026-12-28T17:43:19.295493+00:00",
+      "last_success_at": "2026-12-29T08:07:14.145574+00:00",
       "last_count": 19,
       "peak_count": 23,
       "alert": ""
@@ -647,7 +643,7 @@
     {
       "source_id": "watch-sheet-014",
       "adapter": "watch_official",
-      "consecutive_failures": 104,
+      "consecutive_failures": 105,
       "status": "blocked",
       "last_success_at": "2026-11-04T15:24:23.507808+00:00",
       "last_error": "RuntimeError: RuntimeError: 产品标题尚未取得可验证岗位详情：2023届｜机票事业群｜产品经理",
@@ -658,7 +654,7 @@
     {
       "source_id": "watch-sheet-015",
       "adapter": "watch_official",
-      "consecutive_failures": 14,
+      "consecutive_failures": 15,
       "status": "blocked",
       "last_success_at": "2026-12-21T16:51:40.081219+00:00",
       "last_error": "RuntimeError: RuntimeError: 未验证到可读职位列表；HTTP 405; HTTP 405",
@@ -672,7 +668,7 @@
       "consecutive_failures": 0,
       "status": "active",
       "last_error": "",
-      "last_success_at": "2026-12-28T17:43:19.295582+00:00",
+      "last_success_at": "2026-12-29T08:07:14.145670+00:00",
       "last_count": 2,
       "peak_count": 2,
       "alert": ""
@@ -682,7 +678,7 @@
       "adapter": "watch_official",
       "consecutive_failures": 0,
       "status": "active",
-      "last_success_at": "2026-12-28T17:43:19.295590+00:00",
+      "last_success_at": "2026-12-29T08:07:14.145678+00:00",
       "last_error": "",
       "last_count": 0,
       "peak_count": 0,
@@ -694,7 +690,7 @@
       "consecutive_failures": 0,
       "status": "active",
       "last_error": "",
-      "last_success_at": "2026-12-28T17:43:19.295596+00:00",
+      "last_success_at": "2026-12-29T08:07:14.145684+00:00",
       "last_count": 0,
       "peak_count": 0,
       "alert": ""
@@ -704,16 +700,16 @@
       "adapter": "watch_official",
       "consecutive_failures": 0,
       "status": "active",
-      "last_success_at": "2026-12-28T17:43:19.296160+00:00",
+      "last_success_at": "2026-12-29T08:07:14.146169+00:00",
       "last_error": "",
-      "last_count": 24,
+      "last_count": 18,
       "peak_count": 29,
       "alert": ""
     },
     {
       "source_id": "watch-sheet-020",
       "adapter": "watch_official",
-      "consecutive_failures": 14,
+      "consecutive_failures": 15,
       "status": "blocked",
       "last_success_at": "2026-12-21T16:51:40.082304+00:00",
       "last_error": "RuntimeError: RuntimeError: 未验证到可读职位列表；HTTP 405",
@@ -726,9 +722,9 @@
       "adapter": "watch_official",
       "consecutive_failures": 0,
       "status": "active",
-      "last_success_at": "2026-12-28T17:43:19.297607+00:00",
+      "last_success_at": "2026-12-29T08:07:14.147562+00:00",
       "last_error": "",
-      "last_count": 71,
+      "last_count": 61,
       "peak_count": 84,
       "alert": ""
     },
@@ -738,7 +734,7 @@
       "consecutive_failures": 0,
       "status": "active",
       "last_error": "",
-      "last_success_at": "2026-12-28T17:43:19.297618+00:00",
+      "last_success_at": "2026-12-29T08:07:14.147575+00:00",
       "last_count": 0,
       "peak_count": 0,
       "alert": "",
@@ -762,7 +758,7 @@
       "consecutive_failures": 0,
       "status": "active",
       "last_error": "",
-      "last_success_at": "2026-12-28T17:43:19.297907+00:00",
+      "last_success_at": "2026-12-29T08:07:14.147882+00:00",
       "last_count": 14,
       "peak_count": 14,
       "alert": ""
@@ -773,7 +769,7 @@
       "consecutive_failures": 0,
       "status": "active",
       "last_error": "",
-      "last_success_at": "2026-12-28T17:43:19.298011+00:00",
+      "last_success_at": "2026-12-29T08:07:14.148004+00:00",
       "last_count": 4,
       "peak_count": 23,
       "alert": "抓取量骤降 23→4（疑似部分失效）"
@@ -784,7 +780,7 @@
       "consecutive_failures": 0,
       "status": "active",
       "last_error": "",
-      "last_success_at": "2026-12-28T17:43:19.298037+00:00",
+      "last_success_at": "2026-12-29T08:07:14.148034+00:00",
       "last_count": 1,
       "peak_count": 2,
       "alert": ""
@@ -792,7 +788,7 @@
     {
       "source_id": "watch-sheet-036",
       "adapter": "watch_official",
-      "consecutive_failures": 14,
+      "consecutive_failures": 15,
       "status": "blocked",
       "last_error": "RuntimeError: RuntimeError: 未验证到可读职位列表；HTTP 405",
       "last_success_at": "2026-12-21T16:51:40.085249+00:00",
@@ -806,7 +802,7 @@
       "consecutive_failures": 0,
       "status": "active",
       "last_error": "",
-      "last_success_at": "2026-12-28T17:43:19.298099+00:00",
+      "last_success_at": "2026-12-29T08:07:14.148103+00:00",
       "last_count": 2,
       "peak_count": 2,
       "alert": ""
@@ -814,7 +810,7 @@
     {
       "source_id": "watch-sheet-040",
       "adapter": "watch_official",
-      "consecutive_failures": 14,
+      "consecutive_failures": 15,
       "status": "blocked",
       "last_success_at": "2026-12-21T16:51:40.085349+00:00",
       "last_error": "RuntimeError: RuntimeError: 未验证到可读职位列表；HTTP 405; HTTP 405",
@@ -828,7 +824,7 @@
       "consecutive_failures": 0,
       "status": "active",
       "last_error": "",
-      "last_success_at": "2026-12-28T17:43:19.298112+00:00",
+      "last_success_at": "2026-12-29T08:07:14.148117+00:00",
       "last_count": 0,
       "peak_count": 0,
       "alert": ""
@@ -836,7 +832,7 @@
     {
       "source_id": "watch-sheet-062",
       "adapter": "watch_official",
-      "consecutive_failures": 14,
+      "consecutive_failures": 15,
       "status": "blocked",
       "last_error": "RuntimeError: RuntimeError: 未验证到可读职位列表；HTTP 405; HTTP 405",
       "last_success_at": "2026-12-21T16:51:40.085446+00:00",
@@ -847,9 +843,9 @@
     {
       "source_id": "watch-sheet-079",
       "adapter": "watch_official",
-      "consecutive_failures": 43,
+      "consecutive_failures": 44,
       "status": "blocked",
-      "last_error": "RuntimeError: RuntimeError: 未验证到可读职位列表；TimeoutError: Locator.click: Timeout 3500ms exceeded.\nCall log:\n  - waiting for get_by_role(\"button\", name=re.compile(r\"^(搜\\s*索|查\\s*询|搜索职位|搜索岗位|搜索职位|百度一下|Search|Search jobs)$",
+      "last_error": "RuntimeError: TimeoutError: ",
       "last_success_at": "2026-12-07T09:47:17.139743+00:00",
       "last_count": 6,
       "peak_count": 6,
@@ -861,7 +857,7 @@
       "consecutive_failures": 0,
       "status": "active",
       "last_error": "",
-      "last_success_at": "2026-12-28T17:43:19.298272+00:00",
+      "last_success_at": "2026-12-29T08:07:14.148304+00:00",
       "last_count": 7,
       "peak_count": 7,
       "alert": ""
@@ -869,7 +865,7 @@
     {
       "source_id": "watch-sheet-094",
       "adapter": "watch_official",
-      "consecutive_failures": 14,
+      "consecutive_failures": 15,
       "status": "blocked",
       "last_success_at": "2026-12-21T16:51:40.085727+00:00",
       "last_error": "RuntimeError: RuntimeError: 未验证到可读职位列表；HTTP 405; HTTP 405",
@@ -880,7 +876,7 @@
     {
       "source_id": "watch-sheet-099",
       "adapter": "watch_official",
-      "consecutive_failures": 119,
+      "consecutive_failures": 120,
       "status": "blocked",
       "last_error": "RuntimeError: RuntimeError: 浏览器站点安全策略拒绝访问该招聘域名；暂停自动读取，保留原数据，等待用户处理"
     },
@@ -889,7 +885,7 @@
       "adapter": "watch_official",
       "consecutive_failures": 0,
       "status": "active",
-      "last_success_at": "2026-12-28T17:43:19.298292+00:00",
+      "last_success_at": "2026-12-29T08:07:14.148327+00:00",
       "last_error": "",
       "last_count": 0,
       "peak_count": 6,
@@ -901,7 +897,7 @@
       "consecutive_failures": 0,
       "status": "active",
       "last_error": "",
-      "last_success_at": "2026-12-28T17:43:19.298354+00:00",
+      "last_success_at": "2026-12-29T08:07:14.148394+00:00",
       "last_count": 2,
       "peak_count": 6,
       "alert": ""
@@ -911,18 +907,18 @@
       "adapter": "watch_official",
       "consecutive_failures": 0,
       "status": "active",
-      "last_success_at": "2026-12-28T17:43:19.298360+00:00",
+      "last_success_at": "2026-12-29T08:07:14.148422+00:00",
       "last_error": "",
-      "last_count": 0,
+      "last_count": 1,
       "peak_count": 7,
-      "alert": "抓取量跌为 0（历史峰值 7，疑似改版/失效）"
+      "alert": ""
     },
     {
       "source_id": "watch-sheet-116",
       "adapter": "watch_official",
       "consecutive_failures": 0,
       "status": "active",
-      "last_success_at": "2026-12-28T17:43:19.298486+00:00",
+      "last_success_at": "2026-12-29T08:07:14.148561+00:00",
       "last_error": "",
       "last_count": 5,
       "peak_count": 9,
@@ -934,7 +930,7 @@
       "consecutive_failures": 0,
       "status": "active",
       "last_error": "",
-      "last_success_at": "2026-12-28T17:43:19.298577+00:00",
+      "last_success_at": "2026-12-29T08:07:14.148663+00:00",
       "last_count": 4,
       "peak_count": 4,
       "alert": ""
@@ -945,7 +941,7 @@
       "consecutive_failures": 0,
       "status": "active",
       "last_error": "",
-      "last_success_at": "2026-12-28T17:43:19.298666+00:00",
+      "last_success_at": "2026-12-29T08:07:14.148761+00:00",
       "last_count": 4,
       "peak_count": 12,
       "alert": ""
@@ -955,7 +951,7 @@
       "adapter": "watch_official",
       "consecutive_failures": 0,
       "status": "active",
-      "last_success_at": "2026-12-28T17:43:19.298928+00:00",
+      "last_success_at": "2026-12-29T08:07:14.149036+00:00",
       "last_error": "",
       "last_count": 12,
       "peak_count": 13,
@@ -964,7 +960,7 @@
     {
       "source_id": "watch-sheet-131",
       "adapter": "watch_official",
-      "consecutive_failures": 70,
+      "consecutive_failures": 71,
       "status": "blocked",
       "last_error": "RuntimeError: RuntimeError: 未验证到可读职位列表；HTTP 403",
       "last_success_at": "2026-11-22T15:17:25.911855+00:00",
@@ -978,7 +974,7 @@
       "consecutive_failures": 0,
       "status": "active",
       "last_error": "",
-      "last_success_at": "2026-12-28T17:43:19.298944+00:00",
+      "last_success_at": "2026-12-29T08:07:14.149051+00:00",
       "last_count": 0,
       "peak_count": 0,
       "alert": ""
@@ -989,7 +985,7 @@
       "consecutive_failures": 0,
       "status": "active",
       "last_error": "",
-      "last_success_at": "2026-12-28T17:43:19.299011+00:00",
+      "last_success_at": "2026-12-29T08:07:14.149125+00:00",
       "last_count": 3,
       "peak_count": 3,
       "alert": ""
@@ -1000,7 +996,7 @@
       "consecutive_failures": 0,
       "status": "active",
       "last_error": "",
-      "last_success_at": "2026-12-28T17:43:19.299016+00:00",
+      "last_success_at": "2026-12-29T08:07:14.149130+00:00",
       "last_count": 0,
       "peak_count": 5,
       "alert": "抓取量跌为 0（历史峰值 5，疑似改版/失效）"
@@ -1008,7 +1004,7 @@
     {
       "source_id": "watch-sheet-153",
       "adapter": "watch_official",
-      "consecutive_failures": 14,
+      "consecutive_failures": 15,
       "status": "blocked",
       "last_success_at": "2026-12-21T16:51:40.087420+00:00",
       "last_error": "RuntimeError: RuntimeError: 未验证到可读职位列表；HTTP 405",
@@ -1021,7 +1017,7 @@
       "adapter": "watch_official",
       "consecutive_failures": 0,
       "status": "active",
-      "last_success_at": "2026-12-28T17:43:19.299029+00:00",
+      "last_success_at": "2026-12-29T08:07:14.149147+00:00",
       "last_error": "",
       "last_count": 0,
       "peak_count": 0,
