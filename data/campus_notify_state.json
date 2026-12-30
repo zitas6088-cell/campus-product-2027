@@ -25382,6 +25382,10 @@
     "字节跳动:7722769547107961093": {
       "sent_at": "2026-12-24T14:51:17.043677+00:00",
       "title": "即梦AI产品设计师 - 剪映CapCut"
+    },
+    "字节跳动:7725013661992372485": {
+      "sent_at": "2026-12-30T15:03:03.615260+00:00",
+      "title": "推荐策略产品 - 抖音电商"
     }
   },
   "scope_baselines": {
@@ -25414,10 +25418,6 @@
     "watch-sheet-009": "2026-11-01-priority24-v1"
   },
   "company_status_contexts": {
-    "2026-12-26T15:00+08:00": {
-      "jobs": {},
-      "first_sources": []
-    },
     "2026-12-27T09:00+08:00": {
       "jobs": {},
       "first_sources": []
@@ -25444,6 +25444,18 @@
     },
     "2026-12-30T09:00+08:00": {
       "jobs": {},
+      "first_sources": []
+    },
+    "2026-12-30T15:00+08:00": {
+      "jobs": {
+        "字节跳动:7725013661992372485": {
+          "company_name": "字节跳动",
+          "source_id": "watch-byte",
+          "title": "推荐策略产品 - 抖音电商",
+          "official_url": "https://jobs.bytedance.com/campus/position/7725013661992372485/detail",
+          "location": "上海、北京"
+        }
+      },
       "first_sources": []
     }
   }

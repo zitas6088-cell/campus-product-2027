@@ -1,5 +1,173 @@
 [
   {
+    "dedup_key": "647952daee0350f2",
+    "source_id": "watch-sheet-128",
+    "company_name": "Soul",
+    "title": "风控策略产品经理",
+    "location": "",
+    "official_url": "https://soulapp.jobs.feishu.cn/index/position/7709055063176677668/detail",
+    "first_seen": "2026-12-15T03:24:56.277501+00:00",
+    "last_seen": "2026-12-30T07:46:46.976727+00:00",
+    "archived_at": "2026-12-30T14:57:29.039728+00:00",
+    "match_score": 218
+  },
+  {
+    "dedup_key": "7681e5d4f7d4e1f1",
+    "source_id": "watch-meituan",
+    "company_name": "美团",
+    "title": "快乐猴-选址拓展经理-华北2",
+    "location": "北京市、天津市",
+    "official_url": "https://zhaopin.meituan.com/jobdetail?jobUnionId=3466047410",
+    "first_seen": "2026-11-24T10:48:09.396515+00:00",
+    "last_seen": "2026-12-30T07:46:46.976727+00:00",
+    "archived_at": "2026-12-30T14:57:29.039728+00:00",
+    "match_score": 117
+  },
+  {
+    "dedup_key": "4eedef0c60efbc23",
+    "source_id": "watch-meituan",
+    "company_name": "美团",
+    "title": "快乐猴-选址拓展Leader",
+    "location": "北京市、广州市、深圳市、杭州市",
+    "official_url": "https://zhaopin.meituan.com/jobdetail?jobUnionId=3464894764",
+    "first_seen": "2026-11-24T18:46:37.319900+00:00",
+    "last_seen": "2026-12-30T07:46:46.976727+00:00",
+    "archived_at": "2026-12-30T14:57:29.039728+00:00",
+    "match_score": 155
+  },
+  {
+    "dedup_key": "f968fd11f2d08fa9",
+    "source_id": "watch-meituan",
+    "company_name": "美团",
+    "title": "【北斗】国际化大模型Agent算法研究员",
+    "location": "北京市、深圳市",
+    "official_url": "https://zhaopin.meituan.com/jobdetail?jobUnionId=4529794020",
+    "first_seen": "2026-10-31T03:48:09.969659+00:00",
+    "last_seen": "2026-12-30T07:46:46.976727+00:00",
+    "archived_at": "2026-12-30T14:57:29.039728+00:00",
+    "match_score": 175
+  },
+  {
+    "dedup_key": "9c4166f6735d24d0",
+    "source_id": "watch-meituan",
+    "company_name": "美团",
+    "title": "快乐猴-门店选址网络规划专家",
+    "location": "北京市、厦门市、成都市",
+    "official_url": "https://zhaopin.meituan.com/jobdetail?jobUnionId=4742716402",
+    "first_seen": "2026-10-31T03:48:09.969659+00:00",
+    "last_seen": "2026-12-30T07:46:46.976727+00:00",
+    "archived_at": "2026-12-30T14:57:29.039728+00:00",
+    "match_score": 149
+  },
+  {
+    "dedup_key": "cdaeb416ff5a3143",
+    "source_id": "watch-meituan",
+    "company_name": "美团",
+    "title": "履约方案与交付经理",
+    "location": "深圳市",
+    "official_url": "https://zhaopin.meituan.com/jobdetail?jobUnionId=4865627196",
+    "first_seen": "2026-10-31T03:48:09.969659+00:00",
+    "last_seen": "2026-12-30T07:46:46.976727+00:00",
+    "archived_at": "2026-12-30T14:57:29.039728+00:00",
+    "match_score": 122
+  },
+  {
+    "dedup_key": "3d2cb3b0aad08999",
+    "source_id": "watch-meituan",
+    "company_name": "美团",
+    "title": "快乐猴-选址拓展经理-华北1",
+    "location": "北京市",
+    "official_url": "https://zhaopin.meituan.com/jobdetail?jobUnionId=4403861770",
+    "first_seen": "2026-10-31T03:48:09.969659+00:00",
+    "last_seen": "2026-12-30T07:46:46.976727+00:00",
+    "archived_at": "2026-12-30T14:57:29.039728+00:00",
+    "match_score": 117
+  },
+  {
+    "dedup_key": "20cc4a7d15bf40af",
+    "source_id": "watch-meituan",
+    "company_name": "美团",
+    "title": "快乐猴-选址拓展经理-福州",
+    "location": "福州市",
+    "official_url": "https://zhaopin.meituan.com/jobdetail?jobUnionId=4847779379",
+    "first_seen": "2026-12-25T14:40:24.428508+00:00",
+    "last_seen": "2026-12-30T07:46:46.976727+00:00",
+    "archived_at": "2026-12-30T14:57:29.039728+00:00",
+    "match_score": 105
+  },
+  {
+    "dedup_key": "561ce6cda4f24c77",
+    "source_id": "watch-meituan",
+    "company_name": "美团",
+    "title": "快乐猴-选址拓展经理-重庆",
+    "location": "重庆市",
+    "official_url": "https://zhaopin.meituan.com/jobdetail?jobUnionId=4847408659",
+    "first_seen": "2026-10-31T03:48:09.969659+00:00",
+    "last_seen": "2026-12-30T07:46:46.976727+00:00",
+    "archived_at": "2026-12-30T14:57:29.039728+00:00",
+    "match_score": 105
+  },
+  {
+    "dedup_key": "6ad312e710bd11cb",
+    "source_id": "watch-meituan",
+    "company_name": "美团",
+    "title": "快乐猴-选址拓展经理-成都1",
+    "location": "成都市",
+    "official_url": "https://zhaopin.meituan.com/jobdetail?jobUnionId=4742073687",
+    "first_seen": "2026-10-31T03:48:09.969659+00:00",
+    "last_seen": "2026-12-30T07:46:46.976727+00:00",
+    "archived_at": "2026-12-30T14:57:29.039728+00:00",
+    "match_score": 100
+  },
+  {
+    "dedup_key": "532537a1a591115e",
+    "source_id": "watch-meituan",
+    "company_name": "美团",
+    "title": "快乐猴-选址拓展经理-成都2",
+    "location": "成都市",
+    "official_url": "https://zhaopin.meituan.com/jobdetail?jobUnionId=4855250528",
+    "first_seen": "2026-10-31T03:48:09.969659+00:00",
+    "last_seen": "2026-12-30T07:46:46.976727+00:00",
+    "archived_at": "2026-12-30T14:57:29.039728+00:00",
+    "match_score": 100
+  },
+  {
+    "dedup_key": "72fdb587a2a5ac05",
+    "source_id": "watch-meituan",
+    "company_name": "美团",
+    "title": "快乐猴-选址拓展经理-厦门",
+    "location": "厦门市",
+    "official_url": "https://zhaopin.meituan.com/jobdetail?jobUnionId=4741893292",
+    "first_seen": "2026-10-31T03:48:09.969659+00:00",
+    "last_seen": "2026-12-30T07:46:46.976727+00:00",
+    "archived_at": "2026-12-30T14:57:29.039728+00:00",
+    "match_score": 100
+  },
+  {
+    "dedup_key": "0aac8d018ba3f8b3",
+    "source_id": "watch-meituan",
+    "company_name": "美团",
+    "title": "设备工程师",
+    "location": "深圳市",
+    "official_url": "https://zhaopin.meituan.com/jobdetail?jobUnionId=4865911846",
+    "first_seen": "2026-10-31T03:48:09.969659+00:00",
+    "last_seen": "2026-12-30T07:46:46.976727+00:00",
+    "archived_at": "2026-12-30T14:57:29.039728+00:00",
+    "match_score": 68
+  },
+  {
+    "dedup_key": "0586f663398ae168",
+    "source_id": "watch-meituan",
+    "company_name": "美团",
+    "title": "广告商家运营",
+    "location": "北京市",
+    "official_url": "https://zhaopin.meituan.com/jobdetail?jobUnionId=3747568492",
+    "first_seen": "2026-10-31T03:48:09.969659+00:00",
+    "last_seen": "2026-12-30T07:46:46.976727+00:00",
+    "archived_at": "2026-12-30T14:57:29.039728+00:00",
+    "match_score": 33
+  },
+  {
     "dedup_key": "18301768cd11922e",
     "source_id": "watch-sheet-021",
     "company_name": "小米",
@@ -9358,18 +9526,6 @@
     "last_seen": "2026-12-13T22:43:40.651524+00:00",
     "archived_at": "2026-12-14T15:28:35.931060+00:00",
     "match_score": 83
-  },
-  {
-    "dedup_key": "647952daee0350f2",
-    "source_id": "watch-sheet-128",
-    "company_name": "Soul",
-    "title": "风控策略产品经理",
-    "location": "",
-    "official_url": "https://soulapp.jobs.feishu.cn/index/position/7709055063176677668/detail",
-    "first_seen": "2026-11-30T09:42:49.096430+00:00",
-    "last_seen": "2026-12-13T22:43:40.651524+00:00",
-    "archived_at": "2026-12-14T15:28:35.931060+00:00",
-    "match_score": 218
   },
   {
     "dedup_key": "3bf5f143fbafddc8",
@@ -18922,18 +19078,6 @@
     "last_seen": "2026-11-22T15:11:20.085547+00:00",
     "archived_at": "2026-11-23T08:50:57.915205+00:00",
     "match_score": 118
-  },
-  {
-    "dedup_key": "7681e5d4f7d4e1f1",
-    "source_id": "watch-meituan",
-    "company_name": "美团",
-    "title": "快乐猴-选址拓展经理-华北2",
-    "location": "北京市、天津市",
-    "official_url": "https://zhaopin.meituan.com/jobdetail?jobUnionId=3466047410",
-    "first_seen": "2026-10-31T03:48:09.969659+00:00",
-    "last_seen": "2026-11-22T15:11:20.085547+00:00",
-    "archived_at": "2026-11-23T08:50:57.915205+00:00",
-    "match_score": 117
   },
   {
     "dedup_key": "4868713be7708f37",
@@ -28762,18 +28906,6 @@
     "last_seen": "2026-11-02T01:01:12.103884+00:00",
     "archived_at": "2026-11-02T07:04:56.983545+00:00",
     "match_score": 157
-  },
-  {
-    "dedup_key": "4eedef0c60efbc23",
-    "source_id": "watch-meituan",
-    "company_name": "美团",
-    "title": "快乐猴-选址拓展Leader",
-    "location": "北京市、广州市、深圳市、杭州市",
-    "official_url": "https://zhaopin.meituan.com/jobdetail?jobUnionId=3464894764",
-    "first_seen": "2026-10-31T03:48:09.969659+00:00",
-    "last_seen": "2026-11-02T01:01:12.103884+00:00",
-    "archived_at": "2026-11-02T07:04:56.983545+00:00",
-    "match_score": 155
   },
   {
     "dedup_key": "1d25d71112c03b83",
