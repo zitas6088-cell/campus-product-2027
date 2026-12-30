@@ -2,16 +2,16 @@
   "watch-tencent": {
     "consecutive_failures": 0,
     "status": "active",
-    "last_success_at": "2026-12-29T15:47:46.528581+00:00",
+    "last_success_at": "2026-12-30T07:50:12.063238+00:00",
     "last_error": "",
-    "last_count": 840,
+    "last_count": 839,
     "peak_count": 890,
     "alert": ""
   },
   "watch-byte": {
     "consecutive_failures": 0,
     "status": "active",
-    "last_success_at": "2026-12-29T15:48:50.555242+00:00",
+    "last_success_at": "2026-12-30T07:51:19.598124+00:00",
     "last_error": "",
     "last_count": 2021,
     "peak_count": 2298,
@@ -20,7 +20,7 @@
   "watch-jd": {
     "consecutive_failures": 0,
     "status": "active",
-    "last_success_at": "2026-12-29T15:48:52.466269+00:00",
+    "last_success_at": "2026-12-30T07:51:21.737516+00:00",
     "last_error": "",
     "last_count": 88,
     "peak_count": 134,
@@ -29,16 +29,16 @@
   "watch-meituan": {
     "consecutive_failures": 0,
     "status": "active",
-    "last_success_at": "2026-12-29T15:50:03.243638+00:00",
+    "last_success_at": "2026-12-30T07:52:26.352959+00:00",
     "last_error": "",
-    "last_count": 3378,
+    "last_count": 3362,
     "peak_count": 3462,
     "alert": ""
   },
   "watch-xhs": {
     "consecutive_failures": 0,
     "status": "active",
-    "last_success_at": "2026-12-29T15:50:26.496162+00:00",
+    "last_success_at": "2026-12-30T07:52:35.967594+00:00",
     "last_error": "",
     "last_count": 161,
     "peak_count": 210,
@@ -47,7 +47,7 @@
   "watch-pdd": {
     "consecutive_failures": 0,
     "status": "active",
-    "last_success_at": "2026-12-29T15:50:30.433389+00:00",
+    "last_success_at": "2026-12-30T07:52:39.938840+00:00",
     "last_error": "",
     "last_count": 34,
     "peak_count": 37,
@@ -66,7 +66,7 @@
     "consecutive_failures": 0,
     "status": "active",
     "last_error": "",
-    "last_success_at": "2026-12-29T15:50:30.433568+00:00",
+    "last_success_at": "2026-12-30T07:52:39.939016+00:00",
     "last_count": 7,
     "peak_count": 9,
     "alert": ""
@@ -75,7 +75,7 @@
     "consecutive_failures": 0,
     "status": "active",
     "last_error": "",
-    "last_success_at": "2026-12-29T15:50:30.434182+00:00",
+    "last_success_at": "2026-12-30T07:52:39.939633+00:00",
     "last_count": 16,
     "peak_count": 16,
     "alert": ""
@@ -84,7 +84,7 @@
     "consecutive_failures": 0,
     "status": "active",
     "last_error": "",
-    "last_success_at": "2026-12-29T15:50:30.434820+00:00",
+    "last_success_at": "2026-12-30T07:52:39.940260+00:00",
     "last_count": 19,
     "peak_count": 23,
     "alert": ""
@@ -104,7 +104,7 @@
     "last_error": "RuntimeError: RuntimeError: 校招投递转至已被浏览器站点安全策略拦截的campus.163.com；暂停自动读取，保留原数据，等待用户处理"
   },
   "watch-sheet-014": {
-    "consecutive_failures": 106,
+    "consecutive_failures": 107,
     "status": "blocked",
     "last_success_at": "2026-11-04T15:24:23.507808+00:00",
     "last_error": "RuntimeError: RuntimeError: 产品标题尚未取得可验证岗位详情：2023届｜机票事业群｜产品经理",
@@ -113,7 +113,7 @@
     "alert": ""
   },
   "watch-sheet-015": {
-    "consecutive_failures": 16,
+    "consecutive_failures": 17,
     "status": "blocked",
     "last_success_at": "2026-12-21T16:51:40.081219+00:00",
     "last_error": "RuntimeError: RuntimeError: 未验证到可读职位列表；HTTP 405; HTTP 405",
@@ -125,7 +125,7 @@
     "consecutive_failures": 0,
     "status": "active",
     "last_error": "",
-    "last_success_at": "2026-12-29T15:50:30.434956+00:00",
+    "last_success_at": "2026-12-30T07:52:39.940396+00:00",
     "last_count": 2,
     "peak_count": 2,
     "alert": ""
@@ -133,7 +133,7 @@
   "watch-sheet-017": {
     "consecutive_failures": 0,
     "status": "active",
-    "last_success_at": "2026-12-29T15:50:30.434969+00:00",
+    "last_success_at": "2026-12-30T07:52:39.940409+00:00",
     "last_error": "",
     "last_count": 0,
     "peak_count": 0,
@@ -143,7 +143,7 @@
     "consecutive_failures": 0,
     "status": "active",
     "last_error": "",
-    "last_success_at": "2026-12-29T15:50:30.434977+00:00",
+    "last_success_at": "2026-12-30T07:52:39.940418+00:00",
     "last_count": 0,
     "peak_count": 0,
     "alert": ""
@@ -151,14 +151,14 @@
   "watch-sheet-019": {
     "consecutive_failures": 0,
     "status": "active",
-    "last_success_at": "2026-12-29T15:50:30.435398+00:00",
+    "last_success_at": "2026-12-30T07:52:39.940489+00:00",
     "last_error": "",
-    "last_count": 11,
+    "last_count": 1,
     "peak_count": 29,
-    "alert": ""
+    "alert": "抓取量骤降 29→1（疑似部分失效）"
   },
   "watch-sheet-020": {
-    "consecutive_failures": 16,
+    "consecutive_failures": 17,
     "status": "blocked",
     "last_success_at": "2026-12-21T16:51:40.082304+00:00",
     "last_error": "RuntimeError: RuntimeError: 未验证到可读职位列表；HTTP 405",
@@ -169,9 +169,9 @@
   "watch-sheet-021": {
     "consecutive_failures": 0,
     "status": "active",
-    "last_success_at": "2026-12-29T15:50:30.437322+00:00",
+    "last_success_at": "2026-12-30T07:52:39.942861+00:00",
     "last_error": "",
-    "last_count": 58,
+    "last_count": 70,
     "peak_count": 84,
     "alert": ""
   },
@@ -179,7 +179,7 @@
     "consecutive_failures": 0,
     "status": "active",
     "last_error": "",
-    "last_success_at": "2026-12-29T15:50:30.437342+00:00",
+    "last_success_at": "2026-12-30T07:52:39.942885+00:00",
     "last_count": 0,
     "peak_count": 0,
     "alert": "",
@@ -201,7 +201,7 @@
     "consecutive_failures": 0,
     "status": "active",
     "last_error": "",
-    "last_success_at": "2026-12-29T15:50:30.437822+00:00",
+    "last_success_at": "2026-12-30T07:52:39.943345+00:00",
     "last_count": 14,
     "peak_count": 14,
     "alert": ""
@@ -251,7 +251,7 @@
     "consecutive_failures": 0,
     "status": "active",
     "last_error": "",
-    "last_success_at": "2026-12-29T15:50:30.437999+00:00",
+    "last_success_at": "2026-12-30T07:52:39.943519+00:00",
     "last_count": 4,
     "peak_count": 23,
     "alert": "抓取量骤降 23→4（疑似部分失效）"
@@ -260,7 +260,7 @@
     "consecutive_failures": 0,
     "status": "active",
     "last_error": "",
-    "last_success_at": "2026-12-29T15:50:30.438046+00:00",
+    "last_success_at": "2026-12-30T07:52:39.943563+00:00",
     "last_count": 1,
     "peak_count": 2,
     "alert": ""
@@ -303,7 +303,7 @@
     "last_error": "RuntimeError: RuntimeError: 未验证到可读职位列表；TimeoutError: Page.goto: Timeout 25000ms exceeded.\nCall log:\n  - navigating to \"https://career.anker.com.cn/universities/recruitment/\", waiting until \"domcontentloaded\"\n"
   },
   "watch-sheet-036": {
-    "consecutive_failures": 16,
+    "consecutive_failures": 17,
     "status": "blocked",
     "last_error": "RuntimeError: RuntimeError: 未验证到可读职位列表；HTTP 405",
     "last_success_at": "2026-12-21T16:51:40.085249+00:00",
@@ -324,7 +324,7 @@
     "consecutive_failures": 0,
     "status": "active",
     "last_error": "",
-    "last_success_at": "2026-12-29T15:50:30.438155+00:00",
+    "last_success_at": "2026-12-30T07:52:39.943682+00:00",
     "last_count": 2,
     "peak_count": 2,
     "alert": ""
@@ -339,7 +339,7 @@
     "alert": ""
   },
   "watch-sheet-040": {
-    "consecutive_failures": 16,
+    "consecutive_failures": 17,
     "status": "blocked",
     "last_success_at": "2026-12-21T16:51:40.085349+00:00",
     "last_error": "RuntimeError: RuntimeError: 未验证到可读职位列表；HTTP 405; HTTP 405",
@@ -396,7 +396,7 @@
     "consecutive_failures": 0,
     "status": "active",
     "last_error": "",
-    "last_success_at": "2026-12-29T15:50:30.438178+00:00",
+    "last_success_at": "2026-12-30T07:52:39.943704+00:00",
     "last_count": 0,
     "peak_count": 0,
     "alert": ""
@@ -525,9 +525,9 @@
     "alert": ""
   },
   "watch-sheet-062": {
-    "consecutive_failures": 16,
+    "consecutive_failures": 17,
     "status": "blocked",
-    "last_error": "RuntimeError: RuntimeError: 未验证到可读职位列表；HTTP 405; HTTP 405",
+    "last_error": "RuntimeError: RuntimeError: 未验证到可读职位列表；TimeoutError: Page.goto: Timeout 25000ms exceeded.\nCall log:\n  - navigating to \"https://hr.xunlei.com/\", waiting until \"domcontentloaded\"\n",
     "last_success_at": "2026-12-21T16:51:40.085446+00:00",
     "last_count": 2,
     "peak_count": 3,
@@ -658,9 +658,9 @@
     "alert": ""
   },
   "watch-sheet-079": {
-    "consecutive_failures": 45,
+    "consecutive_failures": 46,
     "status": "blocked",
-    "last_error": "RuntimeError: RuntimeError: 产品标题尚未取得可验证岗位详情：【2027校园招聘】产品质量工程师、【2027校园招聘】新产品导入工程师、【2027校园招聘】海外产品售前工程师、【2027校园招聘】海外产品市场专员",
+    "last_error": "RuntimeError: RuntimeError: 产品标题尚未取得可验证岗位详情：【2027校园招聘】产品质量工程师、【2027校园招聘】海外产品市场专员",
     "last_success_at": "2026-12-07T09:47:17.139743+00:00",
     "last_count": 6,
     "peak_count": 6,
@@ -743,7 +743,7 @@
     "consecutive_failures": 0,
     "status": "active",
     "last_error": "",
-    "last_success_at": "2026-12-29T15:50:30.438446+00:00",
+    "last_success_at": "2026-12-30T07:52:39.943962+00:00",
     "last_count": 7,
     "peak_count": 7,
     "alert": ""
@@ -773,7 +773,7 @@
     "last_error": "RuntimeError: RuntimeError: 未验证到可读职位列表；Error: Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.mckinsey.com/careers/search-jobs\nCall log:\n  - navigating to \"https://www.mckinsey.com/careers/search-jo"
   },
   "watch-sheet-094": {
-    "consecutive_failures": 16,
+    "consecutive_failures": 17,
     "status": "blocked",
     "last_success_at": "2026-12-21T16:51:40.085727+00:00",
     "last_error": "RuntimeError: RuntimeError: 未验证到可读职位列表；HTTP 405; HTTP 405",
@@ -810,7 +810,7 @@
     "last_error": "RuntimeError: RuntimeError: 产品标题尚未取得可验证岗位详情：AI-数据产品经理、AI产品经理-海创汇、工业AI平台产品经理"
   },
   "watch-sheet-099": {
-    "consecutive_failures": 121,
+    "consecutive_failures": 122,
     "status": "blocked",
     "last_error": "RuntimeError: RuntimeError: 浏览器站点安全策略拒绝访问该招聘域名；暂停自动读取，保留原数据，等待用户处理"
   },
@@ -869,7 +869,7 @@
   "watch-sheet-108": {
     "consecutive_failures": 0,
     "status": "active",
-    "last_success_at": "2026-12-29T15:50:30.438478+00:00",
+    "last_success_at": "2026-12-30T07:52:39.943991+00:00",
     "last_error": "",
     "last_count": 0,
     "peak_count": 6,
@@ -893,7 +893,7 @@
     "consecutive_failures": 0,
     "status": "active",
     "last_error": "",
-    "last_success_at": "2026-12-29T15:50:30.438597+00:00",
+    "last_success_at": "2026-12-30T07:52:39.944091+00:00",
     "last_count": 2,
     "peak_count": 6,
     "alert": ""
@@ -910,7 +910,7 @@
   "watch-sheet-113": {
     "consecutive_failures": 0,
     "status": "active",
-    "last_success_at": "2026-12-29T15:50:30.438610+00:00",
+    "last_success_at": "2026-12-30T07:52:39.944102+00:00",
     "last_error": "",
     "last_count": 0,
     "peak_count": 7,
@@ -937,7 +937,7 @@
   "watch-sheet-116": {
     "consecutive_failures": 0,
     "status": "active",
-    "last_success_at": "2026-12-29T15:50:30.438827+00:00",
+    "last_success_at": "2026-12-30T07:52:39.944310+00:00",
     "last_error": "",
     "last_count": 5,
     "peak_count": 9,
@@ -1004,7 +1004,7 @@
     "consecutive_failures": 0,
     "status": "active",
     "last_error": "",
-    "last_success_at": "2026-12-29T15:50:30.438986+00:00",
+    "last_success_at": "2026-12-30T07:52:39.944465+00:00",
     "last_count": 4,
     "peak_count": 4,
     "alert": ""
@@ -1013,7 +1013,7 @@
     "consecutive_failures": 0,
     "status": "active",
     "last_error": "",
-    "last_success_at": "2026-12-29T15:50:30.439143+00:00",
+    "last_success_at": "2026-12-30T07:52:39.944613+00:00",
     "last_count": 4,
     "peak_count": 12,
     "alert": ""
@@ -1021,9 +1021,9 @@
   "watch-sheet-128": {
     "consecutive_failures": 0,
     "status": "active",
-    "last_success_at": "2026-12-29T15:50:30.439532+00:00",
+    "last_success_at": "2026-12-30T07:52:39.945083+00:00",
     "last_error": "",
-    "last_count": 11,
+    "last_count": 13,
     "peak_count": 13,
     "alert": ""
   },
@@ -1046,7 +1046,7 @@
     "alert": ""
   },
   "watch-sheet-131": {
-    "consecutive_failures": 72,
+    "consecutive_failures": 73,
     "status": "blocked",
     "last_error": "RuntimeError: RuntimeError: 未验证到可读职位列表；HTTP 403",
     "last_success_at": "2026-11-22T15:17:25.911855+00:00",
@@ -1099,7 +1099,7 @@
     "consecutive_failures": 0,
     "status": "active",
     "last_error": "",
-    "last_success_at": "2026-12-29T15:50:30.439573+00:00",
+    "last_success_at": "2026-12-30T07:52:39.945106+00:00",
     "last_count": 0,
     "peak_count": 0,
     "alert": ""
@@ -1108,7 +1108,7 @@
     "consecutive_failures": 0,
     "status": "active",
     "last_error": "",
-    "last_success_at": "2026-12-29T15:50:30.439694+00:00",
+    "last_success_at": "2026-12-30T07:52:39.945220+00:00",
     "last_count": 3,
     "peak_count": 3,
     "alert": ""
@@ -1117,7 +1117,7 @@
     "consecutive_failures": 0,
     "status": "active",
     "last_error": "",
-    "last_success_at": "2026-12-29T15:50:30.439705+00:00",
+    "last_success_at": "2026-12-30T07:52:39.945229+00:00",
     "last_count": 0,
     "peak_count": 5,
     "alert": "抓取量跌为 0（历史峰值 5，疑似改版/失效）"
@@ -1216,7 +1216,7 @@
     "last_error": "RuntimeError: RuntimeError: 未验证到可读职位列表；"
   },
   "watch-sheet-153": {
-    "consecutive_failures": 16,
+    "consecutive_failures": 17,
     "status": "blocked",
     "last_success_at": "2026-12-21T16:51:40.087420+00:00",
     "last_error": "RuntimeError: RuntimeError: 未验证到可读职位列表；HTTP 405",
@@ -1250,7 +1250,7 @@
   "watch-sheet-157": {
     "consecutive_failures": 0,
     "status": "active",
-    "last_success_at": "2026-12-29T15:50:30.439726+00:00",
+    "last_success_at": "2026-12-30T07:52:39.945249+00:00",
     "last_error": "",
     "last_count": 0,
     "peak_count": 0,
