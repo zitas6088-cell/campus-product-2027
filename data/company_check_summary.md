@@ -1,8 +1,8 @@
-2027届产品岗逐公司检查结果｜2026-12-30 15:00（北京时间）
-完成时间：2026-12-30 23:03
-共43家公司：新增1家；没有新增26家；异常16家。
+2027届产品岗逐公司检查结果｜2026-12-31 09:00（北京时间）
+完成时间：2026-12-31 15:55
+共43家公司：新增0家；没有新增27家；异常16家。
 新增仅指官网确认适用2027届的产品相关正式校招。
-运行记录：https://github.com/zitas6088-cell/campus-product-2027/actions/runs/52775148678
+运行记录：https://github.com/zitas6088-cell/campus-product-2027/actions/runs/52926358951
 第1/1条
 
 360集团：异常（抓取量跌为 0（历史峰值 5，疑似改版/失效））
@@ -27,7 +27,7 @@
 
 哈啰：没有新增
 
-海康威视：异常（职位列表分页未完成；标题详情未读: TimeoutError; 标题详情未读: TimeoutError; TimeoutError: Locator.click: Timeout 3500ms exceeded. Call log: - waiting for locator("button[aria-label=\）
+海康威视：异常（未验证到可读职位列表；TimeoutError: Page.goto: Timeout 25000ms exceeded. Call log: - navigating to "https://campushr.hikvision.com/school?schoolType=nozxf", waiting until ）
 
 京东：没有新增
 
@@ -67,16 +67,13 @@
 
 携程集团：异常（产品标题尚未取得可验证岗位详情：2023届｜机票事业群｜产品经理）
 
-迅雷：异常（未验证到可读职位列表；TimeoutError: Page.goto: Timeout 25000ms exceeded. Call log: - navigating to "https://hr.xunlei.com/", waiting until "domcontentloaded"）
+迅雷：异常（未验证到可读职位列表；HTTP 405; HTTP 405）
 
 用友网络：没有新增
 
 知乎：异常（未验证到可读职位列表；HTTP 405; HTTP 405）
 
-字节跳动：新增 1个岗位
-
-  字节跳动｜推荐策略产品 - 抖音电商
-https://jobs.bytedance.com/campus/position/7725013661992372485/detail
+字节跳动：没有新增
 
 作业帮：异常（未验证到可读职位列表；HTTP 405）
 
