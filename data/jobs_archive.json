@@ -1,5 +1,125 @@
 [
   {
+    "dedup_key": "72982f40eca59838",
+    "source_id": "watch-sheet-021",
+    "company_name": "小米",
+    "title": "产品运营",
+    "location": "",
+    "official_url": "https://xiaomi.jobs.f.mioffice.cn/campus/position/7670884337122576650/detail",
+    "first_seen": "2026-12-27T14:20:43.952477+00:00",
+    "last_seen": "2026-12-31T15:10:41.269019+00:00",
+    "archived_at": "2027-01-01T07:59:57.715718+00:00",
+    "match_score": 166
+  },
+  {
+    "dedup_key": "2fbfb23bb8720412",
+    "source_id": "watch-sheet-021",
+    "company_name": "小米",
+    "title": "产品操盘专员-local",
+    "location": "",
+    "official_url": "https://xiaomi.jobs.f.mioffice.cn/campus/position/7694594747994097962/detail",
+    "first_seen": "2026-12-21T07:03:26.747957+00:00",
+    "last_seen": "2026-12-31T15:10:41.269019+00:00",
+    "archived_at": "2027-01-01T07:59:57.715718+00:00",
+    "match_score": 149
+  },
+  {
+    "dedup_key": "cc9442f05a9640bb",
+    "source_id": "watch-meituan",
+    "company_name": "美团",
+    "title": "无人车资深后端研发工程师",
+    "location": "北京市",
+    "official_url": "https://zhaopin.meituan.com/jobdetail?jobUnionId=4875184969",
+    "first_seen": "2026-11-22T15:11:20.085547+00:00",
+    "last_seen": "2026-12-31T15:10:41.269019+00:00",
+    "archived_at": "2027-01-01T07:59:57.715718+00:00",
+    "match_score": 124
+  },
+  {
+    "dedup_key": "ff7dcd473dc6f4f6",
+    "source_id": "watch-meituan",
+    "company_name": "美团",
+    "title": "拼好饭-用户增长运营",
+    "location": "北京市",
+    "official_url": "https://zhaopin.meituan.com/jobdetail?jobUnionId=4973978756",
+    "first_seen": "2026-12-04T15:46:34.823551+00:00",
+    "last_seen": "2026-12-31T15:10:41.269019+00:00",
+    "archived_at": "2027-01-01T07:59:57.715718+00:00",
+    "match_score": 188
+  },
+  {
+    "dedup_key": "8012ea8ab224174f",
+    "source_id": "watch-byte",
+    "company_name": "字节跳动",
+    "title": "AIOps智能服务工程师 - IT",
+    "location": "北京",
+    "official_url": "https://jobs.bytedance.com/campus/position/7698247731911559429/detail",
+    "first_seen": "2026-10-31T06:19:50.188739+00:00",
+    "last_seen": "2026-12-31T15:10:41.269019+00:00",
+    "archived_at": "2027-01-01T07:59:57.715718+00:00",
+    "match_score": 183
+  },
+  {
+    "dedup_key": "d97d9177ee0f0e23",
+    "source_id": "watch-meituan",
+    "company_name": "美团",
+    "title": "骑行体验产品",
+    "location": "北京市",
+    "official_url": "https://zhaopin.meituan.com/jobdetail?jobUnionId=4680072742",
+    "first_seen": "2026-10-31T03:48:09.969659+00:00",
+    "last_seen": "2026-12-31T15:10:41.269019+00:00",
+    "archived_at": "2027-01-01T07:59:57.715718+00:00",
+    "match_score": 171
+  },
+  {
+    "dedup_key": "50ab7c7c968098f0",
+    "source_id": "watch-meituan",
+    "company_name": "美团",
+    "title": "无人车业务部-运力产品经理",
+    "location": "北京市",
+    "official_url": "https://zhaopin.meituan.com/jobdetail?jobUnionId=4950893834",
+    "first_seen": "2026-11-24T10:48:09.396515+00:00",
+    "last_seen": "2026-12-31T15:10:41.269019+00:00",
+    "archived_at": "2027-01-01T07:59:57.715718+00:00",
+    "match_score": 160
+  },
+  {
+    "dedup_key": "50ba9b2207b1346b",
+    "source_id": "watch-meituan",
+    "company_name": "美团",
+    "title": "2027秋招-客服产品运营",
+    "location": "北京市",
+    "official_url": "https://zhaopin.meituan.com/jobdetail?jobUnionId=4692036520",
+    "first_seen": "2026-10-31T03:48:09.969659+00:00",
+    "last_seen": "2026-12-31T15:10:41.269019+00:00",
+    "archived_at": "2027-01-01T07:59:57.715718+00:00",
+    "match_score": 127
+  },
+  {
+    "dedup_key": "48c3cca77ff9d21e",
+    "source_id": "watch-meituan",
+    "company_name": "美团",
+    "title": "【大模型北斗实习】生活服务领域基座增强技术研究",
+    "location": "北京市、上海市",
+    "official_url": "https://zhaopin.meituan.com/jobdetail?jobUnionId=3153889354",
+    "first_seen": "2026-10-31T03:48:09.969659+00:00",
+    "last_seen": "2026-12-31T15:10:41.269019+00:00",
+    "archived_at": "2027-01-01T07:59:57.715718+00:00",
+    "match_score": 120
+  },
+  {
+    "dedup_key": "9447b4a39edc70a1",
+    "source_id": "watch-meituan",
+    "company_name": "美团",
+    "title": "【大模型北斗实习】大规模 Post-training 算法架构前沿研究",
+    "location": "北京市、上海市",
+    "official_url": "https://zhaopin.meituan.com/jobdetail?jobUnionId=3153937173",
+    "first_seen": "2026-10-31T03:48:09.969659+00:00",
+    "last_seen": "2026-12-31T15:10:41.269019+00:00",
+    "archived_at": "2027-01-01T07:59:57.715718+00:00",
+    "match_score": 105
+  },
+  {
     "dedup_key": "adad9687d6bf8aad",
     "source_id": "watch-sheet-021",
     "company_name": "小米",
@@ -3826,18 +3946,6 @@
     "last_seen": "2026-12-26T14:02:43.752668+00:00",
     "archived_at": "2026-12-27T06:58:31.107237+00:00",
     "match_score": 95
-  },
-  {
-    "dedup_key": "72982f40eca59838",
-    "source_id": "watch-sheet-021",
-    "company_name": "小米",
-    "title": "产品运营",
-    "location": "",
-    "official_url": "https://xiaomi.jobs.f.mioffice.cn/campus/position/7670884337122576650/detail",
-    "first_seen": "2026-12-04T01:55:37.304149+00:00",
-    "last_seen": "2026-12-26T14:02:43.752668+00:00",
-    "archived_at": "2026-12-27T06:58:31.107237+00:00",
-    "match_score": 166
   },
   {
     "dedup_key": "e6bcdaa261b43f6e",
@@ -7702,18 +7810,6 @@
     "last_seen": "2026-12-19T13:02:00.798974+00:00",
     "archived_at": "2026-12-20T06:00:47.858670+00:00",
     "match_score": 9
-  },
-  {
-    "dedup_key": "2fbfb23bb8720412",
-    "source_id": "watch-sheet-021",
-    "company_name": "小米",
-    "title": "产品操盘专员-local",
-    "location": "",
-    "official_url": "https://xiaomi.jobs.f.mioffice.cn/campus/position/7694594747994097962/detail",
-    "first_seen": "2026-12-17T14:05:15.878289+00:00",
-    "last_seen": "2026-12-19T06:02:01.905234+00:00",
-    "archived_at": "2026-12-19T13:02:00.798974+00:00",
-    "match_score": 149
   },
   {
     "dedup_key": "c5e75171c5fe29d8",
@@ -19894,18 +19990,6 @@
     "last_seen": "2026-11-22T07:54:48.526040+00:00",
     "archived_at": "2026-11-22T15:11:20.085547+00:00",
     "match_score": 145
-  },
-  {
-    "dedup_key": "cc9442f05a9640bb",
-    "source_id": "watch-meituan",
-    "company_name": "美团",
-    "title": "无人车资深后端研发工程师",
-    "location": "北京市",
-    "official_url": "https://zhaopin.meituan.com/jobdetail?jobUnionId=4875184969",
-    "first_seen": "2026-11-20T15:59:42.582199+00:00",
-    "last_seen": "2026-11-21T15:13:19.264582+00:00",
-    "archived_at": "2026-11-22T07:54:48.526040+00:00",
-    "match_score": 124
   },
   {
     "dedup_key": "27f0ce2a311c3670",
