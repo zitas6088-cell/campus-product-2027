@@ -1,5 +1,17 @@
 [
   {
+    "dedup_key": "4d5cb19f248d1c67",
+    "source_id": "watch-sheet-021",
+    "company_name": "小米",
+    "title": "产品经理（系统能力）",
+    "location": "",
+    "official_url": "https://xiaomi.jobs.f.mioffice.cn/campus/position/7670923461255497990/detail",
+    "first_seen": "2026-12-31T15:10:41.269019+00:00",
+    "last_seen": "2027-01-01T07:59:57.715718+00:00",
+    "archived_at": "2027-01-01T15:42:03.755227+00:00",
+    "match_score": 179
+  },
+  {
     "dedup_key": "72982f40eca59838",
     "source_id": "watch-sheet-021",
     "company_name": "小米",
@@ -1102,18 +1114,6 @@
     "last_seen": "2026-12-29T15:43:50.087371+00:00",
     "archived_at": "2026-12-30T07:46:46.976727+00:00",
     "match_score": 190
-  },
-  {
-    "dedup_key": "4d5cb19f248d1c67",
-    "source_id": "watch-sheet-021",
-    "company_name": "小米",
-    "title": "产品经理（系统能力）",
-    "location": "",
-    "official_url": "https://xiaomi.jobs.f.mioffice.cn/campus/position/7670923461255497990/detail",
-    "first_seen": "2026-12-29T08:01:27.040132+00:00",
-    "last_seen": "2026-12-29T15:43:50.087371+00:00",
-    "archived_at": "2026-12-30T07:46:46.976727+00:00",
-    "match_score": 179
   },
   {
     "dedup_key": "ee3e6398c5c6903e",
