@@ -1,4 +1,9 @@
 {
+  "watch-sheet-015": {
+    "ok": false,
+    "company": "滴滴",
+    "error": "RuntimeError: 未验证到可读职位列表；HTTP 405; HTTP 405"
+  },
   "watch-sheet-005": {
     "ok": true,
     "company": "蚂蚁集团",
@@ -10,11 +15,6 @@
     "urls_read": [
       "https://talent.antgroup.com/campus-full-list?type=campus_graduates"
     ]
-  },
-  "watch-sheet-015": {
-    "ok": false,
-    "company": "滴滴",
-    "error": "RuntimeError: 未验证到可读职位列表；HTTP 405; HTTP 405"
   },
   "watch-sheet-017": {
     "ok": true,
@@ -44,7 +44,7 @@
         "publish_time": "",
         "deadline": "",
         "official_url": "https://campus.kuaishou.cn/#/campus/job-info/13192",
-        "jd_text": "首页\n快Star人才计划\n应届招聘\n实习招聘\n校招动态\n探索快手\n登 录\n策略产品培训生\n急招\n全职\n产品类 - 策略产品\n北京、深圳\n2026-12-15\n职位描述\n【加入我们，你将做什么？】\n1、策略设计与优化：参与公司核心业务（如直播、消费、搜索、生产社交、增长等）的策略产品设计，协同技术团队推动策略落地，持续监控效果并迭代优化，推动业务价值的提升；\n2、数据驱动决策：基于AB实验、用户行为数据等，量化评估策略的成本、影响和收益，输出可落地的改进建议；构建业务数据监控体系，快速定位问题并推动解决；\n3、跨团队协同落地：在复杂的业务场景中，与业务、运营、技术等多方团队紧密配合，横向协同多方团队，以全局视角推动策略在全链路的实施和落地；\n4、行业洞察与创新： 跟踪互联网行业趋势和前沿技术，探索创新策略方向，通过用户调研、竞品分析、数据分析，主动学习和了解业界最新动态，发现产品机会点。\n\n【加入我们，你能获得什么？】\n1、从算法、策略产品、商业多重角度，学习并建立产品机制；\n2、直面业务挑战，全方位学习优秀策略产品经理的核心能力；\n3、在资深导师的带领下打怪升级，共同打造亿量级产品平台。\n任职要求\n1、本科及以上学历，工学、理学以及工程相关专业优先，有计算机相关竞赛经历优先；\n2、扎实的分析基础或代码能力，擅长使用各种工具进行数据分析，熟练掌握SQL、Python或R进行数据提取和分析，并能基于数据洞察持续优化策略设计；具备AI应用能力，善用大模型辅助分析、代码生成、策略仿真，将AI作为效率提升的核心工具；\n3、具备技术理解力，能理解推荐、搜索、增长等核心算法逻辑，能与算法团队有效协作；对AI技术演进有体感，理解大模型能力边界，能在业务场景中识别AI可介入的机会；\n4、互联网产品重度用户，有互联网策略产品、技术、分析等相关实习经验优先，对用户需求和商业逻辑敏感，逻辑清晰，具备结构化思考和系统性解决问题的能力，能独立输出产品方案；\n5、较强的自驱力和好奇心，能在不确定性中主动寻找方向；良好的跨界协同与沟通表达能力，能协调多方资源推动目标达成。\n\n备注：该岗位【北京】简历稀缺。\n投递简历\n我已阅读并同意《隐私政策》",
+        "jd_text": "首页\n快Star人才计划\n应届招聘\n实习招聘\n校招动态\n探索快手\n登 录\n策略产品培训生\n急招\n全职\n产品类 - 策略产品\n北京、深圳\n2026-12-15\n职位描述\n【加入我们，你将做什么？】\n1、策略设计与优化：参与公司核心业务（如直播、消费、搜索、生产社交、增长等）的策略产品设计，协同技术团队推动策略落地，持续监控效果并迭代优化，推动业务价值的提升；\n2、数据驱动决策：基于AB实验、用户行为数据等，量化评估策略的成本、影响和收益，输出可落地的改进建议；构建业务数据监控体系，快速定位问题并推动解决；\n3、跨团队协同落地：在复杂的业务场景中，与业务、运营、技术等多方团队紧密配合，横向协同多方团队，以全局视角推动策略在全链路的实施和落地；\n4、行业洞察与创新： 跟踪互联网行业趋势和前沿技术，探索创新策略方向，通过用户调研、竞品分析、数据分析，主动学习和了解业界最新动态，发现产品机会点。\n\n【加入我们，你能获得什么？】\n1、从算法、策略产品、商业多重角度，学习并建立产品机制；\n2、直面业务挑战，全方位学习优秀策略产品经理的核心能力；\n3、在资深导师的带领下打怪升级，共同打造亿量级产品平台。\n任职要求\n1、本科及以上学历，工学、理学以及工程相关专业优先，有计算机相关竞赛经历优先；\n2、扎实的分析基础或代码能力，擅长使用各种工具进行数据分析，熟练掌握SQL、Python或R进行数据提取和分析，并能基于数据洞察持续优化策略设计；具备AI应用能力，善用大模型辅助分析、代码生成、策略仿真，将AI作为效率提升的核心工具；\n3、具备技术理解力，能理解推荐、搜索、增长等核心算法逻辑，能与算法团队有效协作；对AI技术演进有体感，理解大模型能力边界，能在业务场景中识别AI可介入的机会；\n4、互联网产品重度用户，有互联网策略产品、技术、分析等相关实习经验优先，对用户需求和商业逻辑敏感，逻辑清晰，具备结构化思考和系统性解决问题的能力，能独立输出产品方案；\n5、较强的自驱力和好奇心，能在不确定性中主动寻找方向；良好的跨界协同与沟通表达能力，能协调多方资源推动目标达成。\n\n备注：该岗位【北京】简历稀缺。\n产品类·职位解读\n投递简历\n我已阅读并同意《隐私政策》",
         "raw": {
           "identifier": "bc735f1d08a41a390700484b",
           "platform": "official_board",
@@ -128,7 +128,7 @@
         "publish_time": "",
         "deadline": "",
         "official_url": "https://campus.kuaishou.cn/#/campus/job-info/13286",
-        "jd_text": "首页\n快Star人才计划\n应届招聘\n实习招聘\n校招动态\n探索快手\n登 录\n平台产品经理-企业效能\n全职\n产品类 - 平台产品B端\n北京\n2026-11-30\n职位描述\n1、参与内部协同办公、AI 创新、研发效能、财务&HR相关产品领域革新，通过云、大数据、机器学习等基础设施，追求极致化效率与体验，并带来管理数字化变革；\n2、输出高质量的产品文档，协调设计、研发、QA资源，确保产品的高质量交付；\n3、不断优化产品，探索标准化、模块化的交互场景方案，并进行定期更新和维护；\n4、与业务、运营团队紧密配合，收集产品数据、用户反馈，建立产品评价体系，推进持续迭代；\n5、参与业务拓展，根据业务特点制定解决方案，为业务赋能提效。\n任职要求\n1、本科及以上学历，计算机、人力资源、会计学、财管等相关专业优先；\n2、具有一定计算机基础，了解基础组件、微服务治理优先；\n3、同理心强，善于沟通、协作、换位思考，能深度挖掘用户需求；\n4、逻辑清晰，抽象化、结构化能力强，具备将复杂场景解构能力；\n5、数据导向，能够将业务场景数字化，明确核心数据目标，指导产品迭代。\n产品类·职位解读\n投递简历\n我已阅读并同意《隐私政策》",
+        "jd_text": "首页\n快Star人才计划\n应届招聘\n实习招聘\n校招动态\n探索快手\n登 录\n平台产品经理-企业效能\n全职\n产品类 - 平台产品B端\n北京\n2026-11-30\n职位描述\n1、参与内部协同办公、AI 创新、研发效能、财务&HR相关产品领域革新，通过云、大数据、机器学习等基础设施，追求极致化效率与体验，并带来管理数字化变革；\n2、输出高质量的产品文档，协调设计、研发、QA资源，确保产品的高质量交付；\n3、不断优化产品，探索标准化、模块化的交互场景方案，并进行定期更新和维护；\n4、与业务、运营团队紧密配合，收集产品数据、用户反馈，建立产品评价体系，推进持续迭代；\n5、参与业务拓展，根据业务特点制定解决方案，为业务赋能提效。\n任职要求\n1、本科及以上学历，计算机、人力资源、会计学、财管等相关专业优先；\n2、具有一定计算机基础，了解基础组件、微服务治理优先；\n3、同理心强，善于沟通、协作、换位思考，能深度挖掘用户需求；\n4、逻辑清晰，抽象化、结构化能力强，具备将复杂场景解构能力；\n5、数据导向，能够将业务场景数字化，明确核心数据目标，指导产品迭代。\n投递简历\n我已阅读并同意《隐私政策》",
         "raw": {
           "identifier": "71576dc4526f77d3690fb16b",
           "platform": "official_board",
@@ -156,7 +156,7 @@
         "publish_time": "",
         "deadline": "",
         "official_url": "https://campus.kuaishou.cn/#/campus/job-info/13770",
-        "jd_text": "首页\n快Star人才计划\n应届招聘\n实习招聘\n校招动态\n探索快手\n登 录\nAI Agent产品设计工程师-PDE\n全职\n产品类 - 平台产品B端\n北京\n2026-11-12\n职位描述\n1、负责AI Agent产品落地的全生命周期内的工作，如需求调研、产品规划、方案设计、项目管理、版本迭代等；\n2、探索并评估各类大模型与AI产品能力，利用提示词工程、知识库构建、模型微调等方式提升产品交互体验；\n3、深入理解机器学习、深度学习或大模型（LLM）技术原理，将业务需求转化为算法可实现的方案，并与算法、工程团队高效协作；\n4、跟踪并分析AI领域最新动态、前沿论文、行业趋势和市场变化，发掘有潜力的投资赛道和创业方向；\n5、建立产品评估指标体系，通过用户反馈和数据分析等，持续优化模型效果和用户体验。\n任职要求\n1、本科及以上学历，计算机、人工智能、数学、统计学等相关专业优先；\n2、有AI交互产品的相关开发经验优先，熟悉互联网产品开发流程，熟练使用 Python 进行数据分析和基础开发；\n3、有产品敏感度，能理解用户与需求，强烈好奇心和求知欲、思维独立、执行力强、有责任心。\n产品类·职位解读\n投递简历\n我已阅读并同意《隐私政策》",
+        "jd_text": "首页\n快Star人才计划\n应届招聘\n实习招聘\n校招动态\n探索快手\n登 录\nAI Agent产品设计工程师-PDE\n全职\n产品类 - 平台产品B端\n北京\n2026-11-12\n职位描述\n1、负责AI Agent产品落地的全生命周期内的工作，如需求调研、产品规划、方案设计、项目管理、版本迭代等；\n2、探索并评估各类大模型与AI产品能力，利用提示词工程、知识库构建、模型微调等方式提升产品交互体验；\n3、深入理解机器学习、深度学习或大模型（LLM）技术原理，将业务需求转化为算法可实现的方案，并与算法、工程团队高效协作；\n4、跟踪并分析AI领域最新动态、前沿论文、行业趋势和市场变化，发掘有潜力的投资赛道和创业方向；\n5、建立产品评估指标体系，通过用户反馈和数据分析等，持续优化模型效果和用户体验。\n任职要求\n1、本科及以上学历，计算机、人工智能、数学、统计学等相关专业优先；\n2、有AI交互产品的相关开发经验优先，熟悉互联网产品开发流程，熟练使用 Python 进行数据分析和基础开发；\n3、有产品敏感度，能理解用户与需求，强烈好奇心和求知欲、思维独立、执行力强、有责任心。\n投递简历\n我已阅读并同意《隐私政策》",
         "raw": {
           "identifier": "2240d921433d4585f2ca5f53",
           "platform": "official_board",
@@ -184,7 +184,7 @@
         "publish_time": "",
         "deadline": "",
         "official_url": "https://campus.kuaishou.cn/#/campus/job-info/13230",
-        "jd_text": "首页\n快Star人才计划\n应届招聘\n实习招聘\n校招动态\n探索快手\n登 录\n平台产品经理-电商产品\n全职\n产品类 - 平台产品B端\n杭州\n2026-10-27\n职位描述\n1、负责快手电商核心产品体验与迭代，提升流量效率与核心交易效率，包括但不局限于首页、售前、售后等模块；\n2、结合快手产品用户特征，与内容导购业务模式，探索创新方案；\n3、撰写产品需求、功能定义、用户界面、交互设计等详细文档，高效项目推动，高质量交付；\n4、持续关注产品效果数据，优秀的业务sense，并从数据中探寻产品的优化方向。\n任职要求\n1、本科及以上学历，理工科专业优先；\n2、熟悉电商交易链路/商家治理/运营平台/内容生态/直播互动等关键产品领域，可迅速独立支持项目者优先；\n3、优秀的逻辑性和结构性思维，优秀的用户洞察、商业感觉与行业格局，对内容导购类产品有深入的理解或者实习经历最佳；\n4、热爱移动产品，有强烈的开放创新意识，能举一反三，具有优秀的沟通和跨部门协作能力；\n5、熟悉Axure，PS，Visio等产品经理常用工具，具备基础的数据分析与框架能力；\n6、抗压能力强，对工作有责任心，能积极主动完成工作，具备良好的服务精神和团队合作能力。\n投递简历\n我已阅读并同意《隐私政策》",
+        "jd_text": "首页\n快Star人才计划\n应届招聘\n实习招聘\n校招动态\n探索快手\n登 录\n平台产品经理-电商产品\n全职\n产品类 - 平台产品B端\n杭州\n2026-10-27\n职位描述\n1、负责快手电商核心产品体验与迭代，提升流量效率与核心交易效率，包括但不局限于首页、售前、售后等模块；\n2、结合快手产品用户特征，与内容导购业务模式，探索创新方案；\n3、撰写产品需求、功能定义、用户界面、交互设计等详细文档，高效项目推动，高质量交付；\n4、持续关注产品效果数据，优秀的业务sense，并从数据中探寻产品的优化方向。\n任职要求\n1、本科及以上学历，理工科专业优先；\n2、熟悉电商交易链路/商家治理/运营平台/内容生态/直播互动等关键产品领域，可迅速独立支持项目者优先；\n3、优秀的逻辑性和结构性思维，优秀的用户洞察、商业感觉与行业格局，对内容导购类产品有深入的理解或者实习经历最佳；\n4、热爱移动产品，有强烈的开放创新意识，能举一反三，具有优秀的沟通和跨部门协作能力；\n5、熟悉Axure，PS，Visio等产品经理常用工具，具备基础的数据分析与框架能力；\n6、抗压能力强，对工作有责任心，能积极主动完成工作，具备良好的服务精神和团队合作能力。\n产品类·职位解读\n投递简历\n我已阅读并同意《隐私政策》",
         "raw": {
           "identifier": "c681cecaeca0150453c57367",
           "platform": "official_board",
@@ -198,7 +198,7 @@
         "publish_time": "",
         "deadline": "",
         "official_url": "https://campus.kuaishou.cn/#/campus/job-info/13204",
-        "jd_text": "首页\n快Star人才计划\n应届招聘\n实习招聘\n校招动态\n探索快手\n登 录\n平台产品经理-支付产品\nfulltime\nJ1024\n杭州\n2026-10-27\n职位描述\n1、负责快手支付产品方向相关工作，BP对接业务部门，及时收集业务部门的支付需求和反馈，出具对应需求的产品规划与方案设计；\n2、能够结合市场竞争态势和发展情况设定目标，并拆解为可执行的产品路径，能与团队较高效地拿到阶段性结果，抽象和输出支付解决方案；\n3、可以通过商业判断、数据分析、需求挖掘、构建并完善运营效率等关键指标，持续提升助力业务增长；\n4、负责跨部门协调和沟通，推动方案落地和管理进展，把控项目质量。\n任职要求\n1、本科及以上学历，有支付产品相关实习经验者优先；\n2、用户体验产品感觉好，具有同理心，了解用户诉求，并通过产品优化不断提升用户满意；\n3、熟悉了解电商、直播、广告、内容等相关行业玩法；\n4、具备较强的逻辑分析能力、语言表达能力和写作能力，善于沟通和团队协作，有较强的责任心和执行力，具备优秀的规划和独立推进项目进度的能力。\n投递简历\n我已阅读并同意《隐私政策》",
+        "jd_text": "首页\n快Star人才计划\n应届招聘\n实习招聘\n校招动态\n探索快手\n登 录\n平台产品经理-支付产品\n全职\n产品类 - 平台产品B端\n杭州\n2026-10-27\n职位描述\n1、负责快手支付产品方向相关工作，BP对接业务部门，及时收集业务部门的支付需求和反馈，出具对应需求的产品规划与方案设计；\n2、能够结合市场竞争态势和发展情况设定目标，并拆解为可执行的产品路径，能与团队较高效地拿到阶段性结果，抽象和输出支付解决方案；\n3、可以通过商业判断、数据分析、需求挖掘、构建并完善运营效率等关键指标，持续提升助力业务增长；\n4、负责跨部门协调和沟通，推动方案落地和管理进展，把控项目质量。\n任职要求\n1、本科及以上学历，有支付产品相关实习经验者优先；\n2、用户体验产品感觉好，具有同理心，了解用户诉求，并通过产品优化不断提升用户满意；\n3、熟悉了解电商、直播、广告、内容等相关行业玩法；\n4、具备较强的逻辑分析能力、语言表达能力和写作能力，善于沟通和团队协作，有较强的责任心和执行力，具备优秀的规划和独立推进项目进度的能力。\n投递简历\n我已阅读并同意《隐私政策》",
         "raw": {
           "identifier": "c8ece0e700669f5d753127a2",
           "platform": "official_board",
@@ -212,7 +212,7 @@
         "publish_time": "",
         "deadline": "",
         "official_url": "https://campus.kuaishou.cn/#/campus/job-info/13191",
-        "jd_text": "首页\n快Star人才计划\n应届招聘\n实习招聘\n校招动态\n探索快手\n登 录\n策略产品经理\n全职\n产品类 - 策略产品\n北京\n2026-10-27\n职位描述\n1、根据不同应用场景（推荐、增长裂变、热点功能等）提出产品策略方案，推动具体策略的迭代升级及产品化功能落地，提升用户此功能的使用体验；\n2、深入了解业务场景，通过用户调研、数据分析挖掘用户需求，基于用户反馈和数据分析，进行效果评估并提出产品改进点，不断迭代产品功能；\n3、收集内外部需求，跟踪行业竞品动态，挖掘新的策略优化点并提出切实可行的产品方案；\n4、通过用户调研、竞品分析、数据分析，学习和了解业界最新动态，发现产品机会点。\n任职要求\n1、本科及以上学历，计算机、数学等相关专业优先；\n2、良好的逻辑思维能力，有一定的业务敏感性与数据敏感性，对短视频有强烈热情和深入理解；\n3、良好的需求管理能力、项目推进能力和团队协作能力，能够独立完成需求调研、数据分析等工作；\n4、数据敏感型，擅长使用各种工具进行数据分析，并对所产出数据保持严谨态度；\n5、互联网产品重度使用者，了解产品设计和用户体验原理，具备一定的产品思维和创新意识；\n6、对增长玩法、热点产品、裂变机制、推荐系统了解者优先。\n产品类·职位解读\n投递简历\n我已阅读并同意《隐私政策》",
+        "jd_text": "首页\n快Star人才计划\n应届招聘\n实习招聘\n校招动态\n探索快手\n登 录\n策略产品经理\n全职\n产品类 - 策略产品\n北京\n2026-10-27\n职位描述\n1、根据不同应用场景（推荐、增长裂变、热点功能等）提出产品策略方案，推动具体策略的迭代升级及产品化功能落地，提升用户此功能的使用体验；\n2、深入了解业务场景，通过用户调研、数据分析挖掘用户需求，基于用户反馈和数据分析，进行效果评估并提出产品改进点，不断迭代产品功能；\n3、收集内外部需求，跟踪行业竞品动态，挖掘新的策略优化点并提出切实可行的产品方案；\n4、通过用户调研、竞品分析、数据分析，学习和了解业界最新动态，发现产品机会点。\n任职要求\n1、本科及以上学历，计算机、数学等相关专业优先；\n2、良好的逻辑思维能力，有一定的业务敏感性与数据敏感性，对短视频有强烈热情和深入理解；\n3、良好的需求管理能力、项目推进能力和团队协作能力，能够独立完成需求调研、数据分析等工作；\n4、数据敏感型，擅长使用各种工具进行数据分析，并对所产出数据保持严谨态度；\n5、互联网产品重度使用者，了解产品设计和用户体验原理，具备一定的产品思维和创新意识；\n6、对增长玩法、热点产品、裂变机制、推荐系统了解者优先。\n投递简历\n我已阅读并同意《隐私政策》",
         "raw": {
           "identifier": "7b4390035883211fcb068d4f",
           "platform": "official_board",
@@ -328,25 +328,6 @@
     "urls_read": [
       "https://careers.shein.cn/All-Jobs?jobTypeId=CAMPUS"
     ]
-  },
-  "watch-sheet-016": {
-    "ok": false,
-    "company": "哔哩哔哩",
-    "error": "RuntimeError: 未验证到可读职位列表；TimeoutError: Page.goto: Timeout 25000ms exceeded.\nCall log:\n  - navigating to \"https://jobs.bilibili.com/campus/\", waiting until \"domcontentloaded\"\n; TimeoutError: Page.goto: Timeout 25000ms exceeded.\nCall log:\n  - navigating to \"https://jobs.bilibili.com/campus/positions\", waiting until \"domcontentloaded\"\n"
-  },
-  "watch-sheet-022": {
-    "ok": true,
-    "company": "vivo",
-    "jobs": [],
-    "pages_read": 1,
-    "listings_seen": 20,
-    "notes": [],
-    "explicit_empty": false,
-    "urls_read": [
-      "https://hr-campus.vivo.com/jobs"
-    ],
-    "count_scope_revision": "vivo-campus-only-v1",
-    "count_scope_reason": "已删除hr.vivo.com社招入口；仅统计hr-campus.vivo.com/jobs完整校园列表中的正式产品职位；旧混合范围峰值保留在历史"
   },
   "watch-sheet-009": {
     "ok": true,
@@ -601,6 +582,25 @@
       "https://talent.baidu.com/jobs/list?recruitType=GRADUATE"
     ]
   },
+  "watch-sheet-022": {
+    "ok": true,
+    "company": "vivo",
+    "jobs": [],
+    "pages_read": 1,
+    "listings_seen": 20,
+    "notes": [],
+    "explicit_empty": false,
+    "urls_read": [
+      "https://hr-campus.vivo.com/jobs"
+    ],
+    "count_scope_revision": "vivo-campus-only-v1",
+    "count_scope_reason": "已删除hr.vivo.com社招入口；仅统计hr-campus.vivo.com/jobs完整校园列表中的正式产品职位；旧混合范围峰值保留在历史"
+  },
+  "watch-sheet-016": {
+    "ok": false,
+    "company": "哔哩哔哩",
+    "error": "RuntimeError: 未验证到可读职位列表；TimeoutError: Page.goto: Timeout 25000ms exceeded.\nCall log:\n  - navigating to \"https://jobs.bilibili.com/campus/\", waiting until \"domcontentloaded\"\n; TimeoutError: Page.goto: Timeout 25000ms exceeded.\nCall log:\n  - navigating to \"https://jobs.bilibili.com/campus/positions\", waiting until \"domcontentloaded\"\n"
+  },
   "watch-sheet-019": {
     "ok": true,
     "company": "得物App",
@@ -621,7 +621,7 @@
       }
     ],
     "pages_read": 2,
-    "listings_seen": 30,
+    "listings_seen": 31,
     "notes": [],
     "explicit_empty": false,
     "urls_read": [
@@ -729,7 +729,7 @@
         "publish_time": "",
         "deadline": "",
         "official_url": "https://careers.oppo.com/university/oppo/campus/post/1813?recruitType=Graduate",
-        "jd_text": "首页\n社会招聘\n校园招聘\n人在 OPPO\n工作地点\n员工故事\n个人中心\n健康产品经理\n分享\n投递岗位\n深圳市\n产品类\n应届生 (2027届应届生校园招聘)\n2026-07-15 发布\nOPPO尊重并保护第三方保密信息，请勿非法披露您前雇主（及其客户）或他人的保密信息。\n岗位职责\n在这里，你将获得：全球千万级用户的产品规划机会，量身定制的岗位培养计划，专属导师团带教，充满激情和成长的工作方式。你需要以良好的审美，深入的用户理解为基础，打造令用户怦然心动的健康产品。\n岗位职责：\n1、负责挖掘用户需求和分析市场趋势，寻找机会点，完成整机产品规划与定义；\n2、关注并研究行业前沿技术与供应链资源，保证产品在技术解决方案的持续领先性；\n3、 找准用户场景和痛点，策划差异化卖点功能，并提炼营销概念；\n4、拉通研发、ID、营销、GTM等岗位，负责产品从概念到落地的全生命周期管理，对产品成败负责。\n知识技能要求\n1.工业设计、计算机或理工科等相关专业，本科及以上学历；\n2.有消费类整机产品经理工作实习经验或相关项目优先；\n3.对前沿电子产品爱好者或有产品评测经验优先；\n4.英语满足商务沟通需求，有海外产品项目或留学经历者优先；\n5.有探索欲，敏锐的用户洞察与同理心，创新能力强，对用户需求把握校准。\nAI能力要求\n理解 AI 能力的边界与应用潜力，能够设计以 AI 为核心或 AI 增强型的产品 / 方案；熟悉行业主流 AI 产品、技术趋势与最佳实践。\n文化匹配性\n我们期待与认同公司核心价值观的伙伴同行：以本分为准则，坚持做正确的事；以用户为导向，从真实场景出发创造价值；以开放的心态，持续学习，与团队共同成长。\n",
+        "jd_text": "首页\n社会招聘\n校园招聘\n人在 OPPO\n工作地点\n员工故事\n个人中心\n健康产品经理\n分享\n投递岗位\n深圳市\n产品类\n应届生 (2027届应届生校园招聘)\n2026-07-15 发布\nOPPO尊重并保护第三方保密信息，请勿非法披露您前雇主（及其客户）或他人的保密信息。\n岗位职责\n在这里，你将获得：全球千万级用户的产品规划机会，量身定制的岗位培养计划，专属导师团带教，充满激情和成长的工作方式。你需要以良好的审美，深入的用户理解为基础，打造令用户怦然心动的健康产品。\n岗位职责：\n1、负责挖掘用户需求和分析市场趋势，寻找机会点，完成整机产品规划与定义；\n2、关注并研究行业前沿技术与供应链资源，保证产品在技术解决方案的持续领先性；\n3、 找准用户场景和痛点，策划差异化卖点功能，并提炼营销概念；\n4、拉通研发、ID、营销、GTM等岗位，负责产品从概念到落地的全生命周期管理，对产品成败负责。\n知识技能要求\n1.工业设计、计算机或理工科等相关专业，本科及以上学历；\n2.有消费类整机产品经理工作实习经验或相关项目优先；\n3.对前沿电子产品爱好者或有产品评测经验优先；\n4.英语满足商务沟通需求，有海外产品项目或留学经历者优先；\n5.有探索欲，敏锐的用户洞察与同理心，创新能力强，对用户需求把握校准。\nAI能力要求\n理解 AI 能力的边界与应用潜力，能够设计以 AI 为核心或 AI 增强型的产品 / 方案；熟悉行业主流 AI 产品、技术趋势与最佳实践。\n",
         "raw": {
           "identifier": "2c6523789e4ee1f202c965a2",
           "platform": "official_board",
@@ -917,47 +917,6 @@
       "https://iflytek.zhiye.com/campus/jobs"
     ]
   },
-  "watch-sheet-038": {
-    "ok": true,
-    "company": "用友网络",
-    "jobs": [
-      {
-        "company_name": "用友网络",
-        "title": "AI原生财务产品/应用架构师-27届",
-        "location": "",
-        "publish_time": "",
-        "deadline": "",
-        "official_url": "https://career.yonyou.com/SU67ac41886202cc7916ae3029/pb/posDetail.html?postId=6ad19127fea5e04bda9bbe4c&postType=campus",
-        "jd_text": "首页\n社会招聘\n校园招聘\n高潜人才计划\n实习生招聘\n查询应聘进度\n\nAI原生财务产品/应用架构师-27届\n\n立即投递\nAI原生财务产品/应用架构师-27届热招 职位类别：产品\n工作地点：北京市职位更新日期：2026-10-16学历要求：硕士研究生及以上\n立即投递\n收藏\n分享\n专业要求\n会计相关专业\n工作职责\n01、财务领域建模 \n搭建 AI 原生财务产品的领域模型与术语体系，覆盖核算、合并、预算、资金、税务五大核心域；构建财务本体（Ontology）与知识图谱，让 AI 真正\"听懂\"会计准则。 \n02、规则抽象与产品化 \n将《企业会计准则》《管理会计应用指引》《税收征管法》等专业准则，抽象为可配置的规则引擎、数据模型与决策逻辑；完成\"从专业规则到产品能力\"的转化。 \n03、应用架构设计 \n主导智能财务业务应用架构设计，输出领域模型、架构规范与产品原型；与算法、产品、研发团队协同，把模型能力落地为可用产品。 \n04、产学研共建 \n对接高校学术资源，跟踪智能财务前沿研究；联合申报国家级课题、发布行业白皮书，把企业实践沉淀为行业标准与学术成果。\n任职要求\n财务博士 + 信息系统 / 数据科学 / 知识工程 交叉背景优先；智能财务研究中心科研经历优先 \n",
-        "raw": {
-          "identifier": "02dadebe1a8a83e9eb922f36",
-          "platform": "official_board",
-          "batch_text": ""
-        }
-      },
-      {
-        "company_name": "用友网络",
-        "title": "产品经理（B端）-27届",
-        "location": "",
-        "publish_time": "",
-        "deadline": "",
-        "official_url": "https://career.yonyou.com/SU67ac41886202cc7916ae3029/pb/posDetail.html?postId=6ac664ca15a82a89c314feb3&postType=campus",
-        "jd_text": "首页\n社会招聘\n校园招聘\n高潜人才计划\n实习生招聘\n查询应聘进度\n\n产品经理（B端）-27届\n\n立即投递\n产品经理（B端）-27届热招 职位类别：产品\n工作地点：北京市职位更新日期：2026-09-16学历要求：本科及以上\n立即投递\n收藏\n分享\n专业要求\n计算机类/管理类/会计等\n工作职责\n1)\t负责用友ToB领域产品的功能规划、分析、研发与业务推进等工作；\n2)\t根据公司战略及业务发展规划，了解行业发展趋势，掌握竞争对手的最新情况，结合新技术积极创新；\n3)\t收集和研究不同企业的需求，总结提炼，并根据规划方向落实到具体应用模型，结合公司平台优势资源，打造高价值的产品；\n4)\t保持与协作部门间的联络、协调和驱动（开发、UI设计、测试），保证项目进度和质量，并进行效果评估和分析。\n\n【根据专业会区分具体领域方向，包括有平台领域，财务领域（智能会计），业务领域（采购/营销/协同/人力云等）】\n任职要求\n1)\t统招本科或以上学历，对2B产品有很浓厚的兴趣，并将其作为个人职业发展方向；\n2)\t在校期间参与或实习过相关产品、需求的相关工作者优先；\n3)\t具备良好的方案制作能力和组织协调沟通潜力；\n4)\t具备较好的逻辑思维、抽象思维、建模能力和极强的抗压能力；\n5)\t具有创新力，洞察力，对前沿的技术的兴趣度高；\n",
-        "raw": {
-          "identifier": "a98be52d7ca456d10805db70",
-          "platform": "official_board",
-          "batch_text": ""
-        }
-      }
-    ],
-    "pages_read": 1,
-    "listings_seen": 4,
-    "notes": [],
-    "explicit_empty": false,
-    "urls_read": [
-      "https://career.yonyou.com/SU67ac41886202cc7916ae3029/pb/school.html"
-    ]
-  },
   "watch-sheet-030": {
     "ok": true,
     "company": "顺丰科技",
@@ -987,6 +946,47 @@
       "https://campus.sf-express.com/index.html#/positionList"
     ]
   },
+  "watch-sheet-038": {
+    "ok": true,
+    "company": "用友网络",
+    "jobs": [
+      {
+        "company_name": "用友网络",
+        "title": "AI原生财务产品/应用架构师-27届",
+        "location": "",
+        "publish_time": "",
+        "deadline": "",
+        "official_url": "https://career.yonyou.com/SU67ac41886202cc7916ae3029/pb/posDetail.html?postId=6ad19127fea5e04bda9bbe4c&postType=campus",
+        "jd_text": "首页\n社会招聘\n校园招聘\n高潜人才计划\n实习生招聘\n查询应聘进度\n登录/注册\n\nAI原生财务产品/应用架构师-27届\n\n立即投递\nAI原生财务产品/应用架构师-27届热招 职位类别：产品\n工作地点：北京市职位更新日期：2026-10-16学历要求：硕士研究生及以上\n立即投递\n收藏\n分享\n专业要求\n会计相关专业\n工作职责\n01、财务领域建模 \n搭建 AI 原生财务产品的领域模型与术语体系，覆盖核算、合并、预算、资金、税务五大核心域；构建财务本体（Ontology）与知识图谱，让 AI 真正\"听懂\"会计准则。 \n02、规则抽象与产品化 \n将《企业会计准则》《管理会计应用指引》《税收征管法》等专业准则，抽象为可配置的规则引擎、数据模型与决策逻辑；完成\"从专业规则到产品能力\"的转化。 \n03、应用架构设计 \n主导智能财务业务应用架构设计，输出领域模型、架构规范与产品原型；与算法、产品、研发团队协同，把模型能力落地为可用产品。 \n04、产学研共建 \n对接高校学术资源，跟踪智能财务前沿研究；联合申报国家级课题、发布行业白皮书，把企业实践沉淀为行业标准与学术成果。\n任职要求\n财务博士 + 信息系统 / 数据科学 / 知识工程 交叉背景优先；智能财务研究中心科研经历优先 \n",
+        "raw": {
+          "identifier": "02dadebe1a8a83e9eb922f36",
+          "platform": "official_board",
+          "batch_text": ""
+        }
+      },
+      {
+        "company_name": "用友网络",
+        "title": "产品经理（B端）-27届",
+        "location": "",
+        "publish_time": "",
+        "deadline": "",
+        "official_url": "https://career.yonyou.com/SU67ac41886202cc7916ae3029/pb/posDetail.html?postId=6ac664ca15a82a89c314feb3&postType=campus",
+        "jd_text": "首页\n社会招聘\n校园招聘\n高潜人才计划\n实习生招聘\n查询应聘进度\n\n产品经理（B端）-27届\n\n立即投递\n产品经理（B端）-27届热招 职位类别：产品\n工作地点：北京市职位更新日期：2026-09-16学历要求：本科及以上\n立即投递\n收藏\n分享\n专业要求\n计算机类/管理类/会计等\n工作职责\n1)\t负责用友ToB领域产品的功能规划、分析、研发与业务推进等工作；\n2)\t根据公司战略及业务发展规划，了解行业发展趋势，掌握竞争对手的最新情况，结合新技术积极创新；\n3)\t收集和研究不同企业的需求，总结提炼，并根据规划方向落实到具体应用模型，结合公司平台优势资源，打造高价值的产品；\n4)\t保持与协作部门间的联络、协调和驱动（开发、UI设计、测试），保证项目进度和质量，并进行效果评估和分析。\n\n【根据专业会区分具体领域方向，包括有平台领域，财务领域（智能会计），业务领域（采购/营销/协同/人力云等）】\n任职要求\n1)\t统招本科或以上学历，对2B产品有很浓厚的兴趣，并将其作为个人职业发展方向；\n2)\t在校期间参与或实习过相关产品、需求的相关工作者优先；\n3)\t具备良好的方案制作能力和组织协调沟通潜力；\n4)\t具备较好的逻辑思维、抽象思维、建模能力和极强的抗压能力；\n5)\t具有创新力，洞察力，对前沿的技术的兴趣度高；\n",
+        "raw": {
+          "identifier": "a98be52d7ca456d10805db70",
+          "platform": "official_board",
+          "batch_text": ""
+        }
+      }
+    ],
+    "pages_read": 1,
+    "listings_seen": 4,
+    "notes": [],
+    "explicit_empty": false,
+    "urls_read": [
+      "https://career.yonyou.com/SU67ac41886202cc7916ae3029/pb/school.html"
+    ]
+  },
   "watch-sheet-046": {
     "ok": true,
     "company": "传音控股",
@@ -1009,11 +1009,6 @@
     "ok": false,
     "company": "网易互联网",
     "error": "RuntimeError: 浏览器站点安全策略拒绝访问该招聘域名；暂停自动读取，保留原数据，等待用户处理"
-  },
-  "watch-sheet-062": {
-    "ok": false,
-    "company": "迅雷",
-    "error": "RuntimeError: 未验证到可读职位列表；TimeoutError: Page.goto: Timeout 25000ms exceeded.\nCall log:\n  - navigating to \"https://hr.xunlei.com/\", waiting until \"domcontentloaded\"\n"
   },
   "watch-sheet-089": {
     "ok": true,
@@ -1124,6 +1119,19 @@
     "explicit_empty": true,
     "urls_read": [
       "https://campus.10jqka.com.cn/job/list?type=school"
+    ]
+  },
+  "watch-sheet-108": {
+    "ok": true,
+    "company": "去哪儿",
+    "jobs": [],
+    "pages_read": 2,
+    "listings_seen": 0,
+    "notes": [],
+    "explicit_empty": true,
+    "urls_read": [
+      "https://hf7l9aiqzx.jobs.feishu.cn/704852",
+      "https://hf7l9aiqzx.jobs.feishu.cn/704852/position/list"
     ]
   },
   "watch-sheet-021": {
@@ -1272,6 +1280,34 @@
       },
       {
         "company_name": "小米",
+        "title": "商业化产品运营",
+        "location": "",
+        "publish_time": "",
+        "deadline": "",
+        "official_url": "https://xiaomi.jobs.f.mioffice.cn/campus/position/7670923768931322163/detail",
+        "jd_text": "1、协助团队进行效果广告产品的需求调研与分析，跟踪行业动态、收集客户及合作伙伴反馈，为产品方案制定提供输入；\n2、参与广告投放/变现策略的制定与迭代，协助完成数据整理、分析与报告撰写，通过数据发现问题并提出优化建议；\n3、配合团队完成广告产品功能的设计与优化，协助进行产品原型绘制、需求文档撰写等基础工作，推动产品迭代；\n4、协助跨部门沟通协作，跟进策略及产品落地执行情况，及时同步进展与风险，保障业务顺利推进；\n5、学习商业化广告知识与产品方法论，快速熟悉业务链路与核心指标体系，不断提升专业能力。\n1、27 届应届毕业生，本科及以上学历，计算机、统计学、经济学、市场营销等相关专业优先；\n2、对效果广告行业有浓厚兴趣，了解基本的广告投放概念与互联网产品知识；\n3、熟练使用 Excel、PPT；具备数据分析能力与结构化思考能力，熟练使用 SQL 优先；\n4、良好的学习能力、沟通协调能力与团队协作精神，能在快节奏、多任务环境下推进工作；\n5、有互联网产品实习、数据分析项目或相关课程实践经验者优先。\n",
+        "raw": {
+          "identifier": "321d9eee7eb61e4a65e52b54",
+          "platform": "official_board",
+          "batch_text": ""
+        }
+      },
+      {
+        "company_name": "小米",
+        "title": "产品经理（系统能力）",
+        "location": "",
+        "publish_time": "",
+        "deadline": "",
+        "official_url": "https://xiaomi.jobs.f.mioffice.cn/campus/position/7670923461255497990/detail",
+        "jd_text": "1、负责收集并整理业务需求，能独立完成需求文档；\n 2、能够发现所负责模块体验问题并快速给出解决方案去优化；\n 3、能够独立跟进项目的各个环节，从功能设计、研发测试一直到项目上线和上线总结；\n 4、协助产品负责人进行产品需求分析；\n 5、产品日常维护和功能改进。\n1、本科及以上学历，计算机相关专业优先；\n 2、具有极佳的沟通能力、逻辑能力和产品设计能力，对数据敏感，具备较强分析加工能力；\n 3、了解产品实施过程，包括市场分析、需求分析、产品功能设计、业务流程设计、界面设计、用户研究和可用性测试等；\n 4、熟悉互联网产品，熟悉PRD文档编写，能使用产品设计类软件；\n 5、较强的用户需求判断、引导、控制能力，有很好的合作能力，善于合作协调沟通。\n",
+        "raw": {
+          "identifier": "ee554ff274e82d3b41e60be8",
+          "platform": "official_board",
+          "batch_text": ""
+        }
+      },
+      {
+        "company_name": "小米",
         "title": "大模型平台产品经理",
         "location": "",
         "publish_time": "",
@@ -1322,20 +1358,6 @@
         "jd_text": "1、数据产品设计：参与主数据管理（MDM）、数据资产目录、数据质量等平台的产品需求分析与功能设计\n2、AI + 数据融合：参与 Data Agent（数据智能助手）的产品设计，探索 LLM/Agent 在数据查询、分析、治理场景的落地\n3、语义层建设：参与业务语义模型（Ontology）的梳理与标准化，推动数据资产的业务化表达\n4、需求闭环：从需求调研→PRD 编写→研发跟进→上线验收→效果度量，端到端推进项目\n5、用户研究：深入业务线（企效/中国区/国际/汽车等），理解数据使用痛点，提炼产品机会\n6、竞品与行业调研：跟踪 Data Fabric、数据网格、AI4Data 等领域前沿动态\n1、学历：2027年应届本科及以上，计算机/信息管理/数据科学/统计等相关专业优先\n2、数据素养：了解数据库基础概念（SQL/数据建模），对数据治理、数据仓库有基本认知\n3、产品思维：有产品设计或需求分析的项目/实习经验，能独立输出 PRD\n4、AI 热情：对 LLM、AI Agent、RAG 等技术有好奇心和学习意愿，关注行业动态\n5、沟通协作：能与研发、数据工程师、业务方有效沟通，推动跨团队协作\n6、加分项：\n（1）有数据平台/BI 工具使用经验（如 Tableau、Superset、飞书多维表格）；\n（2）了解知识图谱/语义层/本体论概念；\n（3）有独立完成过数据分析项目或产品原型的经验。\n",
         "raw": {
           "identifier": "d350457a2ab3c73eb6dad7e6",
-          "platform": "official_board",
-          "batch_text": ""
-        }
-      },
-      {
-        "company_name": "小米",
-        "title": "商业化产品运营",
-        "location": "",
-        "publish_time": "",
-        "deadline": "",
-        "official_url": "https://xiaomi.jobs.f.mioffice.cn/campus/position/7670923768931322163/detail",
-        "jd_text": "1、协助团队进行效果广告产品的需求调研与分析，跟踪行业动态、收集客户及合作伙伴反馈，为产品方案制定提供输入；\n2、参与广告投放/变现策略的制定与迭代，协助完成数据整理、分析与报告撰写，通过数据发现问题并提出优化建议；\n3、配合团队完成广告产品功能的设计与优化，协助进行产品原型绘制、需求文档撰写等基础工作，推动产品迭代；\n4、协助跨部门沟通协作，跟进策略及产品落地执行情况，及时同步进展与风险，保障业务顺利推进；\n5、学习商业化广告知识与产品方法论，快速熟悉业务链路与核心指标体系，不断提升专业能力。\n1、27 届应届毕业生，本科及以上学历，计算机、统计学、经济学、市场营销等相关专业优先；\n2、对效果广告行业有浓厚兴趣，了解基本的广告投放概念与互联网产品知识；\n3、熟练使用 Excel、PPT；具备数据分析能力与结构化思考能力，熟练使用 SQL 优先；\n4、良好的学习能力、沟通协调能力与团队协作精神，能在快节奏、多任务环境下推进工作；\n5、有互联网产品实习、数据分析项目或相关课程实践经验者优先。\n",
-        "raw": {
-          "identifier": "321d9eee7eb61e4a65e52b54",
           "platform": "official_board",
           "batch_text": ""
         }
@@ -1482,20 +1504,6 @@
       },
       {
         "company_name": "小米",
-        "title": "策略产品经理",
-        "location": "",
-        "publish_time": "",
-        "deadline": "",
-        "official_url": "https://xiaomi.jobs.f.mioffice.cn/campus/position/7670923739324287273/detail",
-        "jd_text": "1. 业务策略规划与设计\n- 基于信息流业务数据、用户行为及行业趋势，参与内容与用户策略的规划与设计，挖掘增长与优化空间。\n- 独立发起并落地有价值的产品方案，推动内容引入、分发效率、用户消费等环节的策略迭代。\n2. 策略落地与效果评估\n- 主导策略需求文档撰写，协同算法、研发等团队推动策略从方案到上线全流程落地。\n- 建立策略效果评估体系，通过A/B测试、数据分析持续验证和优化策略效果。\n3. AI赋能与跨部门协作\n- 熟练运用AI工具（大模型、Agent等）辅助数据分析、需求洞察和方案生成，探索AI在内容理解、用户理解等场景应用。\n- 联动算法、研发、设计、运营等多团队，共识目标并推动项目按节奏交付\n1. 学历：本科及以上学历，2027应届毕业生\n2. 专业：不限专业，计算机、心理学、数学、设计相关专业优先\n3. 能力要求：\n  - 逻辑清晰，具备较强的分析问题和解决问题的能力\n  - 良好的沟通协调能力和跨部门协作能力\n  - 具备数据敏感度，熟练使用Excel、SQL等数据分析工具者优先\n  - 有用户同理心，善于从用户视角思考问题\n4. 加分项：\n  - 有互联网产品实习经验者优先\n  - 有独立项目经历或产品作品者优先\n  - 熟悉AI/大模型相关应用者优先\n",
-        "raw": {
-          "identifier": "f3a48e2cabc579fd7a963565",
-          "platform": "official_board",
-          "batch_text": ""
-        }
-      },
-      {
-        "company_name": "小米",
         "title": "整机产品经理（AI终端）",
         "location": "",
         "publish_time": "",
@@ -1510,14 +1518,14 @@
       },
       {
         "company_name": "小米",
-        "title": "产品经理-驾驶安全方向",
+        "title": "策略产品经理",
         "location": "",
         "publish_time": "",
         "deadline": "",
-        "official_url": "https://xiaomi.jobs.f.mioffice.cn/campus/position/7670918646432975113/detail",
-        "jd_text": "1. 负责汽车驾驶安全相关一个或多个方向的产品规划及落地；\n2. 负责汽车驾驶安全相关领域的行业、用户和竞品调研，深度挖掘用户需求并转化为可落地的产品解决方案；\n3. 负责协同智驾、座舱等相关产研团队，实现安全产品方案落地并为效果结果持续迭代优化；\n4. 负责持续提升用户驾驶安全体验，提升用户驾驶安全感知，追求极致，做最酷的产品；\n5. 负责跟进对应方向的用户驾驶安全问题，并推进解决、缓解问题。\n1. 硕士及以上学历， 极致追求提升用户产品体验；\n2. 具备较强的团队协同能力以及较强的表达沟通逻辑；\n3. 学习能力强，能够通过积极主动的学习快速适应岗位要求；\n4. 热爱驾驶且有实际驾驶经验和能力，汽车工程、计算机相关专业或工作经验者优先。\n",
+        "official_url": "https://xiaomi.jobs.f.mioffice.cn/campus/position/7670923739324287273/detail",
+        "jd_text": "1. 业务策略规划与设计\n- 基于信息流业务数据、用户行为及行业趋势，参与内容与用户策略的规划与设计，挖掘增长与优化空间。\n- 独立发起并落地有价值的产品方案，推动内容引入、分发效率、用户消费等环节的策略迭代。\n2. 策略落地与效果评估\n- 主导策略需求文档撰写，协同算法、研发等团队推动策略从方案到上线全流程落地。\n- 建立策略效果评估体系，通过A/B测试、数据分析持续验证和优化策略效果。\n3. AI赋能与跨部门协作\n- 熟练运用AI工具（大模型、Agent等）辅助数据分析、需求洞察和方案生成，探索AI在内容理解、用户理解等场景应用。\n- 联动算法、研发、设计、运营等多团队，共识目标并推动项目按节奏交付\n1. 学历：本科及以上学历，2027应届毕业生\n2. 专业：不限专业，计算机、心理学、数学、设计相关专业优先\n3. 能力要求：\n  - 逻辑清晰，具备较强的分析问题和解决问题的能力\n  - 良好的沟通协调能力和跨部门协作能力\n  - 具备数据敏感度，熟练使用Excel、SQL等数据分析工具者优先\n  - 有用户同理心，善于从用户视角思考问题\n4. 加分项：\n  - 有互联网产品实习经验者优先\n  - 有独立项目经历或产品作品者优先\n  - 熟悉AI/大模型相关应用者优先\n",
         "raw": {
-          "identifier": "096f99671c95aa4f353fbab3",
+          "identifier": "f3a48e2cabc579fd7a963565",
           "platform": "official_board",
           "batch_text": ""
         }
@@ -1532,6 +1540,20 @@
         "jd_text": "1、负责收集并整理小米个人核心设备的互联需求，能独立完成需求文档；\n2、能够发现所负责模块体验问题并快速给出解决方案去优化；\n3、能够独立跟进项目的各个环节，从功能设计、研发测试一直到项目上线和上线总结；\n4、产品日常维护和功能改进。\n1、具有极佳的沟通能力、逻辑能力和产品设计能力，对数据敏感，具备较强分析加工能力；\n2、了解产品实施过程，包括市场分析、需求分析、产品功能设计、业务流程设计、界面设计、用户研究和可用性测试等；\n3、熟悉PRD文档编写，能使用产品设计类软件；\n4、较强的用户需求判断、引导、控制能力，有很好的合作能力,善于合作协调沟通；\n5、有大厂实习经验的优先考虑。\n",
         "raw": {
           "identifier": "edcb42a8308433d253eebf84",
+          "platform": "official_board",
+          "batch_text": ""
+        }
+      },
+      {
+        "company_name": "小米",
+        "title": "产品经理-驾驶安全方向",
+        "location": "",
+        "publish_time": "",
+        "deadline": "",
+        "official_url": "https://xiaomi.jobs.f.mioffice.cn/campus/position/7670918646432975113/detail",
+        "jd_text": "1. 负责汽车驾驶安全相关一个或多个方向的产品规划及落地；\n2. 负责汽车驾驶安全相关领域的行业、用户和竞品调研，深度挖掘用户需求并转化为可落地的产品解决方案；\n3. 负责协同智驾、座舱等相关产研团队，实现安全产品方案落地并为效果结果持续迭代优化；\n4. 负责持续提升用户驾驶安全体验，提升用户驾驶安全感知，追求极致，做最酷的产品；\n5. 负责跟进对应方向的用户驾驶安全问题，并推进解决、缓解问题。\n1. 硕士及以上学历， 极致追求提升用户产品体验；\n2. 具备较强的团队协同能力以及较强的表达沟通逻辑；\n3. 学习能力强，能够通过积极主动的学习快速适应岗位要求；\n4. 热爱驾驶且有实际驾驶经验和能力，汽车工程、计算机相关专业或工作经验者优先。\n",
+        "raw": {
+          "identifier": "096f99671c95aa4f353fbab3",
           "platform": "official_board",
           "batch_text": ""
         }
@@ -1678,20 +1700,6 @@
       },
       {
         "company_name": "小米",
-        "title": "产品操盘专员-local",
-        "location": "",
-        "publish_time": "",
-        "deadline": "",
-        "official_url": "https://xiaomi.jobs.f.mioffice.cn/campus/position/7694594747994097962/detail",
-        "jd_text": "1.与产品战略规划，通过市场反馈判断市场发展趋势，输出产品需求；\n2.深刻理解线上线下渠道模型；\n3.负责产品生命周期销售运营管理；\n4.针对不同部门输出对应产品销售规划，包括新品规划，政策规划，渠道策略，销售节奏等；5.制定对应销售目标，平衡渠道诉求，管控市场秩序，维持市场平稳；\n6.分析变化原因，生命周期规划，管控产品销售风险。\n\n1.Strategic Product Planning Integration：Collaborate in product roadmap development by analyzing market feedback to identify emerging trends and formulate actionable product requirements.\n2.Omnichannel Framework Expertise：Maintain comprehensive understanding of integrated online-offline distribution models and their operational mechanics.\n3.Lifecycle Sales Operations Leadership：Manage full-cycle sales operation execution from product launch through end-of-life phases.\n4.Departmental Sales Architecture Development：Design tailored commercialization blueprints covering new product introduction (NPI) strategies, compliance policies, channel allocation matrices, and sales velocity optimization.\n5.Market Stewardship\n• Establish SMART sales objectives\n• Mediate channel partner expectations\n• Enforce channel discipline protocols\n• Monitor market health indicators\n6.Predictive Risk Management：Conduct root-cause analysis of market variances, develop lifecycle contingency plans, and implement preventive sales risk governance measures.\n1.本科及以上学历；\n2.认真目标感强，有耐力，较强的学习能力和自驱力；\n3.具备能力、逻辑思维、系统性思维；擅长处理沟通协调工作，跨部门协作。\n1.Bachelor's degree or equivalent higher education qualification required.\n2.Results-driven mindset with sustained perseverance, demonstrated learning agility, and intrinsic motivation for continuous improvement.\n3. Structured logical reasoning and systems thinking capabilities；Effective cross-functional collaboration skills with proven ability to coordinate multi-stakeholder initiatives\n",
-        "raw": {
-          "identifier": "996b7d155e5f5f0bbf643f1c",
-          "platform": "official_board",
-          "batch_text": ""
-        }
-      },
-      {
-        "company_name": "小米",
         "title": "音频产品经理-汽车",
         "location": "",
         "publish_time": "",
@@ -1700,6 +1708,20 @@
         "jd_text": "- 负责座舱音频相关产品规划与落地，包括音频仲裁、标定、多音区体验等，保障用户体验稳居行业前列；\n- 负责小米汽车音效设计，符合国内、海外审美；\n- 对标行业竞品迭代产品方案，结合AI，挖掘座舱音频创新场景，持续优化产品竞争力。\n- 大学本科及以上学历，音乐专业\n- 具备较强的学习能力，结果导向、执行力突出，具备创业心态与项目攻坚落地能力；\n- 重视音频体验与声学审美，有系统音频落地经验优先。\n",
         "raw": {
           "identifier": "64da6ae52f0a17026e3e0fa3",
+          "platform": "official_board",
+          "batch_text": ""
+        }
+      },
+      {
+        "company_name": "小米",
+        "title": "产品操盘专员-local",
+        "location": "",
+        "publish_time": "",
+        "deadline": "",
+        "official_url": "https://xiaomi.jobs.f.mioffice.cn/campus/position/7694594747994097962/detail",
+        "jd_text": "1.与产品战略规划，通过市场反馈判断市场发展趋势，输出产品需求；\n2.深刻理解线上线下渠道模型；\n3.负责产品生命周期销售运营管理；\n4.针对不同部门输出对应产品销售规划，包括新品规划，政策规划，渠道策略，销售节奏等；5.制定对应销售目标，平衡渠道诉求，管控市场秩序，维持市场平稳；\n6.分析变化原因，生命周期规划，管控产品销售风险。\n\n1.Strategic Product Planning Integration：Collaborate in product roadmap development by analyzing market feedback to identify emerging trends and formulate actionable product requirements.\n2.Omnichannel Framework Expertise：Maintain comprehensive understanding of integrated online-offline distribution models and their operational mechanics.\n3.Lifecycle Sales Operations Leadership：Manage full-cycle sales operation execution from product launch through end-of-life phases.\n4.Departmental Sales Architecture Development：Design tailored commercialization blueprints covering new product introduction (NPI) strategies, compliance policies, channel allocation matrices, and sales velocity optimization.\n5.Market Stewardship\n• Establish SMART sales objectives\n• Mediate channel partner expectations\n• Enforce channel discipline protocols\n• Monitor market health indicators\n6.Predictive Risk Management：Conduct root-cause analysis of market variances, develop lifecycle contingency plans, and implement preventive sales risk governance measures.\n1.本科及以上学历；\n2.认真目标感强，有耐力，较强的学习能力和自驱力；\n3.具备能力、逻辑思维、系统性思维；擅长处理沟通协调工作，跨部门协作。\n1.Bachelor's degree or equivalent higher education qualification required.\n2.Results-driven mindset with sustained perseverance, demonstrated learning agility, and intrinsic motivation for continuous improvement.\n3. Structured logical reasoning and systems thinking capabilities；Effective cross-functional collaboration skills with proven ability to coordinate multi-stakeholder initiatives\n",
+        "raw": {
+          "identifier": "996b7d155e5f5f0bbf643f1c",
           "platform": "official_board",
           "batch_text": ""
         }
@@ -1790,34 +1812,6 @@
       },
       {
         "company_name": "小米",
-        "title": "产品操盘专员-手机-法语",
-        "location": "",
-        "publish_time": "",
-        "deadline": "",
-        "official_url": "https://xiaomi.jobs.f.mioffice.cn/campus/position/7670884568408557851/detail",
-        "jd_text": "1.与产品战略规划，通过市场反馈判断市场发展趋势，输出产品需求；\n2.深刻理解线上线下渠道模型；\n3.负责产品生命周期销售运营管理；\n4.针对不同部门输出对应产品销售规划，包括新品规划，政策规划，渠道策略，销售节奏等；5.制定对应销售目标，平衡渠道诉求，管控市场秩序，维持市场平稳；\n6.分析变化原因，生命周期规划，管控产品销售风险。\n\n1.Strategic Product Planning Integration：Collaborate in product roadmap development by analyzing market feedback to identify emerging trends and formulate actionable product requirements.\n2.Omnichannel Framework Expertise：Maintain comprehensive understanding of integrated online-offline distribution models and their operational mechanics.\n3.Lifecycle Sales Operations Leadership：Manage full-cycle sales operation execution from product launch through end-of-life phases.\n4.Departmental Sales Architecture Development：Design tailored commercialization blueprints covering new product introduction (NPI) strategies, compliance policies, channel allocation matrices, and sales velocity optimization.\n5.Market Stewardship\n• Establish SMART sales objectives\n• Mediate channel partner expectations\n• Enforce channel discipline protocols\n• Monitor market health indicators\n6.Predictive Risk Management：Conduct root-cause analysis of market variances, develop lifecycle contingency plans, and implement preventive sales risk governance measures.,1、负责产品海外市场操盘，参与产品规划立项、上市到退市整个产品生命周期管理；\n2、制定产品上市的整体策略，包括市场洞察、竞争分析、渠道调研、价格制定、品牌营销、产品生命周期内销售政策的制定和调整，对产品经营结果负责；\n3、商业项目过程管理，拉通产品研发、市场、销售、服务、交付，对产品在市场上的品牌塑造和商业成功负责，主动识别风险并解决问题；\n4、跟进区域经营，协助指导地区部GTM方案的制定和落地，协调不同的职能部门，解决地区部的问题，满足地区部的需求。  \n1.本科及以上学历；\n2.认真目标感强，有耐力，较强的学习能力和自驱力；\n3.具备能力、逻辑思维、系统性思维；擅长处理沟通协调工作，跨部门协作。\n4、英语可作为工作語言。\n1.Bachelor's degree or equivalent higher education qualification required.\n2.Results-driven mindset with sustained perseverance, demonstrated learning agility, and intrinsic motivation for continuous improvement.\n3. Structured logical reasoning and systems thinking capabilities；Effective cross-functional collaboration skills with proven ability to coordinate multi-stakeholder initiatives\n4.Business-fluent English communication skills (written & verbal).,1、本科及以上学历，计算机、统计、数学以及商务管理等相关专业优先； \n2、有电子通讯相关行业实习经历，手机行业优先； \n3、英语听说读写优秀，英语可以作为工作语言使用， 如会小语种加分；\n4、学习能力强，思路清晰，数据敏感度高，适应快节奏、高效率工作，良好的沟通能力和组织能力。\n",
-        "raw": {
-          "identifier": "78c7daf84660915eeec6f724",
-          "platform": "official_board",
-          "batch_text": ""
-        }
-      },
-      {
-        "company_name": "小米",
-        "title": "产品操盘专员-AIoT-俄语-外派",
-        "location": "",
-        "publish_time": "",
-        "deadline": "",
-        "official_url": "https://xiaomi.jobs.f.mioffice.cn/campus/position/7670884403308054830/detail",
-        "jd_text": "1、负责产品海外市场操盘，参与产品规划立项、上市到退市整个产品生命周期管理；\n2、制定产品上市的整体策略，包括市场洞察、竞争分析、渠道调研、价格制定、品牌营销、产品生命周期内销售政策的制定和调整，对产品经营结果负责；\n3、商业项目过程管理，拉通产品研发、市场、销售、服务、交付，对产品在市场上的品牌塑造和商业成功负责，主动识别风险并解决问题；\n4、跟进区域经营，协助指导地区部GTM方案的制定和落地，协调不同的职能部门，解决地区部的问题，满足地区部的需求。  \n1、本科及以上学历，计算机、统计、数学以及商务管理等相关专业优先； \n2、有电子通讯相关行业实习经历，手机行业优先； \n3、英语听说读写优秀，英语可以作为工作语言使用， 如会俄语加分；\n4、学习能力强，思路清晰，数据敏感度高，适应快节奏、高效率工作，良好的沟通能力和组织能力。\n",
-        "raw": {
-          "identifier": "f451a73bcab2803b6a97c000",
-          "platform": "official_board",
-          "batch_text": ""
-        }
-      },
-      {
-        "company_name": "小米",
         "title": "数据产品经理-汽车",
         "location": "",
         "publish_time": "",
@@ -1902,6 +1896,20 @@
       },
       {
         "company_name": "小米",
+        "title": "产品操盘专员-AIoT-俄语-外派",
+        "location": "",
+        "publish_time": "",
+        "deadline": "",
+        "official_url": "https://xiaomi.jobs.f.mioffice.cn/campus/position/7670884403308054830/detail",
+        "jd_text": "1、负责产品海外市场操盘，参与产品规划立项、上市到退市整个产品生命周期管理；\n2、制定产品上市的整体策略，包括市场洞察、竞争分析、渠道调研、价格制定、品牌营销、产品生命周期内销售政策的制定和调整，对产品经营结果负责；\n3、商业项目过程管理，拉通产品研发、市场、销售、服务、交付，对产品在市场上的品牌塑造和商业成功负责，主动识别风险并解决问题；\n4、跟进区域经营，协助指导地区部GTM方案的制定和落地，协调不同的职能部门，解决地区部的问题，满足地区部的需求。  \n1、本科及以上学历，计算机、统计、数学以及商务管理等相关专业优先； \n2、有电子通讯相关行业实习经历，手机行业优先； \n3、英语听说读写优秀，英语可以作为工作语言使用， 如会俄语加分；\n4、学习能力强，思路清晰，数据敏感度高，适应快节奏、高效率工作，良好的沟通能力和组织能力。\n",
+        "raw": {
+          "identifier": "f451a73bcab2803b6a97c000",
+          "platform": "official_board",
+          "batch_text": ""
+        }
+      },
+      {
+        "company_name": "小米",
         "title": "产品操盘专员-手机-阿拉伯语",
         "location": "",
         "publish_time": "",
@@ -1958,14 +1966,14 @@
       },
       {
         "company_name": "小米",
-        "title": "产品操盘专员-AIoT-意大利语-外派",
+        "title": "产品操盘专员-AIoT-波兰语-外派",
         "location": "",
         "publish_time": "",
         "deadline": "",
-        "official_url": "https://xiaomi.jobs.f.mioffice.cn/campus/position/7670884372401637641/detail",
-        "jd_text": "1、负责产品海外市场操盘，参与产品规划立项、上市到退市整个产品生命周期管理；\n2、制定产品上市的整体策略，包括市场洞察、竞争分析、渠道调研、价格制定、品牌营销、产品生命周期内销售政策的制定和调整，对产品经营结果负责；\n3、商业项目过程管理，拉通产品研发、市场、销售、服务、交付，对产品在市场上的品牌塑造和商业成功负责，主动识别风险并解决问题；\n4、跟进区域经营，协助指导地区部GTM方案的制定和落地，协调不同的职能部门，解决地区部的问题，满足地区部的需求。  \n1、本科及以上学历，计算机、统计、数学以及商务管理等相关专业优先； \n2、有电子通讯相关行业实习经历，手机行业优先； \n3、英语听说读写优秀，英语可以作为工作语言使用， 如会意大利语加分；\n4、学习能力强，思路清晰，数据敏感度高，适应快节奏、高效率工作，良好的沟通能力和组织能力。\n",
+        "official_url": "https://xiaomi.jobs.f.mioffice.cn/campus/position/7670884718744766770/detail",
+        "jd_text": "1.与产品战略规划，通过市场反馈判断市场发展趋势，输出产品需求；\n2.深刻理解线上线下渠道模型；\n3.负责产品生命周期销售运营管理；\n4.针对不同部门输出对应产品销售规划，包括新品规划，政策规划，渠道策略，销售节奏等；5.制定对应销售目标，平衡渠道诉求，管控市场秩序，维持市场平稳；\n6.分析变化原因，生命周期规划，管控产品销售风险。\n\n1.Strategic Product Planning Integration：Collaborate in product roadmap development by analyzing market feedback to identify emerging trends and formulate actionable product requirements.\n2.Omnichannel Framework Expertise：Maintain comprehensive understanding of integrated online-offline distribution models and their operational mechanics.\n3.Lifecycle Sales Operations Leadership：Manage full-cycle sales operation execution from product launch through end-of-life phases.\n4.Departmental Sales Architecture Development：Design tailored commercialization blueprints covering new product introduction (NPI) strategies, compliance policies, channel allocation matrices, and sales velocity optimization.\n5.Market Stewardship\n• Establish SMART sales objectives\n• Mediate channel partner expectations\n• Enforce channel discipline protocols\n• Monitor market health indicators\n6.Predictive Risk Management：Conduct root-cause analysis of market variances, develop lifecycle contingency plans, and implement preventive sales risk governance measures.,1、负责产品海外市场操盘，参与产品规划立项、上市到退市整个产品生命周期管理；\n2、制定产品上市的整体策略，包括市场洞察、竞争分析、渠道调研、价格制定、品牌营销、产品生命周期内销售政策的制定和调整，对产品经营结果负责；\n3、商业项目过程管理，拉通产品研发、市场、销售、服务、交付，对产品在市场上的品牌塑造和商业成功负责，主动识别风险并解决问题；\n4、跟进区域经营，协助指导地区部GTM方案的制定和落地，协调不同的职能部门，解决地区部的问题，满足地区部的需求。  \n1.本科及以上学历；\n2.认真目标感强，有耐力，较强的学习能力和自驱力；\n3.具备能力、逻辑思维、系统性思维；擅长处理沟通协调工作，跨部门协作。\n4、英语可作为工作語言。\n1.Bachelor's degree or equivalent higher education qualification required.\n2.Results-driven mindset with sustained perseverance, demonstrated learning agility, and intrinsic motivation for continuous improvement.\n3. Structured logical reasoning and systems thinking capabilities；Effective cross-functional collaboration skills with proven ability to coordinate multi-stakeholder initiatives\n4.Business-fluent English communication skills (written & verbal).,1、本科及以上学历，计算机、统计、数学以及商务管理等相关专业优先； \n2、有电子通讯相关行业实习经历，手机行业优先； \n3、英语听说读写优秀，英语可以作为工作语言使用， 如会小语种加分；\n4、学习能力强，思路清晰，数据敏感度高，适应快节奏、高效率工作，良好的沟通能力和组织能力。\n",
         "raw": {
-          "identifier": "1ec8d1cd18dd5e1b7dcffdbc",
+          "identifier": "976dc89ccd612350026e9ba6",
           "platform": "official_board",
           "batch_text": ""
         }
@@ -1986,28 +1994,14 @@
       },
       {
         "company_name": "小米",
-        "title": "产品操盘专员-AIoT-波兰语-外派",
+        "title": "产品操盘专员-AIoT-意大利语-外派",
         "location": "",
         "publish_time": "",
         "deadline": "",
-        "official_url": "https://xiaomi.jobs.f.mioffice.cn/campus/position/7670884718744766770/detail",
-        "jd_text": "1.与产品战略规划，通过市场反馈判断市场发展趋势，输出产品需求；\n2.深刻理解线上线下渠道模型；\n3.负责产品生命周期销售运营管理；\n4.针对不同部门输出对应产品销售规划，包括新品规划，政策规划，渠道策略，销售节奏等；5.制定对应销售目标，平衡渠道诉求，管控市场秩序，维持市场平稳；\n6.分析变化原因，生命周期规划，管控产品销售风险。\n\n1.Strategic Product Planning Integration：Collaborate in product roadmap development by analyzing market feedback to identify emerging trends and formulate actionable product requirements.\n2.Omnichannel Framework Expertise：Maintain comprehensive understanding of integrated online-offline distribution models and their operational mechanics.\n3.Lifecycle Sales Operations Leadership：Manage full-cycle sales operation execution from product launch through end-of-life phases.\n4.Departmental Sales Architecture Development：Design tailored commercialization blueprints covering new product introduction (NPI) strategies, compliance policies, channel allocation matrices, and sales velocity optimization.\n5.Market Stewardship\n• Establish SMART sales objectives\n• Mediate channel partner expectations\n• Enforce channel discipline protocols\n• Monitor market health indicators\n6.Predictive Risk Management：Conduct root-cause analysis of market variances, develop lifecycle contingency plans, and implement preventive sales risk governance measures.,1、负责产品海外市场操盘，参与产品规划立项、上市到退市整个产品生命周期管理；\n2、制定产品上市的整体策略，包括市场洞察、竞争分析、渠道调研、价格制定、品牌营销、产品生命周期内销售政策的制定和调整，对产品经营结果负责；\n3、商业项目过程管理，拉通产品研发、市场、销售、服务、交付，对产品在市场上的品牌塑造和商业成功负责，主动识别风险并解决问题；\n4、跟进区域经营，协助指导地区部GTM方案的制定和落地，协调不同的职能部门，解决地区部的问题，满足地区部的需求。  \n1.本科及以上学历；\n2.认真目标感强，有耐力，较强的学习能力和自驱力；\n3.具备能力、逻辑思维、系统性思维；擅长处理沟通协调工作，跨部门协作。\n4、英语可作为工作語言。\n1.Bachelor's degree or equivalent higher education qualification required.\n2.Results-driven mindset with sustained perseverance, demonstrated learning agility, and intrinsic motivation for continuous improvement.\n3. Structured logical reasoning and systems thinking capabilities；Effective cross-functional collaboration skills with proven ability to coordinate multi-stakeholder initiatives\n4.Business-fluent English communication skills (written & verbal).,1、本科及以上学历，计算机、统计、数学以及商务管理等相关专业优先； \n2、有电子通讯相关行业实习经历，手机行业优先； \n3、英语听说读写优秀，英语可以作为工作语言使用， 如会小语种加分；\n4、学习能力强，思路清晰，数据敏感度高，适应快节奏、高效率工作，良好的沟通能力和组织能力。\n",
+        "official_url": "https://xiaomi.jobs.f.mioffice.cn/campus/position/7670884372401637641/detail",
+        "jd_text": "1、负责产品海外市场操盘，参与产品规划立项、上市到退市整个产品生命周期管理；\n2、制定产品上市的整体策略，包括市场洞察、竞争分析、渠道调研、价格制定、品牌营销、产品生命周期内销售政策的制定和调整，对产品经营结果负责；\n3、商业项目过程管理，拉通产品研发、市场、销售、服务、交付，对产品在市场上的品牌塑造和商业成功负责，主动识别风险并解决问题；\n4、跟进区域经营，协助指导地区部GTM方案的制定和落地，协调不同的职能部门，解决地区部的问题，满足地区部的需求。  \n1、本科及以上学历，计算机、统计、数学以及商务管理等相关专业优先； \n2、有电子通讯相关行业实习经历，手机行业优先； \n3、英语听说读写优秀，英语可以作为工作语言使用， 如会意大利语加分；\n4、学习能力强，思路清晰，数据敏感度高，适应快节奏、高效率工作，良好的沟通能力和组织能力。\n",
         "raw": {
-          "identifier": "976dc89ccd612350026e9ba6",
-          "platform": "official_board",
-          "batch_text": ""
-        }
-      },
-      {
-        "company_name": "小米",
-        "title": "产品操盘专员-AIoT-土耳其语-外派",
-        "location": "",
-        "publish_time": "",
-        "deadline": "",
-        "official_url": "https://xiaomi.jobs.f.mioffice.cn/campus/position/7670884938706585894/detail",
-        "jd_text": "1.与产品战略规划，通过市场反馈判断市场发展趋势，输出产品需求；\n2.深刻理解线上线下渠道模型；\n3.负责产品生命周期销售运营管理；\n4.针对不同部门输出对应产品销售规划，包括新品规划，政策规划，渠道策略，销售节奏等；5.制定对应销售目标，平衡渠道诉求，管控市场秩序，维持市场平稳；\n6.分析变化原因，生命周期规划，管控产品销售风险。\n\n1.Strategic Product Planning Integration：Collaborate in product roadmap development by analyzing market feedback to identify emerging trends and formulate actionable product requirements.\n2.Omnichannel Framework Expertise：Maintain comprehensive understanding of integrated online-offline distribution models and their operational mechanics.\n3.Lifecycle Sales Operations Leadership：Manage full-cycle sales operation execution from product launch through end-of-life phases.\n4.Departmental Sales Architecture Development：Design tailored commercialization blueprints covering new product introduction (NPI) strategies, compliance policies, channel allocation matrices, and sales velocity optimization.\n5.Market Stewardship\n• Establish SMART sales objectives\n• Mediate channel partner expectations\n• Enforce channel discipline protocols\n• Monitor market health indicators\n6.Predictive Risk Management：Conduct root-cause analysis of market variances, develop lifecycle contingency plans, and implement preventive sales risk governance measures.,1、负责产品海外市场操盘，参与产品规划立项、上市到退市整个产品生命周期管理；\n2、制定产品上市的整体策略，包括市场洞察、竞争分析、渠道调研、价格制定、品牌营销、产品生命周期内销售政策的制定和调整，对产品经营结果负责；\n3、商业项目过程管理，拉通产品研发、市场、销售、服务、交付，对产品在市场上的品牌塑造和商业成功负责，主动识别风险并解决问题；\n4、跟进区域经营，协助指导地区部GTM方案的制定和落地，协调不同的职能部门，解决地区部的问题，满足地区部的需求。  \n1.本科及以上学历；\n2.认真目标感强，有耐力，较强的学习能力和自驱力；\n3.具备能力、逻辑思维、系统性思维；擅长处理沟通协调工作，跨部门协作。\n4、英语可作为工作語言。\n1.Bachelor's degree or equivalent higher education qualification required.\n2.Results-driven mindset with sustained perseverance, demonstrated learning agility, and intrinsic motivation for continuous improvement.\n3. Structured logical reasoning and systems thinking capabilities；Effective cross-functional collaboration skills with proven ability to coordinate multi-stakeholder initiatives\n4.Business-fluent English communication skills (written & verbal).,1、本科及以上学历，计算机、统计、数学以及商务管理等相关专业优先； \n2、有电子通讯相关行业实习经历，手机行业优先； \n3、英语听说读写优秀，英语可以作为工作语言使用， 如会小语种加分；\n4、学习能力强，思路清晰，数据敏感度高，适应快节奏、高效率工作，良好的沟通能力和组织能力。\n",
-        "raw": {
-          "identifier": "c78a36880ae7665896ee6e18",
+          "identifier": "1ec8d1cd18dd5e1b7dcffdbc",
           "platform": "official_board",
           "batch_text": ""
         }
@@ -2022,6 +2016,20 @@
         "jd_text": "1、负责产品海外市场操盘，参与产品规划立项、上市到退市整个产品生命周期管理；\n2、制定产品上市的整体策略，包括市场洞察、竞争分析、渠道调研、价格制定、品牌营销、产品生命周期内销售政策的制定和调整，对产品经营结果负责；\n3、商业项目过程管理，拉通产品研发、市场、销售、服务、交付，对产品在市场上的品牌塑造和商业成功负责，主动识别风险并解决问题；\n4、跟进区域经营，协助指导地区部GTM方案的制定和落地，协调不同的职能部门，解决地区部的问题，满足地区部的需求。  \n1、本科及以上学历，计算机、统计、数学以及商务管理等相关专业优先； \n2、有电子通讯相关行业实习经历，手机行业优先； \n3、英语听说读写优秀，英语可以作为工作语言使用， 如会阿拉伯语加分；\n4、学习能力强，思路清晰，数据敏感度高，适应快节奏、高效率工作，良好的沟通能力和组织能力。\n",
         "raw": {
           "identifier": "d3a247cbfa6c9063effea631",
+          "platform": "official_board",
+          "batch_text": ""
+        }
+      },
+      {
+        "company_name": "小米",
+        "title": "产品操盘专员-AIoT-土耳其语-外派",
+        "location": "",
+        "publish_time": "",
+        "deadline": "",
+        "official_url": "https://xiaomi.jobs.f.mioffice.cn/campus/position/7670884938706585894/detail",
+        "jd_text": "1.与产品战略规划，通过市场反馈判断市场发展趋势，输出产品需求；\n2.深刻理解线上线下渠道模型；\n3.负责产品生命周期销售运营管理；\n4.针对不同部门输出对应产品销售规划，包括新品规划，政策规划，渠道策略，销售节奏等；5.制定对应销售目标，平衡渠道诉求，管控市场秩序，维持市场平稳；\n6.分析变化原因，生命周期规划，管控产品销售风险。\n\n1.Strategic Product Planning Integration：Collaborate in product roadmap development by analyzing market feedback to identify emerging trends and formulate actionable product requirements.\n2.Omnichannel Framework Expertise：Maintain comprehensive understanding of integrated online-offline distribution models and their operational mechanics.\n3.Lifecycle Sales Operations Leadership：Manage full-cycle sales operation execution from product launch through end-of-life phases.\n4.Departmental Sales Architecture Development：Design tailored commercialization blueprints covering new product introduction (NPI) strategies, compliance policies, channel allocation matrices, and sales velocity optimization.\n5.Market Stewardship\n• Establish SMART sales objectives\n• Mediate channel partner expectations\n• Enforce channel discipline protocols\n• Monitor market health indicators\n6.Predictive Risk Management：Conduct root-cause analysis of market variances, develop lifecycle contingency plans, and implement preventive sales risk governance measures.,1、负责产品海外市场操盘，参与产品规划立项、上市到退市整个产品生命周期管理；\n2、制定产品上市的整体策略，包括市场洞察、竞争分析、渠道调研、价格制定、品牌营销、产品生命周期内销售政策的制定和调整，对产品经营结果负责；\n3、商业项目过程管理，拉通产品研发、市场、销售、服务、交付，对产品在市场上的品牌塑造和商业成功负责，主动识别风险并解决问题；\n4、跟进区域经营，协助指导地区部GTM方案的制定和落地，协调不同的职能部门，解决地区部的问题，满足地区部的需求。  \n1.本科及以上学历；\n2.认真目标感强，有耐力，较强的学习能力和自驱力；\n3.具备能力、逻辑思维、系统性思维；擅长处理沟通协调工作，跨部门协作。\n4、英语可作为工作語言。\n1.Bachelor's degree or equivalent higher education qualification required.\n2.Results-driven mindset with sustained perseverance, demonstrated learning agility, and intrinsic motivation for continuous improvement.\n3. Structured logical reasoning and systems thinking capabilities；Effective cross-functional collaboration skills with proven ability to coordinate multi-stakeholder initiatives\n4.Business-fluent English communication skills (written & verbal).,1、本科及以上学历，计算机、统计、数学以及商务管理等相关专业优先； \n2、有电子通讯相关行业实习经历，手机行业优先； \n3、英语听说读写优秀，英语可以作为工作语言使用， 如会小语种加分；\n4、学习能力强，思路清晰，数据敏感度高，适应快节奏、高效率工作，良好的沟通能力和组织能力。\n",
+        "raw": {
+          "identifier": "c78a36880ae7665896ee6e18",
           "platform": "official_board",
           "batch_text": ""
         }
@@ -2123,83 +2131,34 @@
           "platform": "official_board",
           "batch_text": ""
         }
+      },
+      {
+        "company_name": "小米",
+        "title": "产品操盘专员-手机-法语",
+        "location": "",
+        "publish_time": "",
+        "deadline": "",
+        "official_url": "https://xiaomi.jobs.f.mioffice.cn/campus/position/7670884568408557851/detail",
+        "jd_text": "1.与产品战略规划，通过市场反馈判断市场发展趋势，输出产品需求；\n2.深刻理解线上线下渠道模型；\n3.负责产品生命周期销售运营管理；\n4.针对不同部门输出对应产品销售规划，包括新品规划，政策规划，渠道策略，销售节奏等；5.制定对应销售目标，平衡渠道诉求，管控市场秩序，维持市场平稳；\n6.分析变化原因，生命周期规划，管控产品销售风险。\n\n1.Strategic Product Planning Integration：Collaborate in product roadmap development by analyzing market feedback to identify emerging trends and formulate actionable product requirements.\n2.Omnichannel Framework Expertise：Maintain comprehensive understanding of integrated online-offline distribution models and their operational mechanics.\n3.Lifecycle Sales Operations Leadership：Manage full-cycle sales operation execution from product launch through end-of-life phases.\n4.Departmental Sales Architecture Development：Design tailored commercialization blueprints covering new product introduction (NPI) strategies, compliance policies, channel allocation matrices, and sales velocity optimization.\n5.Market Stewardship\n• Establish SMART sales objectives\n• Mediate channel partner expectations\n• Enforce channel discipline protocols\n• Monitor market health indicators\n6.Predictive Risk Management：Conduct root-cause analysis of market variances, develop lifecycle contingency plans, and implement preventive sales risk governance measures.,1、负责产品海外市场操盘，参与产品规划立项、上市到退市整个产品生命周期管理；\n2、制定产品上市的整体策略，包括市场洞察、竞争分析、渠道调研、价格制定、品牌营销、产品生命周期内销售政策的制定和调整，对产品经营结果负责；\n3、商业项目过程管理，拉通产品研发、市场、销售、服务、交付，对产品在市场上的品牌塑造和商业成功负责，主动识别风险并解决问题；\n4、跟进区域经营，协助指导地区部GTM方案的制定和落地，协调不同的职能部门，解决地区部的问题，满足地区部的需求。  \n1.本科及以上学历；\n2.认真目标感强，有耐力，较强的学习能力和自驱力；\n3.具备能力、逻辑思维、系统性思维；擅长处理沟通协调工作，跨部门协作。\n4、英语可作为工作語言。\n1.Bachelor's degree or equivalent higher education qualification required.\n2.Results-driven mindset with sustained perseverance, demonstrated learning agility, and intrinsic motivation for continuous improvement.\n3. Structured logical reasoning and systems thinking capabilities；Effective cross-functional collaboration skills with proven ability to coordinate multi-stakeholder initiatives\n4.Business-fluent English communication skills (written & verbal).,1、本科及以上学历，计算机、统计、数学以及商务管理等相关专业优先； \n2、有电子通讯相关行业实习经历，手机行业优先； \n3、英语听说读写优秀，英语可以作为工作语言使用， 如会小语种加分；\n4、学习能力强，思路清晰，数据敏感度高，适应快节奏、高效率工作，良好的沟通能力和组织能力。\n",
+        "raw": {
+          "identifier": "78c7daf84660915eeec6f724",
+          "platform": "official_board",
+          "batch_text": ""
+        }
       }
     ],
     "pages_read": 1,
-    "listings_seen": 348,
+    "listings_seen": 354,
     "notes": [],
     "explicit_empty": false,
     "urls_read": [
       "https://xiaomi.jobs.f.mioffice.cn/campus"
     ]
   },
-  "watch-sheet-108": {
-    "ok": true,
-    "company": "去哪儿",
-    "jobs": [],
-    "pages_read": 2,
-    "listings_seen": 0,
-    "notes": [],
-    "explicit_empty": true,
-    "urls_read": [
-      "https://hf7l9aiqzx.jobs.feishu.cn/704852",
-      "https://hf7l9aiqzx.jobs.feishu.cn/704852/position/list"
-    ]
-  },
-  "watch-sheet-113": {
-    "ok": true,
-    "company": "度小满",
-    "jobs": [],
-    "pages_read": 2,
-    "listings_seen": 4,
-    "notes": [],
-    "explicit_empty": true,
-    "urls_read": [
-      "https://talent.duxiaoman.com/index",
-      "https://talent.duxiaoman.com/index/position/list"
-    ]
-  },
-  "watch-sheet-111": {
-    "ok": true,
-    "company": "哈啰",
-    "jobs": [
-      {
-        "company_name": "哈啰",
-        "title": "【英才2027】交易产品经理-顺风车/打车(J21741)",
-        "location": "",
-        "publish_time": "",
-        "deadline": "",
-        "official_url": "https://hellobike.zhiye.com/campus/detail?jobAdId=d79fdf1e-bb5d-4234-b75b-623c7c0d8996",
-        "jd_text": "首页\n社会招聘\n校园招聘\n实习生招聘\n登录/注册\n【英才2027】交易产品经理-顺风车/打车(J21741)\n校园招聘\n全职\n上海市\n2026-09-15 发布\n工作职责\n1. 负责哈啰顺风车车主端产品的日常需求跟进，持续优化产品功能和车主使用体验；\n2. 参与用户需求分析、产品方案设计、PRD撰写及原型制作，协同研发、设计、测试等团队推动产品上线；\n3. 负责产品数据埋点需求的梳理与跟进，通过数据分析和用户反馈发现问题，推动产品优化迭代；\n4. 关注出行行业及用户需求变化，协助开展用户调研、竞品分析和产品效果复盘。\n任职资格\n1. 2027届应届毕业生，理工科、心理学等相关专业优先；\n2. 具备基础的产品思维和良好的逻辑分析能力，能够理解并梳理用户需求；\n3. 熟悉常用产品工具，能够撰写PRD并制作产品原型；\n4. 具备良好的沟通协作能力、学习能力和执行力，能够主动推动问题解决；\n5. 对互联网产品和出行行业有兴趣，有产品、用户研究或数据分析相关实习经历者优先。\n立即投递\n收藏\n哈啰招聘公众号\n©2027 上海哈啰普惠科技有限公司京ICP备05051632号-16京公网安备 11010802032024号|隐私政策Powered by Beisen",
-        "raw": {
-          "identifier": "99c9ff0df22fe471f0568c0b",
-          "platform": "official_board",
-          "batch_text": ""
-        }
-      },
-      {
-        "company_name": "哈啰",
-        "title": "【英才2027】用增产品经理-用户平台(J21658)",
-        "location": "",
-        "publish_time": "",
-        "deadline": "",
-        "official_url": "https://hellobike.zhiye.com/campus/detail?jobAdId=8ec31765-f9bf-4d80-9532-987e4ff965a4",
-        "jd_text": "首页\n社会招聘\n校园招聘\n实习生招聘\n登录/注册\n【英才2027】用增产品经理-用户平台(J21658)\n校园招聘\n全职\n上海市\n2026-08-20 发布\n工作职责\n岗位简介\n我们正在寻找对内容社区与轻社交产品充满热情的用户增长产品经理。你将围绕用户“获取—激活—留存—促活—召回”的全生命周期，参与内容分发、用户互动、关系沉淀及社区生态等核心场景的产品设计与迭代。\n如果你既关注用户体验，也愿意用数据验证增长机会，并希望长期深耕内容、社交和增长产品方向，欢迎加入我们。\n\n工作职责\n1. 参与内容社区及轻社交核心模块迭代，优化内容分发、互动玩法、关注关系、轻量社群等场景的用户体验。\n2. 围绕用户全生命周期设计增长策略与产品玩法，持续提升拉新、激活、留存、促活及召回效果。\n3. 基于用户、内容及渠道数据开展分析复盘，识别增长瓶颈，提出并推动产品优化方案落地。\n4. 参与 A/B 测试方案设计、效果评估与经验沉淀，持续优化 DAU、留存率、互动率等核心指标。\n5. 协同研发、设计、运营等团队完成需求梳理、PRD 输出、项目推进、上线验收与效果复盘。\n6. 跟踪内容社区、轻社交及用户增长领域的行业动态与竞品玩法，结合业务特点输出差异化方案。\n7. 参与社区关系与内容生态建设，提升用户归属感、互动意愿及社区活跃度。\n任职资格\n1. 本科及以上学历，2027届应届毕业生；有内容、社交或用户增长相关实习、项目经历者优先。\n2. 热爱内容社区与轻社交产品，深度使用主流内容社交平台，对用户需求、社区氛围和产品体验有独立观察与思考。\n3. 具备基础产品能力，能够完成需求分析、原型设计、PRD 撰写、项目跟进及迭代复盘；了解 A/B 测试及常见增长实验流程。\n4. 有内容产品迭代、社区互动、用户关系链、内容分发或用户增长相关经验者优先；参与过留存、促活、召回或社区生态优化项目更佳。\n5. 逻辑清晰、数据敏感，能够通过数据拆解问题、验证假设并评估策略效果，具备较强的用户洞察和结果导向意识。\n6. 执行力强，善于沟通协作，能够适应快速迭代节奏；主动学习、善于复盘，希望长期深耕用户增长、内容生态或社交产品方向。\n立即投递\n收藏\n哈啰招聘公众号\n©2027 上海哈啰普惠科技有限公司京ICP备05051632号-16京公网安备 11010802032024号|隐私政策Powered by Beisen",
-        "raw": {
-          "identifier": "0371ba1dfd08957c993d62f0",
-          "platform": "official_board",
-          "batch_text": ""
-        }
-      }
-    ],
-    "pages_read": 2,
-    "listings_seen": 6,
-    "notes": [],
-    "explicit_empty": false,
-    "urls_read": [
-      "https://hellobike.zhiye.com",
-      "https://hellobike.zhiye.com/campus/jobs"
-    ]
+  "watch-sheet-062": {
+    "ok": false,
+    "company": "迅雷",
+    "error": "RuntimeError: 未验证到可读职位列表；HTTP 405; HTTP 405"
   },
   "watch-sheet-126": {
     "ok": true,
@@ -2268,6 +2227,61 @@
     "explicit_empty": false,
     "urls_read": [
       "https://www.zhipin.com/campus/pc/job"
+    ]
+  },
+  "watch-sheet-111": {
+    "ok": true,
+    "company": "哈啰",
+    "jobs": [
+      {
+        "company_name": "哈啰",
+        "title": "【英才2027】交易产品经理-顺风车/打车(J21741)",
+        "location": "",
+        "publish_time": "",
+        "deadline": "",
+        "official_url": "https://hellobike.zhiye.com/campus/detail?jobAdId=d79fdf1e-bb5d-4234-b75b-623c7c0d8996",
+        "jd_text": "首页\n社会招聘\n校园招聘\n实习生招聘\n登录/注册\n【英才2027】交易产品经理-顺风车/打车(J21741)\n校园招聘\n全职\n上海市\n2026-09-15 发布\n工作职责\n1. 负责哈啰顺风车车主端产品的日常需求跟进，持续优化产品功能和车主使用体验；\n2. 参与用户需求分析、产品方案设计、PRD撰写及原型制作，协同研发、设计、测试等团队推动产品上线；\n3. 负责产品数据埋点需求的梳理与跟进，通过数据分析和用户反馈发现问题，推动产品优化迭代；\n4. 关注出行行业及用户需求变化，协助开展用户调研、竞品分析和产品效果复盘。\n任职资格\n1. 2027届应届毕业生，理工科、心理学等相关专业优先；\n2. 具备基础的产品思维和良好的逻辑分析能力，能够理解并梳理用户需求；\n3. 熟悉常用产品工具，能够撰写PRD并制作产品原型；\n4. 具备良好的沟通协作能力、学习能力和执行力，能够主动推动问题解决；\n5. 对互联网产品和出行行业有兴趣，有产品、用户研究或数据分析相关实习经历者优先。\n立即投递\n收藏\n哈啰招聘公众号\n©2027 上海哈啰普惠科技有限公司京ICP备05051632号-16京公网安备 11010802032024号|隐私政策Powered by Beisen",
+        "raw": {
+          "identifier": "99c9ff0df22fe471f0568c0b",
+          "platform": "official_board",
+          "batch_text": ""
+        }
+      },
+      {
+        "company_name": "哈啰",
+        "title": "【英才2027】用增产品经理-用户平台(J21658)",
+        "location": "",
+        "publish_time": "",
+        "deadline": "",
+        "official_url": "https://hellobike.zhiye.com/campus/detail?jobAdId=8ec31765-f9bf-4d80-9532-987e4ff965a4",
+        "jd_text": "首页\n社会招聘\n校园招聘\n实习生招聘\n登录/注册\n【英才2027】用增产品经理-用户平台(J21658)\n校园招聘\n全职\n上海市\n2026-08-20 发布\n工作职责\n岗位简介\n我们正在寻找对内容社区与轻社交产品充满热情的用户增长产品经理。你将围绕用户“获取—激活—留存—促活—召回”的全生命周期，参与内容分发、用户互动、关系沉淀及社区生态等核心场景的产品设计与迭代。\n如果你既关注用户体验，也愿意用数据验证增长机会，并希望长期深耕内容、社交和增长产品方向，欢迎加入我们。\n\n工作职责\n1. 参与内容社区及轻社交核心模块迭代，优化内容分发、互动玩法、关注关系、轻量社群等场景的用户体验。\n2. 围绕用户全生命周期设计增长策略与产品玩法，持续提升拉新、激活、留存、促活及召回效果。\n3. 基于用户、内容及渠道数据开展分析复盘，识别增长瓶颈，提出并推动产品优化方案落地。\n4. 参与 A/B 测试方案设计、效果评估与经验沉淀，持续优化 DAU、留存率、互动率等核心指标。\n5. 协同研发、设计、运营等团队完成需求梳理、PRD 输出、项目推进、上线验收与效果复盘。\n6. 跟踪内容社区、轻社交及用户增长领域的行业动态与竞品玩法，结合业务特点输出差异化方案。\n7. 参与社区关系与内容生态建设，提升用户归属感、互动意愿及社区活跃度。\n任职资格\n1. 本科及以上学历，2027届应届毕业生；有内容、社交或用户增长相关实习、项目经历者优先。\n2. 热爱内容社区与轻社交产品，深度使用主流内容社交平台，对用户需求、社区氛围和产品体验有独立观察与思考。\n3. 具备基础产品能力，能够完成需求分析、原型设计、PRD 撰写、项目跟进及迭代复盘；了解 A/B 测试及常见增长实验流程。\n4. 有内容产品迭代、社区互动、用户关系链、内容分发或用户增长相关经验者优先；参与过留存、促活、召回或社区生态优化项目更佳。\n5. 逻辑清晰、数据敏感，能够通过数据拆解问题、验证假设并评估策略效果，具备较强的用户洞察和结果导向意识。\n6. 执行力强，善于沟通协作，能够适应快速迭代节奏；主动学习、善于复盘，希望长期深耕用户增长、内容生态或社交产品方向。\n立即投递\n收藏\n哈啰招聘公众号\n©2027 上海哈啰普惠科技有限公司京ICP备05051632号-16京公网安备 11010802032024号|隐私政策Powered by Beisen",
+        "raw": {
+          "identifier": "0371ba1dfd08957c993d62f0",
+          "platform": "official_board",
+          "batch_text": ""
+        }
+      }
+    ],
+    "pages_read": 2,
+    "listings_seen": 6,
+    "notes": [],
+    "explicit_empty": false,
+    "urls_read": [
+      "https://hellobike.zhiye.com",
+      "https://hellobike.zhiye.com/campus/jobs"
+    ]
+  },
+  "watch-sheet-113": {
+    "ok": true,
+    "company": "度小满",
+    "jobs": [],
+    "pages_read": 2,
+    "listings_seen": 4,
+    "notes": [],
+    "explicit_empty": true,
+    "urls_read": [
+      "https://talent.duxiaoman.com/index",
+      "https://talent.duxiaoman.com/index/position/list"
     ]
   },
   "watch-sheet-131": {
@@ -2351,7 +2365,7 @@
       }
     ],
     "pages_read": 1,
-    "listings_seen": 51,
+    "listings_seen": 52,
     "notes": [],
     "explicit_empty": false,
     "urls_read": [
@@ -2556,6 +2570,66 @@
     "company": "商米集团",
     "error": "RuntimeError: 未验证到可读职位列表；HTTP 405"
   },
+  "watch-sheet-138": {
+    "ok": true,
+    "company": "收钱吧",
+    "jobs": [
+      {
+        "company_name": "收钱吧",
+        "title": "产品运营（营销方向）(J11411)",
+        "location": "",
+        "publish_time": "",
+        "deadline": "",
+        "official_url": "https://shouqianba.zhiye.com/social/detail?jobAdId=59b92795-9508-4be7-993d-341da6d86aa8",
+        "jd_text": "首页\n关于我们\n登录/注册\n产品运营（营销方向）(J11411)\n社会招聘\n全职\n上海市\n2026-06-05 发布\n工作职责\n1. 负责产品核心价值的提炼与营销包装，将产品功能转化为有传播力的内容，包括行业方案、宣传材料、产品故事、客户案例等。\n2. 围绕产品定位与核心卖点制定内容传播策略，通过多渠道触达目标用户群体，提升产品的市场认知度与行业影响力。\n3. 参与产品推广与用户增长策略制定，通过内容驱动用户拉新、激活与留存，追踪转化效果并持续优化。\n4. 配合生态合作伙伴与渠道侧的内容需求，提供高质量的营销素材与联合活动内容支撑。\n5. 追踪内容触达率、转化效果、用户参与度等核心指标，持续迭代内容策略与传播方式。\n6. 收集反馈与需求，通过ai技能赋能销售话术升级与广泛使用。组织产品宣讲与行业解决方案输出，提升产品销售力与价值感知。\n任职资格\n1. 本科及以上学历，市场营销、传媒、广告学、电子商务等相关专业优先，知名院校背景优先。\n2. 1-2年产品运营、内容运营或营销相关工作经验，有可量化的运营项目产出。\n3. 具备出色的内容输出能力和创造力，能够将产品功能包装为用户听得懂、愿意传播的内容。\n4. 熟练掌握AI应用工具，有主动学习和应用AI的实践经验者优先。\n5. 对餐饮/SaaS行业有基础认知和独立观点者优先。\n6. 思维逻辑清晰，表达沟通能力强，具备超出年限的成熟度和责任心。\n立即投递\n收藏\n©2027 收钱吧招聘京ICP备05051632号-16京公网安备 11010802032024号|隐私政策Powered by Beisen",
+        "raw": {
+          "identifier": "bf168a89498b74a6785a349a",
+          "platform": "official_board",
+          "batch_text": ""
+        }
+      },
+      {
+        "company_name": "收钱吧",
+        "title": "【27届校招】产品经理(J11445)",
+        "location": "",
+        "publish_time": "",
+        "deadline": "",
+        "official_url": "https://shouqianba.zhiye.com/campus/detail?jobAdId=4f63abaa-0612-49d4-9d61-7e9534902aa9",
+        "jd_text": "首页\n关于我们\n登录/注册\n\n25届校招的岗位投递顺序真的重要吗？！\n\n您可同时投递三个岗位，依次为：第一志愿、第二志愿及第三志愿。请务必注意，岗位投递的顺序极为关键！！您的简历只有在第一志愿岗位的招聘流程完全结束后，才会进入第二志愿的招聘流程。因此，在选择岗位志愿顺序时，请务必深思熟虑，谨慎决定。\n\n【27届校招】产品经理(J11445)\n15K-25K 元/月\n校园招聘\n全职\n上海市\n产品\n工作职责\n1. 负责收钱吧核心产品（支付、经营工具、商家服务等）的需求调研与分析，深入理解小微商家场景与痛点；\n2. 参与产品规划与设计，输出需求文档、原型方案，推动产品落地；\n3. 与研发、设计、运营、销售等团队协作，跟进产品开发全流程，保障按时高质量上线；\n4. 跟踪上线后数据表现与用户反馈，持续迭代优化产品体验；\n5. 关注行业动态与竞品，输出有价值的分析洞察。\n任职资格\n1. 2027 届本科及以上学历，专业不限，理工科、经管类、设计类背景均可；\n2. 对产品经理岗位有真实热情，有产品实习、项目实践、创业经历者优先；\n3. 逻辑清晰，具备较强的用户同理心与需求洞察能力；\n4. 自驱力强，乐于沟通协作，能推动事情发生；\n5. 对商业、对「线下实体生意」有好奇心者加分 —— 我们服务的对象可能就在你家楼下。\n\n【加分项】\n1. 有完整的项目 / 产品作品（可附作品集或链接）\n2. 熟悉 AI 工具并有自己的应用心得\n3. 数据分析能力（SQL/Excel 等）\n\n【你将获得】：\n1. 真实的业务战场：直接参与千万级用户产品，不做虚拟项目\n2. 一对一带教：资深产品导师带教，快速完成从校园到职场的转身\n3. 有竞争力的薪酬福利：实习补贴、转正薪资、五险一金、年度体检等\n立即投递\n收藏\n©2027 收钱吧招聘京ICP备05051632号-16京公网安备 11010802032024号|隐私政策Powered by Beisen\n隐私政策和Cookies政策\n我们使用cookies以便你在我们网站获得更好的体验，若继续使用该网站，表明你同意我们的《北森隐私政策》\n我知道了",
+        "raw": {
+          "identifier": "fc90b5eb2d7c88cb81df8aba",
+          "platform": "official_board",
+          "batch_text": ""
+        }
+      },
+      {
+        "company_name": "收钱吧",
+        "title": "餐饮SaaS高级产品经理(J11246)",
+        "location": "",
+        "publish_time": "",
+        "deadline": "",
+        "official_url": "https://shouqianba.zhiye.com/social/detail?jobAdId=86e765d2-c534-4f90-b94f-d04d27e4170f",
+        "jd_text": "首页\n关于我们\n登录/注册\n餐饮SaaS高级产品经理(J11246)\n社会招聘\n全职\n上海市\n2026-02-05 发布\n工作职责\n1. 深入调研餐饮行业市场需求、用户痛点及竞争态势，结合公司战略，协助制定餐饮 SaaS 产品的中长期规划与版本迭代计划；\n2. 主导餐饮 SaaS 产品全生命周期管理，包括产品原型设计、功能模块定义、流程优化等，撰写高质量的产品需求文档，协调开发、设计、测试等多部门资源，推动产品高效落地与上线；\n3. 关注用户反馈与使用数据，持续优化产品功能与交互体验，提升用户满意度与产品核心竞争力，助力客户实现降本增效；\n4. 关注餐饮行业动态、新技术发展趋势，探索新的产品应用场景与商业模式，推动产品创新与差异化发展。\n任职资格\n1. 本科及以上学历，计算机、软件工程及相关理工科专业优先；\n2. 具备 5 年以上互联网产品经理工作经验，其中至少 3 年餐饮 SaaS 或餐饮行业数字化产品相关经验，熟悉餐饮行业业务流程（如点餐、收银、会员营销等）；​\n3. 有成功的餐饮 SaaS 产品从 0 到 1 的搭建经验，或主导过餐饮 SaaS 产品重大版本迭代优化，具备优秀的产品规划、设计与项目管理能力；​\n4. 对数据敏感，能够通过数据分析驱动产品优化与决策；​\n5. 具备创新意识与创业精神，适应快速变化的互联网行业环境，能够承受工作压力。\n立即投递\n收藏\n©2027 收钱吧招聘京ICP备05051632号-16京公网安备 11010802032024号|隐私政策Powered by Beisen\n隐私政策和Cookies政策\n我们使用cookies以便你在我们网站获得更好的体验，若继续使用该网站，表明你同意我们的《北森隐私政策》\n我知道了",
+        "raw": {
+          "identifier": "bf9921aa2ded45b6f39d202a",
+          "platform": "official_board",
+          "batch_text": ""
+        }
+      }
+    ],
+    "pages_read": 1,
+    "listings_seen": 19,
+    "notes": [],
+    "explicit_empty": false,
+    "urls_read": [
+      "https://shouqianba.zhiye.com/jobs"
+    ]
+  },
+  "watch-sheet-079": {
+    "ok": false,
+    "company": "海康威视",
+    "error": "RuntimeError: 产品标题尚未取得可验证岗位详情：【2027校园招聘】产品管理工程师、【2027校园招聘】产品质量工程师、【2027校园招聘】海外产品售前工程师"
+  },
   "watch-sheet-127": {
     "ok": true,
     "company": "懂车帝",
@@ -2625,61 +2699,6 @@
       "https://dcar.jobs.feishu.cn/campus/position/list"
     ]
   },
-  "watch-sheet-138": {
-    "ok": true,
-    "company": "收钱吧",
-    "jobs": [
-      {
-        "company_name": "收钱吧",
-        "title": "产品运营（营销方向）(J11411)",
-        "location": "",
-        "publish_time": "",
-        "deadline": "",
-        "official_url": "https://shouqianba.zhiye.com/social/detail?jobAdId=59b92795-9508-4be7-993d-341da6d86aa8",
-        "jd_text": "首页\n关于我们\n登录/注册\n产品运营（营销方向）(J11411)\n社会招聘\n全职\n上海市\n2026-06-05 发布\n工作职责\n1. 负责产品核心价值的提炼与营销包装，将产品功能转化为有传播力的内容，包括行业方案、宣传材料、产品故事、客户案例等。\n2. 围绕产品定位与核心卖点制定内容传播策略，通过多渠道触达目标用户群体，提升产品的市场认知度与行业影响力。\n3. 参与产品推广与用户增长策略制定，通过内容驱动用户拉新、激活与留存，追踪转化效果并持续优化。\n4. 配合生态合作伙伴与渠道侧的内容需求，提供高质量的营销素材与联合活动内容支撑。\n5. 追踪内容触达率、转化效果、用户参与度等核心指标，持续迭代内容策略与传播方式。\n6. 收集反馈与需求，通过ai技能赋能销售话术升级与广泛使用。组织产品宣讲与行业解决方案输出，提升产品销售力与价值感知。\n任职资格\n1. 本科及以上学历，市场营销、传媒、广告学、电子商务等相关专业优先，知名院校背景优先。\n2. 1-2年产品运营、内容运营或营销相关工作经验，有可量化的运营项目产出。\n3. 具备出色的内容输出能力和创造力，能够将产品功能包装为用户听得懂、愿意传播的内容。\n4. 熟练掌握AI应用工具，有主动学习和应用AI的实践经验者优先。\n5. 对餐饮/SaaS行业有基础认知和独立观点者优先。\n6. 思维逻辑清晰，表达沟通能力强，具备超出年限的成熟度和责任心。\n立即投递\n收藏\n©2027 收钱吧招聘京ICP备05051632号-16京公网安备 11010802032024号|隐私政策Powered by Beisen\n隐私政策和Cookies政策\n我们使用cookies以便你在我们网站获得更好的体验，若继续使用该网站，表明你同意我们的《北森隐私政策》\n我知道了",
-        "raw": {
-          "identifier": "bf168a89498b74a6785a349a",
-          "platform": "official_board",
-          "batch_text": ""
-        }
-      },
-      {
-        "company_name": "收钱吧",
-        "title": "【27届校招】产品经理(J11445)",
-        "location": "",
-        "publish_time": "",
-        "deadline": "",
-        "official_url": "https://shouqianba.zhiye.com/campus/detail?jobAdId=4f63abaa-0612-49d4-9d61-7e9534902aa9",
-        "jd_text": "首页\n关于我们\n登录/注册\n\n25届校招的岗位投递顺序真的重要吗？！\n\n您可同时投递三个岗位，依次为：第一志愿、第二志愿及第三志愿。请务必注意，岗位投递的顺序极为关键！！您的简历只有在第一志愿岗位的招聘流程完全结束后，才会进入第二志愿的招聘流程。因此，在选择岗位志愿顺序时，请务必深思熟虑，谨慎决定。\n\n【27届校招】产品经理(J11445)\n15K-25K 元/月\n校园招聘\n全职\n上海市\n产品\n工作职责\n1. 负责收钱吧核心产品（支付、经营工具、商家服务等）的需求调研与分析，深入理解小微商家场景与痛点；\n2. 参与产品规划与设计，输出需求文档、原型方案，推动产品落地；\n3. 与研发、设计、运营、销售等团队协作，跟进产品开发全流程，保障按时高质量上线；\n4. 跟踪上线后数据表现与用户反馈，持续迭代优化产品体验；\n5. 关注行业动态与竞品，输出有价值的分析洞察。\n任职资格\n1. 2027 届本科及以上学历，专业不限，理工科、经管类、设计类背景均可；\n2. 对产品经理岗位有真实热情，有产品实习、项目实践、创业经历者优先；\n3. 逻辑清晰，具备较强的用户同理心与需求洞察能力；\n4. 自驱力强，乐于沟通协作，能推动事情发生；\n5. 对商业、对「线下实体生意」有好奇心者加分 —— 我们服务的对象可能就在你家楼下。\n\n【加分项】\n1. 有完整的项目 / 产品作品（可附作品集或链接）\n2. 熟悉 AI 工具并有自己的应用心得\n3. 数据分析能力（SQL/Excel 等）\n\n【你将获得】：\n1. 真实的业务战场：直接参与千万级用户产品，不做虚拟项目\n2. 一对一带教：资深产品导师带教，快速完成从校园到职场的转身\n3. 有竞争力的薪酬福利：实习补贴、转正薪资、五险一金、年度体检等\n立即投递\n收藏\n©2027 收钱吧招聘京ICP备05051632号-16京公网安备 11010802032024号|隐私政策Powered by Beisen\n隐私政策和Cookies政策\n我们使用cookies以便你在我们网站获得更好的体验，若继续使用该网站，表明你同意我们的《北森隐私政策》\n我知道了",
-        "raw": {
-          "identifier": "fc90b5eb2d7c88cb81df8aba",
-          "platform": "official_board",
-          "batch_text": ""
-        }
-      },
-      {
-        "company_name": "收钱吧",
-        "title": "餐饮SaaS高级产品经理(J11246)",
-        "location": "",
-        "publish_time": "",
-        "deadline": "",
-        "official_url": "https://shouqianba.zhiye.com/social/detail?jobAdId=86e765d2-c534-4f90-b94f-d04d27e4170f",
-        "jd_text": "首页\n关于我们\n登录/注册\n餐饮SaaS高级产品经理(J11246)\n社会招聘\n全职\n上海市\n2026-02-05 发布\n工作职责\n1. 深入调研餐饮行业市场需求、用户痛点及竞争态势，结合公司战略，协助制定餐饮 SaaS 产品的中长期规划与版本迭代计划；\n2. 主导餐饮 SaaS 产品全生命周期管理，包括产品原型设计、功能模块定义、流程优化等，撰写高质量的产品需求文档，协调开发、设计、测试等多部门资源，推动产品高效落地与上线；\n3. 关注用户反馈与使用数据，持续优化产品功能与交互体验，提升用户满意度与产品核心竞争力，助力客户实现降本增效；\n4. 关注餐饮行业动态、新技术发展趋势，探索新的产品应用场景与商业模式，推动产品创新与差异化发展。\n任职资格\n1. 本科及以上学历，计算机、软件工程及相关理工科专业优先；\n2. 具备 5 年以上互联网产品经理工作经验，其中至少 3 年餐饮 SaaS 或餐饮行业数字化产品相关经验，熟悉餐饮行业业务流程（如点餐、收银、会员营销等）；​\n3. 有成功的餐饮 SaaS 产品从 0 到 1 的搭建经验，或主导过餐饮 SaaS 产品重大版本迭代优化，具备优秀的产品规划、设计与项目管理能力；​\n4. 对数据敏感，能够通过数据分析驱动产品优化与决策；​\n5. 具备创新意识与创业精神，适应快速变化的互联网行业环境，能够承受工作压力。\n立即投递\n收藏\n©2027 收钱吧招聘京ICP备05051632号-16京公网安备 11010802032024号|隐私政策Powered by Beisen",
-        "raw": {
-          "identifier": "bf9921aa2ded45b6f39d202a",
-          "platform": "official_board",
-          "batch_text": ""
-        }
-      }
-    ],
-    "pages_read": 1,
-    "listings_seen": 19,
-    "notes": [],
-    "explicit_empty": false,
-    "urls_read": [
-      "https://shouqianba.zhiye.com/jobs"
-    ]
-  },
   "watch-sheet-157": {
     "ok": true,
     "company": "同程旅行",
@@ -2704,10 +2723,5 @@
       "https://360campus.zhiye.com",
       "https://360campus.zhiye.com/jobs"
     ]
-  },
-  "watch-sheet-079": {
-    "ok": false,
-    "company": "海康威视",
-    "error": "RuntimeError: 产品标题尚未取得可验证岗位详情：【2027校园招聘】产品管理工程师、【2027校园招聘】产品质量工程师、【2027校园招聘】海外产品售前工程师、【2027校园招聘】海外产品市场专员"
   }
 }

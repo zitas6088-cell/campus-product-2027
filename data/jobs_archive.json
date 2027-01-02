@@ -1,5 +1,41 @@
 [
   {
+    "dedup_key": "893a219911add5bc",
+    "source_id": "watch-meituan",
+    "company_name": "美团",
+    "title": "供给管理专家",
+    "location": "圣保罗",
+    "official_url": "https://zhaopin.meituan.com/jobdetail?jobUnionId=4889025118",
+    "first_seen": "2026-11-02T07:04:56.983545+00:00",
+    "last_seen": "2027-01-01T15:42:03.755227+00:00",
+    "archived_at": "2027-01-02T07:38:46.601303+00:00",
+    "match_score": 104
+  },
+  {
+    "dedup_key": "066b511f1385d970",
+    "source_id": "watch-meituan",
+    "company_name": "美团",
+    "title": "AI应用与效能提升",
+    "location": "北京市",
+    "official_url": "https://zhaopin.meituan.com/jobdetail?jobUnionId=4314095069",
+    "first_seen": "2026-10-31T03:48:09.969659+00:00",
+    "last_seen": "2027-01-01T15:42:03.755227+00:00",
+    "archived_at": "2027-01-02T07:38:46.601303+00:00",
+    "match_score": 83
+  },
+  {
+    "dedup_key": "28f73ca09929dee0",
+    "source_id": "watch-meituan",
+    "company_name": "美团",
+    "title": "餐饮系统-KA华北实施顾问",
+    "location": "济南市、沈阳市",
+    "official_url": "https://zhaopin.meituan.com/jobdetail?jobUnionId=4658802009",
+    "first_seen": "2026-10-31T03:48:09.969659+00:00",
+    "last_seen": "2027-01-01T15:42:03.755227+00:00",
+    "archived_at": "2027-01-02T07:38:46.601303+00:00",
+    "match_score": 60
+  },
+  {
     "dedup_key": "4d5cb19f248d1c67",
     "source_id": "watch-sheet-021",
     "company_name": "小米",
